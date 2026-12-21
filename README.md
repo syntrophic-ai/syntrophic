@@ -40,6 +40,7 @@ Files `01` through `05` form the **Core Load**—capped strictly under **7,500 w
 | [`profiles/`](profiles/README.md) | `3-ecosystem` | Concise 1-page intersection briefs for independent domain pillars (`development`, `legal`, `finance`, `ai`, `protocol`, `narrative`). |
 | [`living/decisions/`](living/decisions/0001-founding-reconciliation.md) | `3-ecosystem` | Numbered constitutional Architecture Decision Records (ADRs). |
 | [`living/reality-signals/`](living/reality-signals/TEMPLATE.md) | `4-living-signal` | **Algedonic field channel:** structured reports where collisions with markets, law, ecology, software, or human communities challenge and update this literature. |
+| [`living/audits/`](living/audits/2027-06-20-disturbance-audit-0001.md) | `3-ecosystem` | **Scheduled 6-month Disturbance Audits:** adversarial reviews testing Core assumptions, `ECOSYSTEM.yaml` drift, and Stage 1 → Stage 2 stewardship graduation. |
 | [`living/corrections/`](living/corrections/0001-inherited-overturned-claims.md) | `3-ecosystem` | Permanent Overturned-Claims Ledger—preserving what material evidence or primary research disproved so the ecosystem never repeats a dead end. |
 | [`living/tensions/`](living/tensions/0001-active-polyrhythms.md) | `3-ecosystem` | Load-bearing oscillating paradoxes held openly in dynamic balance rather than collapsed into ideology. |
 | [`living/declined/`](living/declined/0001-retired-patterns.md) | `3-ecosystem` | Considered-but-Declined patterns archived with clear reasoning. |

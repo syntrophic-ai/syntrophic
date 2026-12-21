@@ -24,8 +24,8 @@ function copyTree(src, dest) {
   }
 }
 
-function runGate(scriptName, targetDir) {
-  return spawnSync('node', [path.join(repoRoot, 'checks', scriptName), targetDir], {
+function runGate(scriptName, targetDir, extraArgs = []) {
+  return spawnSync('node', [path.join(repoRoot, 'checks', scriptName), targetDir, ...extraArgs], {
     encoding: 'utf8',
   });
 }
@@ -116,12 +116,71 @@ const mutations = [
       fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('profiles/finance.md', 'profiles/ghost.md'));
     },
   },
+  {
+    name: 'overdue 6-month Disturbance Audit window',
+    gate: 'living-gate.mjs',
+    extraArgs: ['--as-of', '2027-07-01'],
+    expectedTag: '[LIVING-AUDIT-OVERDUE]',
+    mutate() {},
+  },
+  {
+    name: 'unanswered acute falsification / harm Reality Signal',
+    gate: 'living-gate.mjs',
+    expectedTag: '[LIVING-ACUTE-UNANSWERED]',
+    mutate(dir) {
+      const sig = `<!--
+provenance:
+  source: mutation test fixture
+  claim-status: established
+  operational-status: exercised-method
+  pace-layer: 4-living-signal
+  last-reviewed: 2026-12-20
+-->
+
+# RS-901 — Acute Harm Test Signal
+
+- **Date:** 2026-12-20
+- **Origin Repo / Field Site:** \`test-fixture\`
+- **Target Concept IDs / Seams:** \`SYN-011\`
+- **Collision Type:** \`unexpected-harm\`
+- **Recommended Disposition:** \`open-constitutional-adr\`
+`;
+      fs.writeFileSync(path.join(dir, 'living/reality-signals/RS-901-acute-test.md'), sig);
+    },
+  },
+  {
+    name: '3 unanswered friction Reality Signals against same Concept ID',
+    gate: 'living-gate.mjs',
+    expectedTag: '[LIVING-3SIGNAL-ESCALATION]',
+    mutate(dir) {
+      for (const n of ['911', '912', '913']) {
+        const sig = `<!--
+provenance:
+  source: mutation test fixture ${n}
+  claim-status: established
+  operational-status: exercised-method
+  pace-layer: 4-living-signal
+  last-reviewed: 2026-12-20
+-->
+
+# RS-${n} — Friction Signal ${n}
+
+- **Date:** 2026-12-20
+- **Origin Repo / Field Site:** \`pilot-${n}\`
+- **Target Concept IDs / Seams:** \`SYN-012\`
+- **Collision Type:** \`legal-constraint\`
+- **Recommended Disposition:** \`log-tension\`
+`;
+        fs.writeFileSync(path.join(dir, `living/reality-signals/RS-${n}-friction.md`), sig);
+      }
+    },
+  },
 ];
 
 let failures = 0;
 
-// First assert clean baseline passes all 3 gates
-for (const gate of ['metadata-gate.mjs', 'prose-gate.mjs', 'registry-gate.mjs']) {
+// First assert clean baseline passes all 4 gates
+for (const gate of ['metadata-gate.mjs', 'prose-gate.mjs', 'registry-gate.mjs', 'living-gate.mjs']) {
   const res = runGate(gate, repoRoot);
   if (res.status !== 0) {
     console.error(`BASELINE FAIL on ${gate}:\n${res.stderr || res.stdout}`);
@@ -134,7 +193,7 @@ for (const m of mutations) {
   try {
     copyTree(repoRoot, tmpDir);
     m.mutate(tmpDir);
-    const res = runGate(m.gate, tmpDir);
+    const res = runGate(m.gate, tmpDir, m.extraArgs || []);
     const output = `${res.stdout}\n${res.stderr}`;
     if (res.status === 0) {
       console.error(`WATCHED-RED FAIL: '${m.name}' (${m.gate}) unexpectedly PASSED (exit 0)!`);

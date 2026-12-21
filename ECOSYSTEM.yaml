@@ -8,6 +8,8 @@
 
 schema_version: "1.0.0"
 last_reviewed: "2026-12-20"
+next_disturbance_audit: "2027-06-20"
+disturbance_audit_cadence_days: 183
 stewardship_stage: "stage-1-founding-stewardship"
 
 nucleus:
@@ -77,6 +79,12 @@ incubators_and_front_doors:
   - id: "vision-workspace"
     repo: "syntrophic-ai/vision-workspace"
     commitment: "Private R&D fire-test incubator for domain-neutral graphs, swappable mechanisms, Silence Gates, and Void Gates feeding syntrophic-development and syntrophic-ai."
+    claim_status: "proposal"
+    operational_status: "exercised-method"
+
+  - id: "meridian-baja-workbench"
+    repo: "OCEANVX/meridian-club"
+    commitment: "Scale-1 Baja California Sur hospitality, culinary, and biosphere-expedition micro-economy workbench validating zero-custody direct settlement and pre-arrival carrying-capacity locks (RS-003)."
     claim_status: "proposal"
     operational_status: "exercised-method"
 
