@@ -1,0 +1,134 @@
+# ECOSYSTEM.yaml — Single Machine-Readable Source of Truth for the Syntrophic Constellation
+# provenance:
+#   source: 21-repository forensic reconciliation (living/decisions/0001)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 3-ecosystem
+#   last-reviewed: 2026-12-20
+
+schema_version: "1.0.0"
+last_reviewed: "2026-12-20"
+stewardship_stage: "stage-1-founding-stewardship"
+
+nucleus:
+  id: "syntrophic"
+  repo: "syntrophic-ai/syntrophic"
+  commitment: "Hold the super-simple, living constitutional literature, shared grammar, five intersection seams, reality-alignment law, and biomimetic AI constitution for all Syntrophic systems."
+  claim_status: "proposal"
+  operational_status: "specified"
+  licence: "CC-BY-SA-4.0"
+
+domain_pillars:
+  - id: "syntrophic-development"
+    repo: "syntrophic-ai/syntrophic-development"
+    profile: "profiles/development.md"
+    commitment: "Translate biomimetic pull dynamics into regenerative land/settlement corridors, conserved material balances, and modular open coordination software."
+    claim_status: "proposal"
+    operational_status: "specified"
+    touches_concepts: ["SYN-004", "SYN-007", "SYN-008", "SYN-012", "SYN-022", "SYN-023", "SYN-025"]
+
+  - id: "syntrophic-legal"
+    repo: "syntrophic-ai/syntrophic-legal"
+    profile: "profiles/legal.md"
+    commitment: "Provide jurisdiction-adapted stewardship trusts, fideicomisos, cooperative charters, Return Agreements, and scale-matched governance instruments."
+    claim_status: "proposal"
+    operational_status: "specified"
+    touches_concepts: ["SYN-003", "SYN-011", "SYN-012", "SYN-016", "SYN-017", "SYN-024", "SYN-026", "SYN-028"]
+
+  - id: "syntrophic-finance"
+    repo: "syntrophic-ai/syntrophic-finance"
+    profile: "profiles/finance.md"
+    commitment: "Engineer zero-dependency event-sourced fiduciary/fractional substrates, hybrid hospitality-and-stewardship capital stacks, compliant fractional city-ecosystem co-ownership, and mutual credit."
+    claim_status: "proposal"
+    operational_status: "specified"
+    touches_concepts: ["SYN-006", "SYN-010", "SYN-011", "SYN-024", "SYN-025", "SYN-026", "SYN-028"]
+
+  - id: "syntrophic-ai"
+    repo: "syntrophic-ai/Syntrophic-AI"
+    profile: "profiles/ai.md"
+    commitment: "Build and operate privacy-respecting biomimetic system-dynamics AI services, open scientific memory tools, and the public Syntrophic knowledge interface."
+    claim_status: "proposal"
+    operational_status: "in-trial"
+    status_note: "Closed beta running with selected community and regenerative projects; public web literature queued for nucleus-aligned techno-optimist rewrite."
+    touches_concepts: ["SYN-004", "SYN-009", "SYN-015", "SYN-025"]
+
+  - id: "mycelium"
+    repo: "syntrophic-ai/mycelium"
+    profile: "profiles/protocol.md"
+    commitment: "Specify transport-agnostic inter-organisational topology, verifier-relative continuation receipts, and non-obligational federation protocols."
+    claim_status: "proposal"
+    operational_status: "specified"
+    status_note: "Public CC BY-SA 4.0 prose specification; queued for ADR 0007 linking universal principles/law upstream to syntrophic-ai/syntrophic."
+    touches_concepts: ["SYN-020", "SYN-021", "SYN-023", "SYN-024", "SYN-027"]
+
+  - id: "syntrophic-futures"
+    repo: "syntrophic-ai/Syntrophic-Futures"
+    profile: "profiles/narrative.md"
+    commitment: "Author the literary, philosophical, and historical work of cultural remembrance, intergenerational legacy, and primary-source verified precedents."
+    claim_status: "proposal"
+    operational_status: "specified"
+    status_note: "20-unit rebuilt working manuscript on origin/main (1de88e6) backed by 869-row claim ledger; awaiting final author review."
+    touches_concepts: ["SYN-001", "SYN-010", "SYN-013", "SYN-015", "SYN-018", "SYN-019"]
+
+incubators_and_front_doors:
+  - id: "vision-workspace"
+    repo: "syntrophic-ai/vision-workspace"
+    commitment: "Private R&D fire-test incubator for domain-neutral graphs, swappable mechanisms, Silence Gates, and Void Gates feeding syntrophic-development and syntrophic-ai."
+    claim_status: "proposal"
+    operational_status: "exercised-method"
+
+  - id: "org-profile"
+    repo: "syntrophic-ai/.github"
+    commitment: "Thin public GitHub organisation profile deriving constellation map and statuses directly from ECOSYSTEM.yaml."
+    claim_status: "proposal"
+    operational_status: "observed-operation"
+
+historical_lineage:
+  - repo: "syntrophic-ai/canon"
+    operational_status: "archival"
+    provenance_note: "Aug 2026 shared-context precursor; contributed 7,500-word core load budget and watched-red verification discipline."
+  - repo: "syntrophic-ai/ontology"
+    operational_status: "archival"
+    provenance_note: "Aug 2026 JSON Schema 2020-12 v0 seed; contributed 3-arm conformance runner, detached signature rule, and capital-basis invariants."
+  - repo: "syntrophic-ai/mycelium-archive-pre-publication"
+    operational_status: "archival"
+    provenance_note: "Private pre-flip history + frozen realisation-v0-parked (green 2-node continuation skeleton, 10/10 tamper rows)."
+  - repo: "syntrophic-ai/mycelium-2026-08-archive"
+    operational_status: "archival"
+    provenance_note: "Aug 2026 agricultural stress-test; contributed Overturned-Claims Ledger C1-C7, Arbiter Test, and Core-vs-Profile split."
+  - repo: "syntrophic-ai/syntrophic-os"
+    operational_status: "archival"
+    provenance_note: "Archived Paperclip tracking fork; demonstrated why substrate gravity must never precede constitutional principles."
+  - repo: "syntrophic-ai/syntrophic-os-legacy"
+    operational_status: "archival"
+    provenance_note: "May 2026 4-layer spec & 5-round paradox cascade archive; contributed One-Commitment Rule and 6 portable architectural primitives."
+  - repo: "syntrophic-ai/The-Codex-of-Civilizational-Syntropy"
+    operational_status: "archival"
+    provenance_note: "Dec 2025 encyclopedic synthesis seed; contributed RTOC cycle and SCAN heuristics (unverified physics/multipliers retired)."
+  - repo: "syntrophic-ai/Book-Two-Waves-One-Choice"
+    operational_status: "archival"
+    provenance_note: "Mar 2026 companion manuscript draft; contributed Holding Paradox and Scheduled Disturbance / Anti-Dogma principle."
+  - repo: "syntrophic-ai/syntrophic-social"
+    operational_status: "archival"
+    provenance_note: "Dec 2025 conceptual hypergraph whitepaper; ideational ancestor for polyadic relations and local contextual trust."
+  - repo: "OCEANVX/covest-substrate"
+    operational_status: "exercised-method"
+    provenance_note: "Pure TypeScript zero-dependency Mexican fideicomiso fractional-position kernel; direct architectural precedent for syntrophic-finance and syntrophic-legal."
+  - repo: "OCEANVX/obsidian-vault"
+    operational_status: "archival"
+    provenance_note: "May 2026 Syntrophic knowledge graph; contributed Four-Role Jurisdiction-Adapted Zone Legal Stack and 23 Vienna-Test precedents."
+  - repo: "OCEANVX/TheMeridianNetwork"
+    operational_status: "archival"
+    provenance_note: "Oct-Dec 2025 venture crucible; contributed Baja hospitality/agroforestry pilot seeds and offline-first SMS mutual-credit specification."
+  - repo: "OCEANVX/Traction-Labs-Ontological-Principles"
+    operational_status: "archival"
+    provenance_note: "Aug 2025 genesis archive; coined Nodal Development, Hope Tourism, Cathedral Consciousness, and Colorado LCA / E2C legal comparisons."
+  - repo: "OCEANVX/OCEANVX-Framework"
+    operational_status: "archival"
+    provenance_note: "Oct 2025 precursor framework; contributed Progressive Ownership with Capital Recycling and Somatic Commons dual-economy cross-subsidy."
+  - repo: "OCEANVX/mathematical-frameworks"
+    operational_status: "archival"
+    provenance_note: "Nov 2025 category-theory research notes (Whitehead, polynomial functors, sheaf gluing) informing compositional engine design."
+  - repo: "OCEANVX/mythopoetic"
+    operational_status: "archival"
+    provenance_note: "Oct 2025 personal mythopoetics inquiry; exported 3-tier confidence/falsifiability epistemic hygiene."

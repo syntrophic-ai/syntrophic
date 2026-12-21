@@ -1,0 +1,58 @@
+<!--
+provenance:
+  source: canonical concept registry across 01-NUCLEUS through 05-AI-CONSTITUTION (living/decisions/0001)
+  claim-status: proposal
+  operational-status: specified
+  pace-layer: 2-constitutional
+  last-reviewed: 2026-12-20
+-->
+
+# Canonical Vocabulary & Stable Concept IDs
+
+Downstream Syntrophic repositories reference these **permanent Concept IDs (`SYN-001`..`SYN-028`)** rather than copying prose or linking to fragile line numbers. Revising any Concept ID's meaning requires a numbered ADR in [`living/decisions/`](living/decisions/0001-founding-reconciliation.md) under [`04-REALITY-LAW.md`](04-REALITY-LAW.md) §4.
+
+---
+
+## Core Pull & Orientation Concepts (`01-NUCLEUS.md`)
+
+- **`SYN-001` — The Turn and the Nourishment:** The founding pairing of *tropos* (turning/direction) and *trophē* (nourishment/cross-feeding) uniting **syntropy** and **syntrophy** into one causal inversion.
+- **`SYN-002` — Organisational Possibility Axiom:** The world permits vastly richer forms of human and ecological organisation than inherited push-institutions allow us to see.
+- **`SYN-003` — Responsibility as Pulling Force:** The human enactment of future-pull: accepting answerability for a chosen future horizon so that horizon constrains and organizes present charters, capital, built form, and intelligence.
+- **`SYN-004` — Architecture of the Pull:** Designing systems organized by future viability boundaries (*syntropy*) and downstream metabolic demand (*syntrophy*) rather than past sunk-cost momentum.
+- **`SYN-005` — Syntropy (*syn-tropos*):** Convergent temporal pull toward a held future boundary condition—honouring Fantappiè's 1941 mathematical symmetry inquiry `[contested: physical retrocausality]` while grounding operational design in backward adjoint control, anticipatory organizational closure, and active-inference attractors `[established]`.
+- **`SYN-006` — Syntrophy (*syn-trophē*):** Relational metabolic pull—derived from obligate microbial cross-feeding `[established: Bryant 1967; Schink 1997; Morris 2013]` where a downstream partner consumes an upstream residual and pulls an otherwise uphill ($\Delta G^{\circ\prime} > 0$) transformation into spontaneous viability ($\Delta G < 0$). Extended by choice to human and technological systems (`syntrophic` is the canonical ecosystem adjective).
+- **`SYN-007` — Coupling Orphaned Capacity:** Treating waste, costly residuals, and stranded ecological or human capacity as uncoupled gradients awaiting a downstream receiver—never romanticizing suffering and always accounting honestly for irreducible remainders.
+- **`SYN-008` — Capability vs. Inherited Mechanism:** Protecting and honouring vital human capabilities (clean water, shelter, mobility, medicine, dignity) while re-architecting wasteful or harm-exporting historical delivery mechanisms.
+- **`SYN-009` — Biomimetic System-Dynamics AI:** Frontier AI trained, prompted, and evaluated on living pull-dynamics (backward viability constraints, waste-to-nourishment matching, multi-capital feedback) to expand human perception and coordination without replacing human moral authority.
+- **`SYN-010` — Higher-Ground Coexistence:** Transcending the socialism-vs-capitalism binary by uniting courageous market enterprise and fractional capital formation with permanent land stewardship and inhabitant agency.
+- **`SYN-011` — Two-Layer Coupled Capital Engine:** Pairing a protected **Stewardship Root** (trusts, *fideicomisos*, CLTs, cooperative charters safeguarding land vitality and inhabitant living floors against displacement) beneath a dynamic **Fractional Market Canopy** (hospitality, wellness, experiences, commerce, and compliant fractional/tokenized real-estate and city-ecosystem co-ownership yielding from productive cashflows).
+- **`SYN-012` — Scale-Matched Embryogenesis:** Growing from Scale 0 (Inner Nucleus) → Scale 1 (Pioneer Micro-Nucleus governed by 4 ultra-light DNA rules for entrepreneurial speed) → Scale 2 (Mondragón-lineage Federated District/City Constellation) → Scale 3 (Bioregional & Societal Polycentric Mesh), adding institutional structure only as cross-boundary consequence requires it.
+- **`SYN-013` — Cosmolocal Polycentric Subsidiarity:** Knowledge and open protocols flow globally; heavy materials cycle bioregionally; every decision belongs at the smallest scale capable of carrying its consequence and open to revision by those it reaches.
+- **`SYN-014` — The Ethical Floor:** The four non-negotiable human commitments underlying all Syntrophic designs (`SYN-015`..`SYN-019`).
+- **`SYN-015` — The Human Ethical Break (*"People Are Not Photons"*):** Recognition that physics and biology reveal structural possibilities, never moral verdicts; human partnerships require consent, fairness, dissent rights, and revisability.
+- **`SYN-016` — Syntrophic Threshold of Harm:** Distinguishing healthy plurality (disagreement, refusal, distance) from material violation of bodily/psychological integrity, basic rights, equal standing, supported agency, or ecological regenerative capacity; protection always precedes reconciliation.
+- **`SYN-017` — Borrowed, Bounded, Recallable Authority:** Governance standing follows consequence rather than wealth or status; offices are time-bounded trusts subject to recall and independent review.
+- **`SYN-018` — Belonging Survives Usefulness:** Human membership, rest, and basic dignity never expire during childhood, illness, disability, caregiving, or elderhood.
+- **`SYN-019` — Cathedral Consciousness:** Beginning generational work one may never see finished while leaving legible records, stronger capabilities, and full freedom for later hands to repair and revise what they inherit.
+
+---
+
+## Grammar, Intersection & Disambiguation Concepts (`02`–`05`)
+
+- **`SYN-020` — Five Entity Kinds:** `Agent`, `Resource`, `Process`, `Relationship`, and `Cycle` (requiring $\ge 2$ distinct agents).
+- **`SYN-021` — Standing Relations vs. Crossings:** Persistent structural relationships (*waste-to-resource*, *complementary function*, *mutual benefit*, *shared infrastructure*) kept strictly distinct from discrete point-in-time crossings.
+- **`SYN-022` — Impossible-Alone Test:** Diagnostic asking whether a coupled arrangement achieves regenerative capacity that none of its participants could perform or sustain in isolation.
+- **`SYN-023` — RTOC Metabolic Cycle:** The ordered recurrence `Receive → Transform → Offer → Connect` returning to `Receive` (`Offer` denotes metabolic availability, not a commercial quote).
+- **`SYN-024` — Three Boundary Natures:** `Informational` (wholly carried by software), `Material` (hard ceiling: software records attributable witness claims only), and `Obligational` (joint legal/financial duties routed to `syntrophic-legal` and `syntrophic-finance`).
+- **`SYN-025` — Six-Capital Vector:** `Ecological`, `Social`, `Human`, `Cultural & Intellectual`, `Infrastructural`, and `Financial` capitals—read as a non-aggregable vector where `absent ≠ 0`, every figure states `scale` and `basis`, and material harm to any capital is non-averageable.
+- **`SYN-026` — Dual-Clock Time:** Recording both computational `wall_clock` (UTC) and jurisdictional or biophysical `domain_clock` (notarial business day, statutory period, ecological season).
+- **`SYN-027` — Verifier-Relative Continuation:** Corroborating receipts through downstream citation and use along recognized trust paths, without central registries or topology-as-price claims.
+- **`SYN-028` — The Arbiter Test:** Three-part legitimacy gate for any shared authority or fiduciary body: *(1) Constituted by participants, (2) Scoped in mandate and term, (3) Revocable / exitable without the arbiter's cooperation*.
+
+---
+
+## Permanent Ecosystem Disambiguations
+
+- **Syntrophic Zones vs. Practice Domains:** **Syntrophic Zones** refers *exclusively* to territorial, community-stewarded, multi-capital certifiable places (Scale 2–3). Functional topics in educational libraries (housing, water, bioeconomics, agroforestry) are called **Practice Domains**, never "Zones".
+- **Syntrophic OS (Historical Term):** Previously used across four different eras to mean a WebGL educational site, a 5-round business-development cascade, a Paperclip agent-office fork, and a probabilistic collaboration protocol. Superseded by focused domain repositories (`syntrophic-development` for coordination engines and settlement methods; `mycelium` for inter-organisational continuation topology; `syntrophic-ai` for biomimetic AI reasoning).
+- **`Syntrophic` vs. `Syntropic`:** Never interchangeable. `Syntrophic` is the canonical adjective of this ecosystem; `syntropic` appears only when citing Ernst Götsch's *syntropic agroforestry* or historical wave-physics literature.

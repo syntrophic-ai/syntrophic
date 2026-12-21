@@ -1,0 +1,5 @@
+# Unratified private working notes, session scratchpads, and drafts
+internal/
+.DS_Store
+node_modules/
+*.log
