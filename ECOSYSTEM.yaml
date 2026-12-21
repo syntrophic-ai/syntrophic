@@ -27,7 +27,7 @@ domain_pillars:
     commitment: "Translate biomimetic pull dynamics into regenerative land/settlement corridors, conserved material balances, and modular open coordination software."
     claim_status: "proposal"
     operational_status: "exercised-method"
-    status_note: "Public v0.1 domain repository initialized with corridor/balance/mechanism specs and zero-dependency conserved-balance + Silence-Gate coordination kernel."
+    status_note: "Public domain repository aligned with Nucleus Whitepaper and RS-003 on main (3a24dbb): corridor/balance/mechanism specs, conserved Six-Capital balance validator, pre-arrival carrying-capacity mechanism, and Silence-Gate coordination kernel."
     touches_concepts: ["SYN-004", "SYN-007", "SYN-008", "SYN-012", "SYN-022", "SYN-023", "SYN-025"]
 
   - id: "syntrophic-legal"
@@ -36,7 +36,7 @@ domain_pillars:
     commitment: "Provide jurisdiction-adapted stewardship trusts, fideicomisos, cooperative charters, Return Agreements, and scale-matched governance instruments."
     claim_status: "proposal"
     operational_status: "exercised-method"
-    status_note: "Public v0.1 domain repository initialized with Four-Role Legal Stack matrix, Scale-1 pioneer charter & Return Agreement templates, and zero-dependency Arbiter-Test + Dual-Clock act validator."
+    status_note: "Public domain repository aligned with Nucleus Whitepaper, RS-001, and RS-003 on main (8f8abe8): Four-Role Legal Stack matrix, Iron Collateral Firewall, Scale-1 Zero-Custody Direct-Settlement Launch Clause, Return Agreement templates, and Arbiter-Test + Dual-Clock act validator."
     touches_concepts: ["SYN-003", "SYN-011", "SYN-012", "SYN-016", "SYN-017", "SYN-024", "SYN-026", "SYN-028"]
 
   - id: "syntrophic-finance"
@@ -45,7 +45,7 @@ domain_pillars:
     commitment: "Engineer zero-dependency event-sourced fiduciary/fractional substrates, hybrid hospitality-and-stewardship capital stacks, compliant fractional city-ecosystem co-ownership, and mutual credit."
     claim_status: "proposal"
     operational_status: "exercised-method"
-    status_note: "Public v0.1 domain repository initialized with Two-Layer Coupled Capital specs, detached-envelope fiduciary & fractional position state-machine kernel (RS-001), and zero-interest mutual-credit clearing kernel."
+    status_note: "Public domain repository aligned with Nucleus Whitepaper, RS-001, and RS-003 on main (78674f4): Two-Layer Coupled Capital specs, Scale-1 zero-custody direct-settlement proof kernel, detached-envelope fiduciary & fractional position kernel, and zero-interest mutual-credit clearing."
     touches_concepts: ["SYN-006", "SYN-010", "SYN-011", "SYN-024", "SYN-025", "SYN-026", "SYN-028"]
 
   - id: "syntrophic-ai"
@@ -54,7 +54,7 @@ domain_pillars:
     commitment: "Build and operate privacy-respecting biomimetic system-dynamics AI services, open scientific memory tools, and the public Syntrophic knowledge interface."
     claim_status: "proposal"
     operational_status: "in-trial"
-    status_note: "Closed beta running with selected community and regenerative projects; public web literature rewritten and aligned with central nucleus on main (015fda9)."
+    status_note: "Closed beta running with selected community and regenerative projects; public 6-pillar Constellation IA, dual-tab Nucleus Whitepaper hub, Founding Press Release, Six-Capital wealth architecture, and 31 Practice Domains aligned on main (178715e)."
     touches_concepts: ["SYN-004", "SYN-009", "SYN-015", "SYN-025"]
 
   - id: "mycelium"
@@ -63,7 +63,7 @@ domain_pillars:
     commitment: "Specify transport-agnostic inter-organisational topology, verifier-relative continuation receipts, and non-obligational federation protocols."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Public CC BY-SA 4.0 prose specification aligned upstream via ADRs 0007 and 0008 on main (4865126)."
+    status_note: "Public CC BY-SA 4.0 prose specification aligned upstream with Nucleus Whitepaper, SYN-025 Six-Capital provenance, and ADRs 0005/0007/0008 on main (60cecef)."
     touches_concepts: ["SYN-020", "SYN-021", "SYN-023", "SYN-024", "SYN-027"]
 
   - id: "syntrophic-futures"
@@ -72,13 +72,13 @@ domain_pillars:
     commitment: "Author the literary, philosophical, and historical work of cultural remembrance, intergenerational legacy, and primary-source verified precedents."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "20-unit ND-167 rebuilt working manuscript on main (4c3e182) backed by 869-row claim ledger and DIR-004 primary-evidence boundary; awaiting Phase 5 author review."
+    status_note: "20-unit ND-167 rebuilt working manuscript aligned upstream with Nucleus Whitepaper, SYN-001..SYN-028 glossary/canon crosswalks, and pre-ND-167 doc quarantine on main (ac754ef); 149/149 register tests passing."
     touches_concepts: ["SYN-001", "SYN-010", "SYN-013", "SYN-015", "SYN-018", "SYN-019"]
 
 incubators_and_front_doors:
   - id: "vision-workspace"
     repo: "syntrophic-ai/vision-workspace"
-    commitment: "Private R&D fire-test incubator for domain-neutral graphs, swappable mechanisms, Silence Gates, and Void Gates feeding syntrophic-development and syntrophic-ai."
+    commitment: "Private R&D fire-test incubator for domain-neutral graphs, swappable mechanisms, Silence Gates, and Void Gates feeding syntrophic-development and syntrophic-ai (aligned README on main @ be1d949)."
     claim_status: "proposal"
     operational_status: "exercised-method"
 
@@ -124,7 +124,7 @@ historical_lineage:
     provenance_note: "Dec 2025 conceptual hypergraph whitepaper; ideational ancestor for polyadic relations and local contextual trust."
   - repo: "OCEANVX/covest-substrate"
     operational_status: "exercised-method"
-    provenance_note: "Pure TypeScript zero-dependency Mexican fideicomiso fractional-position kernel; direct architectural precedent for syntrophic-finance and syntrophic-legal."
+    provenance_note: "Pure TypeScript zero-dependency Mexican fideicomiso fractional-position kernel (aligned README on main @ 1429740); direct RS-001 precedent for syntrophic-finance and syntrophic-legal."
   - repo: "OCEANVX/obsidian-vault"
     operational_status: "archival"
     provenance_note: "May 2026 Syntrophic knowledge graph; contributed Four-Role Jurisdiction-Adapted Zone Legal Stack and 23 Vienna-Test precedents."

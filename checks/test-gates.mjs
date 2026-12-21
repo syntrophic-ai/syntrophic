@@ -2,7 +2,7 @@
 /**
  * "Watched Red" Self-Test Suite for Syntrophic Central Repository Gates.
  * Principle: "A green you have not seen go red is unproven."
- * Copies the clean repo to an isolated temp workspace and injects 9 distinct
+ * Copies the clean repo to an isolated temp workspace and injects 14 distinct
  * single-defect mutations, verifying that each gate fails specifically on its
  * intended defect class while the unmodified tree passes cleanly.
  */
@@ -175,12 +175,33 @@ provenance:
       }
     },
   },
+  {
+    name: 'sibling repository missing upstream Nucleus Whitepaper link',
+    gate: 'ecosystem-parity.mjs',
+    expectedTag: '[PARITY-WHITEPAPER-LINK]',
+    mutate(dir) {
+      const fakeSiblings = path.join(dir, '_fake_siblings');
+      const fakeDev = path.join(fakeSiblings, 'syntrophic-development');
+      fs.mkdirSync(fakeDev, { recursive: true });
+      fs.writeFileSync(
+        path.join(fakeDev, 'README.md'),
+        '# syntrophic-development\n\nReferences syntrophic-ai/syntrophic only without paper link.\n'
+      );
+      this.extraArgs = ['--siblings-dir', fakeSiblings];
+    },
+  },
 ];
 
 let failures = 0;
 
-// First assert clean baseline passes all 4 gates
-for (const gate of ['metadata-gate.mjs', 'prose-gate.mjs', 'registry-gate.mjs', 'living-gate.mjs']) {
+// First assert clean baseline passes all 5 gates
+for (const gate of [
+  'metadata-gate.mjs',
+  'prose-gate.mjs',
+  'registry-gate.mjs',
+  'living-gate.mjs',
+  'ecosystem-parity.mjs',
+]) {
   const res = runGate(gate, repoRoot);
   if (res.status !== 0) {
     console.error(`BASELINE FAIL on ${gate}:\n${res.stderr || res.stdout}`);
