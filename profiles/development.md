@@ -4,7 +4,7 @@ provenance:
   claim-status: proposal
   operational-status: exercised-method
   pace-layer: 3-ecosystem
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-21
 -->
 
 # Profile — `syntrophic-development`
@@ -17,7 +17,7 @@ provenance:
 
 ## Core Intersections & Concept IDs
 
-- **Successional Built Form, Dry Pulse-and-Split Cobblestone Arroyos & Cistern-Fed Upper Pedestrian Oases (`SYN-007`, `SYN-008`, `SYN-023`):** Replaces straight asphalt and speedbump waste with **dry permeable river-cobblestone sunken arroyos (`-1.2m`)** combining **organic two-way S-swerves** (draining via flush stone curb-slot grates into `-1.8m` mulch tree infiltration bowls) with **One Big Path-Splitting Central Cistern Island** housing **giant covered subterranean rainwater cistern vaults (`aljibes`, `150,000–500,000+ L` at `-3.0 to -5.0m`)** that sub-irrigate a **lush, fruiting `0m` upper pedestrian *huerta* oasis** (canopy shade, capillary wicking planters, drinking fountains, *ramada* third spaces, and `3.4m`-headroom pedestrian land bridges) all year long — keeping the cobblestone street dry `360+` days/year so it carries surface water **only** as an emergency hurricane floodway once all underground cisterns reach `100%` capacity (`VIS-002`, `VIS-002B`, `VIS-003`).
+- **Successional Built Form & Shielded 3-Lane Syntrophic Street Reclamation (`SYN-007`, `SYN-008`, `SYN-023`):** Replaces straight 3-lane municipal asphalt (`1 parking + 2 transit lanes`) and speedbump waste with a **3-tier downward section** returning `~78%` of the street to shielded human third spaces and below-grade water harvesting: **`0.0 m` brick promenades and cantilevered timber *ramada* decks** sit behind a **`-1.25 m` below-grade sunken rain-garden moat** (`85 cm` *lower* than the car track, feeding `-2.5 to -4.0 m` covered subterranean *aljibe* cisterns that sub-irrigate lush upper canopy year-round) and **embedded Sierra granite crash boulders**, while a single **bone-dry `-0.40 m` recessed `2.5 m` river-cobblestone slalom trough** enforces an `8–12 km/h` ceiling via **`>=100%`-overlap sunken tree chicanes**, rumble cobbles, **continuous `0.0 m` twin-boulder pedestrian-priority plaza tables**, and **One Big Path-Splitting Central Stepwell Oasis** — carrying surface water **only** as hurricane emergency overflow after cisterns hit `100%` (`VIS-002`, `VIS-002B`, `VIS-003`).
 - **Conserved Material & Six-Capital Balances (`SYN-025`, Seam 3):** Tracks physical stocks and flows (`opening + imports + production = use + exports + sinks + closing + error`) across nested land, watershed, exchange, and displaced-impact boundaries, requiring paid stewardship/maintenance budgets rather than assuming infinite volunteer goodwill.
 - **Pre-Arrival Biophysical & Neighbourhood Carrying-Capacity Locks (`SYN-011`, `SYN-025`, [`RS-003`](../living/reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md)):** When Canopy hospitality, culinary, or expedition micro-economies touch marine reserves, coastal zones, or residential neighbourhoods, biosphere permits, shift caps, daylight safety cutoffs, and noise curfews execute as hard pre-arrival readiness gates rather than post-hoc financial offsets.
 - **Data-Driven Coordination Engines (`SYN-009`, Seam 1 & Seam 5):** Houses domain-neutral local graph and mechanism engines (inheriting `vision-workspace` M001's data-driven swappable mechanisms, Silence Gate, and two-sided conformance tests, plus `syntrophic-os-legacy`'s 5-round paradox-surfacing design cascade).
