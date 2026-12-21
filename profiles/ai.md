@@ -10,7 +10,7 @@ provenance:
 # Profile — `syntrophic-ai`
 
 - **Repository:** `syntrophic-ai/Syntrophic-AI`
-- **Operational Status:** `in-trial` *(closed beta running with selected community and regenerative projects; public web literature scheduled for Phase 2 techno-optimist rewrite)*
+- **Operational Status:** `in-trial` *(closed beta running with selected community and regenerative projects; public web literature rewritten and aligned with central nucleus on `main`)*
 - **One Irreducible Commitment:** Build and operate **privacy-respecting, biomimetic system-dynamics AI services, open scientific memory tools, and the public Syntrophic knowledge interface**—giving builders, communities, and enterprises superhuman systemic perception while preserving human authority (`SYN-009`, `05-AI-CONSTITUTION.md`).
 
 ---

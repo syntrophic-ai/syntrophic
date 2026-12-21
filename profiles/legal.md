@@ -2,7 +2,7 @@
 provenance:
   source: domain intersection charter for syntrophic-legal (living/decisions/0001)
   claim-status: proposal
-  operational-status: specified
+  operational-status: exercised-method
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-20
 -->
@@ -10,7 +10,7 @@ provenance:
 # Profile — `syntrophic-legal`
 
 - **Repository:** `syntrophic-ai/syntrophic-legal`
-- **Operational Status:** `specified` *(chartered for clean seed initialization)*
+- **Operational Status:** `exercised-method` *(public v0.1 repository initialized with Four-Role Legal Stack matrix, Scale-1 pioneer charter & Return Agreement templates, and zero-dependency Arbiter-Test + Dual-Clock act validator)*
 - **One Irreducible Commitment:** Provide **jurisdiction-adapted, anti-extractive legal wrappers, stewardship charters, and scale-matched governance instruments** that achieve Robert Rosen's organizational closure in law—permanently protecting the Stewardship Root while empowering dynamic market enterprise and compliant fractional co-ownership in the Canopy (`SYN-011`).
 
 ---

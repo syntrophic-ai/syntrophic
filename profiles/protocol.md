@@ -17,7 +17,7 @@ provenance:
 
 ## Core Intersections & Concept IDs
 
-- **Upstream Constitutional Alignment:** Under Founding Reconciliation (`living/decisions/0001`, to be mirrored in `mycelium/decisions/0007`), `syntrophic-ai/syntrophic` becomes the single canonical home for ecosystem-wide first principles, epistemic law, and the six-capital baseline—allowing `mycelium` to focus purely on **inter-organisational protocol topology and continuation** without carrying or blocking sibling legal, financial, or AI pillars.
+- **Upstream Constitutional Alignment:** Under Founding Reconciliation (`living/decisions/0001`, ratified downstream in `mycelium/decisions/0007` and `0008`), `syntrophic-ai/syntrophic` serves as the single canonical home for ecosystem-wide first principles, epistemic law, and the six-capital baseline—allowing `mycelium` to focus purely on **inter-organisational protocol topology and continuation** without carrying or blocking sibling legal, financial, or AI pillars.
 - **Proof-by-Continuation & Verifier-Relative Corroboration (`SYN-027`, Seam 2):** Specifies how independent organisations issue payload-hashed, detached-signature receipts (`continues` chains) whose real-world weight emerges from downstream citation along verifier-trusted paths—with zero central directory, registry, or gatekeeper authority.
 - **Clean Non-Obligational Protocol Boundary (`SYN-024`):** Keeps the low-level inter-node continuation fabric deliberately free of bilateral legal/financial obligation state, composing cleanly alongside `syntrophic-legal` and `syntrophic-finance` whenever parties require enforceable contracts or fiduciary ledgers.
 

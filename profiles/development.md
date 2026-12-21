@@ -2,7 +2,7 @@
 provenance:
   source: domain intersection charter for syntrophic-development (living/decisions/0001)
   claim-status: proposal
-  operational-status: specified
+  operational-status: exercised-method
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-20
 -->
@@ -10,7 +10,7 @@ provenance:
 # Profile — `syntrophic-development`
 
 - **Repository:** `syntrophic-ai/syntrophic-development`
-- **Operational Status:** `specified` *(chartered for clean seed initialization)*
+- **Operational Status:** `exercised-method` *(public v0.1 repository initialized with corridor/balance/mechanism specs and zero-dependency conserved-balance + Silence-Gate coordination kernel; not yet deployed on a designated site)*
 - **One Irreducible Commitment:** Translate biomimetic pull dynamics (`SYN-004`) into **physical settlement and agroforestry architecture, conserved multi-capital metabolism, and modular open coordination software**—so places grow richer, cooler, and more capable decade after decade.
 
 ---

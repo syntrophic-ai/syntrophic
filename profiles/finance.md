@@ -2,7 +2,7 @@
 provenance:
   source: domain intersection charter for syntrophic-finance (living/decisions/0001)
   claim-status: proposal
-  operational-status: specified
+  operational-status: exercised-method
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-20
 -->
@@ -10,7 +10,7 @@ provenance:
 # Profile — `syntrophic-finance`
 
 - **Repository:** `syntrophic-ai/syntrophic-finance`
-- **Operational Status:** `specified` *(seeded by exercised prototype precedent `OCEANVX/covest-substrate`)*
+- **Operational Status:** `exercised-method` *(public v0.1 repository initialized with Two-Layer Coupled Capital specs, detached-envelope fiduciary & fractional position state-machine kernel per `RS-001`, and zero-interest mutual-credit clearing kernel)*
 - **One Irreducible Commitment:** Engineer **zero-dependency event-sourced financial substrates, hybrid capital stacks, compliant fractional real-estate and city-ecosystem investment instruments, and federated mutual-credit systems** that pull upstream regeneration and inhabitant wealth-building into economic spontaneity (`SYN-006`, `SYN-010`, `SYN-011`).
 
 ---

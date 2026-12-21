@@ -24,7 +24,8 @@ domain_pillars:
     profile: "profiles/development.md"
     commitment: "Translate biomimetic pull dynamics into regenerative land/settlement corridors, conserved material balances, and modular open coordination software."
     claim_status: "proposal"
-    operational_status: "specified"
+    operational_status: "exercised-method"
+    status_note: "Public v0.1 domain repository initialized with corridor/balance/mechanism specs and zero-dependency conserved-balance + Silence-Gate coordination kernel."
     touches_concepts: ["SYN-004", "SYN-007", "SYN-008", "SYN-012", "SYN-022", "SYN-023", "SYN-025"]
 
   - id: "syntrophic-legal"
@@ -32,7 +33,8 @@ domain_pillars:
     profile: "profiles/legal.md"
     commitment: "Provide jurisdiction-adapted stewardship trusts, fideicomisos, cooperative charters, Return Agreements, and scale-matched governance instruments."
     claim_status: "proposal"
-    operational_status: "specified"
+    operational_status: "exercised-method"
+    status_note: "Public v0.1 domain repository initialized with Four-Role Legal Stack matrix, Scale-1 pioneer charter & Return Agreement templates, and zero-dependency Arbiter-Test + Dual-Clock act validator."
     touches_concepts: ["SYN-003", "SYN-011", "SYN-012", "SYN-016", "SYN-017", "SYN-024", "SYN-026", "SYN-028"]
 
   - id: "syntrophic-finance"
@@ -40,7 +42,8 @@ domain_pillars:
     profile: "profiles/finance.md"
     commitment: "Engineer zero-dependency event-sourced fiduciary/fractional substrates, hybrid hospitality-and-stewardship capital stacks, compliant fractional city-ecosystem co-ownership, and mutual credit."
     claim_status: "proposal"
-    operational_status: "specified"
+    operational_status: "exercised-method"
+    status_note: "Public v0.1 domain repository initialized with Two-Layer Coupled Capital specs, detached-envelope fiduciary & fractional position state-machine kernel (RS-001), and zero-interest mutual-credit clearing kernel."
     touches_concepts: ["SYN-006", "SYN-010", "SYN-011", "SYN-024", "SYN-025", "SYN-026", "SYN-028"]
 
   - id: "syntrophic-ai"
@@ -49,7 +52,7 @@ domain_pillars:
     commitment: "Build and operate privacy-respecting biomimetic system-dynamics AI services, open scientific memory tools, and the public Syntrophic knowledge interface."
     claim_status: "proposal"
     operational_status: "in-trial"
-    status_note: "Closed beta running with selected community and regenerative projects; public web literature queued for nucleus-aligned techno-optimist rewrite."
+    status_note: "Closed beta running with selected community and regenerative projects; public web literature rewritten and aligned with central nucleus on main (015fda9)."
     touches_concepts: ["SYN-004", "SYN-009", "SYN-015", "SYN-025"]
 
   - id: "mycelium"
@@ -58,7 +61,7 @@ domain_pillars:
     commitment: "Specify transport-agnostic inter-organisational topology, verifier-relative continuation receipts, and non-obligational federation protocols."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Public CC BY-SA 4.0 prose specification; queued for ADR 0007 linking universal principles/law upstream to syntrophic-ai/syntrophic."
+    status_note: "Public CC BY-SA 4.0 prose specification aligned upstream via ADRs 0007 and 0008 on main (4865126)."
     touches_concepts: ["SYN-020", "SYN-021", "SYN-023", "SYN-024", "SYN-027"]
 
   - id: "syntrophic-futures"
@@ -67,7 +70,7 @@ domain_pillars:
     commitment: "Author the literary, philosophical, and historical work of cultural remembrance, intergenerational legacy, and primary-source verified precedents."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "20-unit rebuilt working manuscript on origin/main (1de88e6) backed by 869-row claim ledger; awaiting final author review."
+    status_note: "20-unit ND-167 rebuilt working manuscript on main (4c3e182) backed by 869-row claim ledger and DIR-004 primary-evidence boundary; awaiting Phase 5 author review."
     touches_concepts: ["SYN-001", "SYN-010", "SYN-013", "SYN-015", "SYN-018", "SYN-019"]
 
 incubators_and_front_doors:
