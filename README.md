@@ -15,6 +15,10 @@ This repository holds the **central foundational literature** of the Syntrophic 
 
 It is intentionally small, human-readable, and living. Concrete software engines, legal wrappers, financial substrates, federated protocols, AI runtimes, and physical settlement blueprints live in their own independent repositories—each free to grow at its own speed while staying coherent through five minimal seams and realigning continuously to material reality.
 
+> **Start with the Public Synthesis:**
+> - **[The Architecture of the Pull — Syntrophic Nucleus Whitepaper (v1.0)](papers/syntrophic-nucleus-whitepaper.md)** *(Flagship 11-page vision & constitutional synthesis)*
+> - **[Founding Open-Source Announcement & Pioneer Pilot Invitation](papers/founding-press-release.md)** *(2-page executive press release)*
+
 ---
 
 ## Reading Order & Core Load Budget
@@ -38,6 +42,7 @@ Files `01` through `05` form the **Core Load**—capped strictly under **7,500 w
 | [`VOCABULARY.md`](VOCABULARY.md) | `2-constitutional` | Stable Concept ID definitions (`SYN-001`..`SYN-028`) so downstream repos cite permanent IDs rather than fragile line numbers. |
 | [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) | `3-ecosystem` | Single machine-readable registry of active and historical Syntrophic repositories, each repo's irreducible commitment, and live engineering status. |
 | [`profiles/`](profiles/README.md) | `3-ecosystem` | Concise 1-page intersection briefs for independent domain pillars (`development`, `legal`, `finance`, `ai`, `protocol`, `narrative`). |
+| [`papers/`](papers/README.md) | `3-ecosystem` | Public-facing flagship syntheses and announcements ([Nucleus Whitepaper](papers/syntrophic-nucleus-whitepaper.md) and [Founding Press Release](papers/founding-press-release.md)). |
 | [`living/decisions/`](living/decisions/0001-founding-reconciliation.md) | `3-ecosystem` | Numbered constitutional Architecture Decision Records (ADRs). |
 | [`living/reality-signals/`](living/reality-signals/TEMPLATE.md) | `4-living-signal` | **Algedonic field channel:** structured reports where collisions with markets, law, ecology, software, or human communities challenge and update this literature. |
 | [`living/audits/`](living/audits/2027-06-20-disturbance-audit-0001.md) | `3-ecosystem` | **Scheduled 6-month Disturbance Audits:** adversarial reviews testing Core assumptions, `ECOSYSTEM.yaml` drift, and Stage 1 → Stage 2 stewardship graduation. |
