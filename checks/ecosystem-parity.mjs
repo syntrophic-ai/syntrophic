@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 /**
- * ecosystem-parity.mjs — Cross-Repository Constellation Parity Auditor
+ * ecosystem-parity.mjs — Unified Monograph & Ecosystem Parity Auditor
  *
- * When sibling Syntrophic repositories are checked out alongside `syntrophic`
- * (or passed via `--siblings-dir <dir>`), mechanically verifies that all active
- * repositories remain aligned with the central constitutional nucleus and
- * Nucleus Whitepaper. In isolated single-repo CI environments where sibling
- * checkouts are absent, reports skipped external siblings transparently.
+ * Verifies:
+ * 1. All 4 consolidated domain specification modules exist under domains/.
+ * 2. When sibling repositories are checked out alongside `syntrophic` (or via
+ *    `--siblings-dir <dir>`), verifies archived standalone repos declare
+ *    `operational-status: archival` in README.md.
+ * 3. When Syntrophic-AI is present, verifies status, repoUrl, Reality Signal
+ *    (RS-001..RS-004), Six-Capital, and press-release content parity.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,16 +34,24 @@ const errors = [];
 const checked = [];
 const skipped = [];
 
-const UPSTREAM_REPOS = [
+// 1. Consolidated domains/ inside this monograph
+for (const domainId of ['development', 'legal', 'finance', 'mycelium']) {
+  const domainReadme = path.join(root, 'domains', domainId, 'README.md');
+  if (!fs.existsSync(domainReadme)) {
+    errors.push(`[PARITY-DOMAIN-MISSING] domains/${domainId}/README.md is missing`);
+  }
+}
+
+// 2. Archived standalone repos must declare operational-status: archival
+const ARCHIVED_SIBLINGS = [
   'syntrophic-development',
   'syntrophic-legal',
   'syntrophic-finance',
   'mycelium',
   'Syntrophic-Futures',
-  'Syntrophic-AI',
 ];
 
-for (const repoName of UPSTREAM_REPOS) {
+for (const repoName of ARCHIVED_SIBLINGS) {
   const repoDir = path.join(siblingsDir, repoName);
   if (!fs.existsSync(repoDir)) {
     skipped.push(repoName);
@@ -54,30 +64,57 @@ for (const repoName of UPSTREAM_REPOS) {
     errors.push(`[PARITY-README-MISSING] ${repoName}: missing root README.md`);
   } else {
     const readme = fs.readFileSync(readmePath, 'utf8');
-    if (!readme.includes('syntrophic-ai/syntrophic')) {
+    if (!/operational-status:\s*archival\b/.test(readme)) {
       errors.push(
-        `[PARITY-UPSTREAM-LINK] ${repoName}/README.md: missing upstream link to syntrophic-ai/syntrophic`
+        `[PARITY-ARCHIVAL-STATUS] ${repoName}/README.md: archived standalone repo must declare 'operational-status: archival'`
       );
     }
-    if (!readme.includes('syntrophic-nucleus-whitepaper.md')) {
+    if (!readme.includes('syntrophic-ai/syntrophic')) {
       errors.push(
-        `[PARITY-WHITEPAPER-LINK] ${repoName}/README.md: missing link to papers/syntrophic-nucleus-whitepaper.md`
+        `[PARITY-UPSTREAM-LINK] ${repoName}/README.md: missing pointer link to syntrophic-ai/syntrophic`
       );
     }
   }
 }
 
-// Deep checks on Syntrophic-AI when present
+// 3. Deep content parity checks on Syntrophic-AI when present
 const saiDir = path.join(siblingsDir, 'Syntrophic-AI');
-if (fs.existsSync(saiDir)) {
+if (!fs.existsSync(saiDir)) {
+  skipped.push('Syntrophic-AI');
+} else {
+  checked.push('Syntrophic-AI');
+
   const pillarsPath = path.join(saiDir, 'src', 'lib', 'pillars.ts');
   if (fs.existsSync(pillarsPath)) {
     const pillarsText = fs.readFileSync(pillarsPath, 'utf8');
     for (const id of ['nucleus', 'development', 'legal', 'finance', 'ai', 'mycelium']) {
-      if (!new RegExp(`\\b${id}:\\s*\\{`).test(pillarsText)) {
+      const m = pillarsText.match(new RegExp(`\\n  ${id}:\\s*\\{[\\s\\S]*?\\n  \\},`));
+      if (!m) {
+        errors.push(`[PARITY-PILLAR-MODEL] Syntrophic-AI/src/lib/pillars.ts: missing pillar '${id}'`);
+        continue;
+      }
+      const block = m[0];
+      const expectedStatus = id === 'ai' ? 'in-trial' : 'specified';
+      if (!new RegExp(`status:\\s*'${expectedStatus}'`).test(block)) {
         errors.push(
-          `[PARITY-PILLAR-MODEL] Syntrophic-AI/src/lib/pillars.ts: missing Constellation pillar '${id}'`
+          `[PARITY-PILLAR-STATUS] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' must have status '${expectedStatus}'`
         );
+      }
+      if (!/repoUrl:\s*'https:\/\/github\.com\/syntrophic-ai\/syntrophic/.test(block)) {
+        errors.push(
+          `[PARITY-PILLAR-URL] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' repoUrl must point under github.com/syntrophic-ai/syntrophic`
+        );
+      }
+    }
+  }
+
+  // Verify RS-001..RS-004 parity in src/nucleus/data.ts
+  const nucleusDataPath = path.join(saiDir, 'src', 'nucleus', 'data.ts');
+  if (fs.existsSync(nucleusDataPath)) {
+    const nd = fs.readFileSync(nucleusDataPath, 'utf8');
+    for (const rs of ['RS-001', 'RS-002', 'RS-003', 'RS-004']) {
+      if (!nd.includes(`id: "${rs}"`)) {
+        errors.push(`[PARITY-REALITY-SIGNALS] Syntrophic-AI/src/nucleus/data.ts: missing ${rs}`);
       }
     }
   }
@@ -103,13 +140,20 @@ if (fs.existsSync(saiDir)) {
     }
   }
 
-  // Verify Dual-Tab Nucleus Whitepaper & Founding Press Release exist
+  // Verify Nucleus Whitepaper & Founding Press Release content hygiene
   const wpData = path.join(saiDir, 'src', 'whitepaper', 'nucleus-data.ts');
   const prPost = path.join(saiDir, 'public', 'posts', 'open-sourcing-the-syntrophic-nucleus.md');
   if (!fs.existsSync(wpData) || !fs.existsSync(prPost)) {
     errors.push(
       '[PARITY-WHITEPAPER-SURFACE] Syntrophic-AI: missing src/whitepaper/nucleus-data.ts or public/posts/open-sourcing-the-syntrophic-nucleus.md'
     );
+  } else {
+    const pr = fs.readFileSync(prPost, 'utf8');
+    if (/\bMIT\b/.test(pr) || /Open Simulation Prototype/i.test(pr)) {
+      errors.push(
+        '[PARITY-PRESS-RELEASE] Syntrophic-AI/public/posts/open-sourcing-the-syntrophic-nucleus.md: contains stale MIT license or Open Simulation Prototype claim'
+      );
+    }
   }
 }
 
@@ -120,5 +164,5 @@ if (errors.length > 0) {
 
 const skipNote = skipped.length > 0 ? ` (skipped absent siblings: ${skipped.join(', ')})` : '';
 console.log(
-  `ecosystem-parity PASS: ${checked.length} sibling repositories verified in singular-vision parity${skipNote}.`
+  `ecosystem-parity PASS: ${checked.length} sibling repositories verified in unified-monograph parity${skipNote}.`
 );

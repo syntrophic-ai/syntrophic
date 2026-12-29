@@ -1,10 +1,10 @@
 <!--
 provenance:
-  source: distilled from mycelium/ONTOLOGY.md, covest-substrate, and Syntrophic-Futures (living/decisions/0001)
+  source: distilled from mycelium ontology & precursor research synthesis (living/decisions/0001, 0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 2-constitutional
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-29
 -->
 
 # 02 — The Shared Grammar
@@ -17,11 +17,11 @@ This document states the bare conceptual language of a syntrophic system—the m
 
 Every Syntrophic model recognizes five primary entity kinds without privileging silicon over people or corporations over communities:
 
-1. **Agent:** Any acting or stewarded participant—a human individual, a household, a constituted organisation (cooperative, company, trust, municipality), a software/AI participant, or a formally represented ecological body (such as a watershed trust).
+1. **Agent:** Any acting or stewarded participant—a human individual, a household, a constituted organization (cooperative, company, trust, municipality), a software/AI participant, or a formally represented ecological body (such as a watershed trust).
 2. **Resource:** Any stock, input, residual, capability, or flow—water, soil carbon, housing stock, capital, compute, craft skill, or verified knowledge. Naming something a resource implies no market price.
 3. **Process:** Work or metabolism that takes resources in and yields transformed outputs—fermenting grain, hosting guests, restoring a riparian corridor, clearing mutual credit, or running a system-dynamics simulation.
 4. **Relationship:** A standing structural connection between two or more entities that persists across individual transactions.
-5. **Cycle:** A recurring closed or spiralling loop of transformation among **two or more** distinct agents. A single isolated actor is never a syntrophic cycle.
+5. **Cycle:** A recurring closed or spiraling loop of transformation among **two or more** distinct agents. A single isolated actor is never a syntrophic cycle.
 
 ---
 
@@ -58,8 +58,8 @@ Where an irreducible residual has no safe downstream receiver yet, the system mu
 When value, commitments, or signals cross between participants, what crosses has one of three distinct natures. Respecting the difference prevents both technocratic illusions and architectural dead ends:
 
 - **Informational:** Bytes, models, designs, and messages. Software can carry, verify, and reproduce the whole crossing directly.
-- **Material:** Physical matter, land, water, food, human labour, and embodied care. **Software cannot witness physical reality directly** `[established: epistemic boundary]`—it can only record attributable claims, sensor readings, and human/third-party witness statements that a physical event occurred.
-- **Obligational:** Changes in what two or more parties legally, financially, or civically owe one another—property titles, trust beneficiary positions, fractional revenue-share rights, credit balances, Return Agreements, and council mandates. Obligational state belongs jointly to its parties under explicit legal and governance rules; bare transport protocols (`mycelium`) deliberately stay free of it, routing obligational truth cleanly to `syntrophic-legal` and `syntrophic-finance` substrates.
+- **Material:** Physical matter, land, water, food, human labor, and embodied care. **Software cannot witness physical reality directly** `[established: epistemic boundary]`—it can only record attributable claims, sensor readings, and human/third-party witness statements that a physical event occurred.
+- **Obligational:** Changes in what two or more parties legally, financially, or civically owe one another—property titles, trust beneficiary positions, fractional revenue-share rights, credit balances, Return Agreements, and council mandates. Obligational state belongs jointly to its parties under explicit legal and governance rules; bare transport protocols (`domains/mycelium`) deliberately stay free of it, routing obligational truth cleanly to `domains/legal` and `domains/finance`.
 
 ---
 
@@ -68,19 +68,19 @@ When value, commitments, or signals cross between participants, what crosses has
 To prevent single-metric extraction—where financial gain masks soil exhaustion, cultural erasure, or community burnout—Syntrophic systems evaluate flows across **six canonical capitals**:
 
 1. **Ecological (Natural):** Watersheds, soil fertility, biodiversity, carbon/nutrient cycles, biophysical regenerative capacity.
-2. **Social:** Reciprocal trust, neighbourhood cohesion, mutual-aid networks, conflict-healing capacity.
+2. **Social:** Reciprocal trust, neighborhood cohesion, mutual-aid networks, conflict-healing capacity.
 3. **Human:** Physical and psychological health, lived skill, agency, care capacity, dignity.
 4. **Cultural & Intellectual:** Living traditions, open scientific memory, shared designs, craft heritage, artistic vitality.
 5. **Infrastructural (Manufactured):** Shelter, corridors, energy/water utilities, tools, civic spaces, digital substrates.
 6. **Financial:** Liquid capital, credit, reserves, fractional equity, productive cashflows.
 
-*(Profile Note: Lightweight inter-organisational protocols such as `mycelium` may declare a 5-capital operational projection—folding Human and Social or Cultural and Intellectual—provided the mapping to this 6-capital baseline is explicit.)*
+*(Profile Note: Lightweight inter-organizational protocols such as `domains/mycelium` may declare a 5-capital operational projection—folding Human and Social or Cultural and Intellectual—provided the mapping to this 6-capital baseline is explicit.)*
 
 Three language-level invariants govern every multi-capital statement:
 
 - **Vector, Never Aggregated:** Capitals are read simultaneously as a directional vector. Collapsing six capitals into a single composite score—or claiming fixed unmeasured multipliers—is forbidden.
 - **Absent Is Not Zero:** An unassessed capital MUST be omitted or marked `*not estimated*`, never recorded as `0`. Unmeasured and neutral are fundamentally different claims.
-- **Mandatory Scale & Epistemic Basis + Non-Harm Floor:** Every assessed figure declares its `scale` (`ordinal | normalised | absolute` with `unit`) and its `basis` (`measured | estimated | self-reported | modelled`). Under Syntrophic Zone and project certification, material harm to any capital is a non-averageable failure that financial surplus elsewhere cannot excuse.
+- **Mandatory Scale & Epistemic Basis + Non-Harm Floor:** Every assessed figure declares its `scale` (`ordinal | normalized | absolute` with `unit`) and its `basis` (`measured | estimated | self-reported | modeled`). Under Syntrophic Zone and project certification, material harm to any capital is a non-averageable failure that financial surplus elsewhere cannot excuse.
 
 ---
 

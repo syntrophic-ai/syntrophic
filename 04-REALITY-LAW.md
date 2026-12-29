@@ -4,7 +4,7 @@ provenance:
   claim-status: proposal
   operational-status: exercised-method
   pace-layer: 2-constitutional
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-29
 -->
 
 # 04 — Reality-Alignment & Self-Correction Law
@@ -33,8 +33,8 @@ We write boldly about the world we are building—without defensive apologies an
 | Status | Meaning |
 |---|---|
 | `observed-operation` (`Live`) | Running in production or physical territory with dated, externally checkable records. |
-| `in-trial` (`In Trial`) | Operating with real users, stewards, or capital in a bounded closed beta or field pilot. |
-| `exercised-method` (`Prototype / Verified Gate`) | Runnable code kernel, conformance suite, or structured design protocol executed and verified on real fixtures, not yet deployed as an ongoing service. |
+| `in-trial` (`In Trial`) | Operating with real users, stewards, or partners in a bounded research trial or field pilot. |
+| `exercised-method` (`Prototype / Verified Gate`) | Real runnable runtime or protocol implementation executed and verified on real fixtures (never mock cryptographic stubs or bare boolean validators), not yet deployed as an ongoing service. |
 | `specified` (`Specified`) | Designed in prose, math, legal templates, or schemas; not yet operating. |
 | `archival` (`Archived`) | Frozen historical snapshot preserved for provenance; no longer active authority. |
 
@@ -48,10 +48,10 @@ We write boldly about the world we are building—without defensive apologies an
    - **Syntropy** (*syn-tropos*) names convergent future-pull / anticipatory direction (`SYN-005`).
    - **Syntrophy** (*syn-trophē*) names cross-feeding metabolic pull (`SYN-006`).
    - **`syntrophic`** is our canonical ecosystem adjective. **`syntropic`** is never a stylistic synonym for `syntrophic`; use `syntropic` *only* when referring specifically to Ernst Götsch's *syntropic agroforestry* or historical physics papers.
-2. **Thermodynamic Precision:** Open living systems maintain order through continuous energy throughput while radiating low-grade heat to space `[established: Prigogine]`. Never confuse thermodynamic heat dissipation with dumping socioeconomic or ecological harm onto neighbouring communities, and never offer physics or microbiology as automatic proof that a human social design is just (*"People are not photons"*).
+2. **Thermodynamic Precision:** Open living systems maintain order through continuous energy throughput while radiating low-grade heat to space `[established: Prigogine]`. Never confuse thermodynamic heat dissipation with dumping socioeconomic or ecological harm onto neighboring communities, and never offer physics or microbiology as automatic proof that a human social design is just (*"People are not photons"*).
 3. **No Unmeasured Multipliers & No Circular Self-Echo:**
    - Unmeasured value multipliers (such as the retired `2.8x` / `1.8x` / `1.15x` figures) are permanently barred in every form. Compounding may be described only by naming the concrete feedback mechanism, unit, timescale, and saturation limit.
-   - **Anti-Echo Rule:** Ten Syntrophic repositories or notes repeating the same claim equal **one internal hypothesis, zero independent corroboration**. Empirical precedents must pass **The Vienna Test**: *named place + named organisation + dated, primary-source checkable outcome + honest boundary limits*.
+   - **Anti-Echo Rule:** Ten Syntrophic repositories or notes repeating the same claim equal **one internal hypothesis, zero independent corroboration**. Empirical precedents must pass **The Vienna Test**: *named place + named organization + dated, primary-source checkable outcome + honest boundary limits*.
 
 ---
 

@@ -39,6 +39,24 @@ const BANNED_OPERATIONAL_OVERCLAIMS = [
   /\bsmart contracts enforce allocation\b/i,
 ];
 
+const HISTORICAL_ADR_FILES = new Set([
+  'living/decisions/0001-founding-reconciliation.md',
+  'living/decisions/0002-unified-monograph-and-ontological-primitives.md',
+]);
+
+const BANNED_UK_SPELLING =
+  /\b(?:inter-)?organisational\b|\bneighbourhoods?\b|\bneighbours?\b|\bneighbouring\b|\bhonour(?:s|ed|ing)?\b|\blabour\b|\b25-metre\b|\bmodelled\b|\bnormalised\b|\bspiralling\b|\brecognised\b|\blicences?\b/i;
+
+const BANNED_RETIRED_PHRASES = [
+  /\bzero-interest\b/i,
+  /\bIron Collateral Firewall\b/i,
+  /\bed25519-mock\b/i,
+  /\b346 verified (?:local )?operators\b/i,
+  /\b48 live coupling-discovery\b/i,
+  /\bclosed beta\b/i,
+  /\bOCEANVX\//i,
+];
+
 const errors = [];
 const mdFiles = walkMarkdown(root).sort();
 
@@ -78,6 +96,20 @@ for (const file of mdFiles) {
       const m = prose.match(re);
       if (m) {
         errors.push(`[PROSE-OVERCLAIM] ${rel}: unverified present-tense operational claim ("${m[0]}")`);
+      }
+    }
+  }
+
+  // Arm 5: American English & retired-dogma guards across active prose (excluding immutable historical ADRs & overturned ledgers)
+  if (!LAW_AND_MEMORY_EXEMPT.has(rel) && !HISTORICAL_ADR_FILES.has(rel)) {
+    const uk = prose.match(BANNED_UK_SPELLING);
+    if (uk) {
+      errors.push(`[PROSE-US-ENGLISH] ${rel}: use American English instead of "${uk[0]}"`);
+    }
+    for (const re of BANNED_RETIRED_PHRASES) {
+      const m = prose.match(re);
+      if (m) {
+        errors.push(`[PROSE-RETIRED] ${rel}: retired dogma or private slug ("${m[0]}")`);
       }
     }
   }

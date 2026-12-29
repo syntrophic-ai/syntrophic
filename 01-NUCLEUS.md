@@ -4,7 +4,7 @@ provenance:
   claim-status: proposal
   operational-status: specified
   pace-layer: 1-nucleus
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-29
 -->
 
 # 01 — The Nucleus
@@ -17,7 +17,7 @@ This document is the constitutional root of the Syntrophic ecosystem. Every sibl
 
 Humanity now possesses extraordinary creative instruments—planetary communication, programmable finance, precision ecological science, and frontier artificial intelligence. Yet most inherited institutions still run on a **push**. Legacy engines push forward from sunk costs, yesterday's balance sheets, and narrow single-metric optimization. Pointed along that old vector, even brilliant tools merely make outdated, extractive machinery faster at exhausting the places and people inside it.
 
-The world allows for far richer forms of organisation than we have yet built (`SYN-002`). One question drives all Syntrophic work:
+The world allows for far richer forms of organization than we have yet built (`SYN-002`). One question drives all Syntrophic work:
 
 > **How do we design living systems—from a single parcel or enterprise to whole cities and bioregions—where human and technological presence leaves every place more capable of life, agency, and prosperity than before?**
 
@@ -42,11 +42,11 @@ Without syntrophy, syntropy is a vision with no metabolism to feed it. Without s
 
 ## 2. Alchemizing Orphaned Capacity & Biomimetic Intelligence (`SYN-007`)
 
-In nature, "waste" is simply an orphaned output—an energy or material gradient waiting for a coupled partner. In human economies, systemic hardship—degraded soil, stranded civic buildings, idle capital, fragmented neighbourhoods, underused human craft—persists because push-systems discard whatever does not fit a single quarterly ledger.
+In nature, "waste" is simply an orphaned output—an energy or material gradient waiting for a coupled partner. In human economies, systemic hardship—degraded soil, stranded civic buildings, idle capital, fragmented neighborhoods, underused human craft—persists because push-systems discard whatever does not fit a single quarterly ledger.
 
 Syntrophic design never romanticizes human suffering and never promises perpetual-motion miracles. Instead, it treats stranded capacity and costly residuals as **design invitations for coupling**:
 
-1. **Separate Capability from Inherited Mechanism (`SYN-008`):** Honour what inherited infrastructure genuinely achieved—clean tap water, literacy, mobility, medicine, commerce—while replacing high-waste delivery mechanisms with coupled, place-intelligent metabolisms.
+1. **Separate Capability from Inherited Mechanism (`SYN-008`):** Honor what inherited infrastructure genuinely achieved—clean tap water, literacy, mobility, medicine, commerce—while replacing high-waste delivery mechanisms with coupled, place-intelligent metabolisms.
 2. **Train Intelligence on Living System Dynamics (`SYN-009`):** Artificial intelligence is not an alien threat to keep on a 19th-century leash; it is humanity's newest organ of systemic perception. Instead of optimizing legacy click-rates or extractive margins, Syntrophic AI systems are architected around biomimetic pull dynamics—computing backward from multi-capital viability constraints and surfacing hidden waste-to-nourishment couplings across whole communities and supply networks, while human beings hold moral responsibility and final decision authority.
 
 ---
@@ -55,9 +55,9 @@ Syntrophic design never romanticizes human suffering and never promises perpetua
 
 Regenerative proposals are routinely misread through an exhausted 20th-century binary: either extractive shareholder capitalism (which liquefies land and displaces communities) or centralized socialism (which suffocates entrepreneurship, price discovery, and personal agency). Syntrophic occupies **higher ground, not middle ground**—architecting the deliberate coexistence and mutual reinforcement of dynamic market enterprise and permanent commons stewardship.
 
-Left alone, non-market community stewardship often starves for capital ($\Delta G > 0$, remaining small and fragile). Left alone, market hospitality and real-estate tokenization often trigger speculative gentrification that destroys the ecological beauty and local culture that created value in the first place. Coupling them solves both failures through the **Two-Layer Coupled Capital Engine** (`SYN-011`):
+Left alone, grant-dependent community stewardship often starves for upfront capital, remaining small and fragile. Left alone, market hospitality and real-estate syndication often trigger speculative gentrification that erodes the ecological beauty and local culture that created value in the first place. Coupling them addresses both failures through the **Two-Layer Coupled Capital Engine** (`SYN-011`):
 
-1. **The Stewardship Root (Protected Floor & Organizational Closure):** Underlying watershed integrity, ecological covenants, and an inhabitant living floor (secure non-speculative housing tenure, food/utility corridors, and local standing) are anchored in jurisdiction-real legal charters—Community Land Trusts, *fideicomisos*, Perpetual Purpose Trusts, and cooperative vetoes. The root cannot be flipped to displace the people who inhabit and tend the place.
+1. **The Stewardship Root (Protected Floor & Organizational Closure):** Underlying watershed integrity, ecological covenants, and an inhabitant living floor (secure non-speculative housing tenure, food/utility corridors, and local standing) are anchored in jurisdiction-adapted legal charters—Community Land Trusts, *fideicomisos*, Perpetual Purpose Trusts, and cooperative vetoes—structured with local counsel to isolate long-horizon place continuity from routine speculative operating debt (trading lower land-collateral leverage for greater tenure stability).
 2. **The Fractional Market Canopy (Dynamic Enterprise & Co-Ownership):** Growing directly atop and coupled to that protected root, courageous builders launch vibrant market offerings—regenerative hospitality, culinary and cultural experiences, wellness, craft manufacturing, agriculture, and technology—capitalized through hybrid stacks and **compliant fractional or tokenized real-estate and city-ecosystem instruments**. Returns flow from genuine productive cashflows rather than displacement, while inhabitants progressively earn fractional equity in the wider business ecosystem they bring to life.
 
 Market velocity pulls capital and creative energy into regeneration; stewardship closure ensures prosperity compounds locally across generations rather than leaking away.
@@ -83,7 +83,7 @@ A living forest does not wait for a global treaty to sprout its first seed, and 
 
 Waves follow equations; microbes follow chemistry; **human beings choose** (`SYN-015`). Every Syntrophic technology, contract, and settlement stands on four non-negotiable human commitments:
 
-1. **Protection Before Reconciliation (Threshold of Harm, `SYN-016`):** Living plurality welcomes sharp disagreement, difference, and refusal. The threshold is crossed only when conduct or design materially violates or credibly threatens bodily/psychological integrity, basic rights, equal standing, supported agency, or ecological regenerative capacity. Personal safety boundaries are never subject to a collective vote.
+1. **Cultural Respect & Protection Before Reconciliation (Threshold of Harm, `SYN-016`):** We honor every living culture and welcome sharp disagreement, difference, and refusal. The threshold is crossed only when conduct or design materially violates or credibly threatens bodily/psychological integrity, basic rights, equal standing, supported agency, or ecological regenerative capacity requiring verifiable repair. Personal safety boundaries are never subject to a collective vote.
 2. **Borrowed, Bounded, Recallable Authority (`SYN-017`):** Standing follows consequence rather than status or wealth; every governance office is a time-bounded trust, never a permanent identity.
-3. **Belonging Survives Usefulness (`SYN-018`):** Rest, illness, childhood, and elderhood require no productivity justification; human worth is never reduced to a wage or token balance.
+3. **Belonging Survives Usefulness & Lifecycle Roles (`SYN-018`):** Every generation holds an indispensable role at human scale across childhood inquiry, working craft, caregiving, recovery, rest, and elder mentorship; human worth is never reduced to a wage or token balance.
 4. **Cathedral Consciousness (`SYN-019`):** We begin generational work we may never finish ourselves, leaving behind legible records, richer soil, stronger capabilities, and the explicit freedom for future hands to repair, revise, or redirect what they inherit.

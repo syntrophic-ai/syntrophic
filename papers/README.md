@@ -1,19 +1,19 @@
 <!--
 provenance:
-  source: public papers & announcements index derived from 01-NUCLEUS through 05-AI-CONSTITUTION
+  source: public papers & announcements index (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-29
 -->
 
 # Syntrophic Papers & Public Releases
 
-This directory holds public-facing syntheses, whitepapers, and founding announcements derived from the [`01-NUCLEUS.md`](../01-NUCLEUS.md)–[`05-AI-CONSTITUTION.md`](../05-AI-CONSTITUTION.md) constitutional core.
+This directory holds public-facing syntheses derived from the [`01-NUCLEUS.md`](../01-NUCLEUS.md)–[`05-AI-CONSTITUTION.md`](../05-AI-CONSTITUTION.md) constitutional core and [`domains/`](../domains/README.md) specifications.
 
-Papers here live at Pace Layer `3-ecosystem` (outside the 7,500-word Core Load budget of `01`–`05`) while passing the exact same automated provenance, terminology, Concept ID, link, and reality-alignment gates ([`../checks/check.sh`](../checks/check.sh)). Where any sentence in a public paper diverges from `01`–`05` or [`../ECOSYSTEM.yaml`](../ECOSYSTEM.yaml), the constitutional core and machine-readable registry govern.
+Papers here live at Pace Layer `3-ecosystem` (outside the 7,500-word Core Load budget of `01`–`05`) while passing the exact same automated provenance, terminology, American-English, Concept ID, link, and reality-alignment gates ([`../checks/check.sh`](../checks/check.sh)). Where any sentence diverges from `01`–`05` or [`../ECOSYSTEM.yaml`](../ECOSYSTEM.yaml), the constitutional core and machine-readable registry govern.
 
 | Document | Format & Reading Time | Purpose |
 |---|---|---|
-| **[`syntrophic-nucleus-whitepaper.md`](syntrophic-nucleus-whitepaper.md)** | Flagship Vision & Constitutional Whitepaper (~11 pages / ~20 min) | **The Architecture of the Pull:** Full public synthesis uniting *syntropy* and *syntrophy*, the Two-Layer Coupled Capital Engine (Stewardship Root + Fractional Market Canopy), Biomimetic System-Dynamics AI over deterministic records, Scale-Matched Embryogenesis, the Open Constellation, and Algedonic Self-Correction. |
-| **[`founding-press-release.md`](founding-press-release.md)** | Founding Public Announcement (~2 pages / ~5 min) | **Open-Source Release & Pioneer Invitation:** Executive announcement of the five public Syntrophic repositories, exercised Reality Signals (`RS-001`..`RS-003`), Scale-1 Pioneer Pilot invitations, and Syntrophic AI closed beta. |
+| **[`syntrophic-nucleus-whitepaper.md`](syntrophic-nucleus-whitepaper.md)** | Flagship Vision & Constitutional Whitepaper (~20 min) | **The Architecture of the Pull:** Full public synthesis uniting *syntropy* and *syntrophy*, the Two-Layer Coupled Capital Engine, Biomimetic System-Dynamics AI, Scale-Matched Embryogenesis, the unified `domains/` specification suites, and Reality Signals (`RS-001`..`RS-004`). |
+| **[`founding-press-release.md`](founding-press-release.md)** | Founding Public Announcement (~5 min) | **Open-Sourcing the Syntrophic Nucleus:** Aligned 1:1 with `syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus`. |

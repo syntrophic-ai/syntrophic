@@ -176,16 +176,16 @@ provenance:
     },
   },
   {
-    name: 'sibling repository missing upstream Nucleus Whitepaper link',
+    name: 'archived sibling repository missing operational-status: archival',
     gate: 'ecosystem-parity.mjs',
-    expectedTag: '[PARITY-WHITEPAPER-LINK]',
+    expectedTag: '[PARITY-ARCHIVAL-STATUS]',
     mutate(dir) {
       const fakeSiblings = path.join(dir, '_fake_siblings');
       const fakeDev = path.join(fakeSiblings, 'syntrophic-development');
       fs.mkdirSync(fakeDev, { recursive: true });
       fs.writeFileSync(
         path.join(fakeDev, 'README.md'),
-        '# syntrophic-development\n\nReferences syntrophic-ai/syntrophic only without paper link.\n'
+        '# syntrophic-development\n\n<!--\nprovenance:\n  operational-status: exercised-method\n-->\n\nSee syntrophic-ai/syntrophic.\n'
       );
       this.extraArgs = ['--siblings-dir', fakeSiblings];
     },

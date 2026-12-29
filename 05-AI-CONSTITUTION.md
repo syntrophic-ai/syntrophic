@@ -4,7 +4,7 @@ provenance:
   claim-status: proposal
   operational-status: specified
   pace-layer: 2-constitutional
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-29
 -->
 
 # 05 — The Biomimetic AI Constitution
@@ -21,8 +21,8 @@ Following Donella Meadows's hierarchy of system leverage points, tuning low-leve
 
 1. **Backward Viability & Adjoint Reasoning (*Temporal Pull — Syntropy*):** Given a human-chosen future horizon—a flourishing watershed, a solvent regenerative hospitality micro-economy, a 30-year housing and agroforestry corridor—AI works backward from multi-capital viability constraints to identify which present bottlenecks, legal structures, and sequencing steps matter most today.
 2. **Metabolic & Want–Have Coupling (*Relational Pull — Syntrophy*):** Scanning across diverse, independent participants (farms, builders, hospitality operators, local artisans, municipalities, fractional capital pools) to discover non-obvious **waste-to-resource** and **complementary-function** couplings where one actor's stranded capacity or costly residual pulls another actor's impossible-alone project into viability.
-3. **Bridging Across Difference:** Ranking and synthesis mechanisms surface shared concrete tasks and overlapping practical consensus across neighbours or organisations that disagree ideologically—convening collaborators around a shared strip of reality rather than amplifying outrage.
-4. **Silence Over Fabricated Noise:** Adopted from our `vision-workspace` fire-tests: when evidence or graph grounding is insufficient to support a genuine coupling or causal claim, **silence (`no candidate emitted`) is a first-class, successful computation**—never padded with plausible-sounding slop.
+3. **Bridging Across Difference:** Ranking and synthesis mechanisms surface shared concrete tasks and overlapping practical consensus across neighbors or organizations that disagree ideologically—convening collaborators around a shared strip of reality rather than amplifying outrage.
+4. **Silence Over Fabricated Noise:** Grounded in our offline 436-node coupling-benchmark evaluations (`RS-002`): when evidence or graph grounding is insufficient to support a genuine coupling or causal claim, **silence (`no candidate emitted`) is a first-class, successful computation**—never padded with plausible-sounding slop.
 
 ---
 
