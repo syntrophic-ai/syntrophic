@@ -198,7 +198,7 @@ How do we train and deploy artificial intelligence so it serves this living tran
 Donella Meadows demonstrated `[established: system dynamics]` that tweaking low-level parameters inside a flawed system (subsidies, minor tax rates, faster status-quo execution) sits at the bottom of systemic leverage. High-leverage interventions transform **who sees what feedback in time, how independent actors self-organize, and what goal the system optimizes**.
 
 ### 5.1 Five Biomimetic AI Capabilities (`05-AI-CONSTITUTION.md` §1, `domains/intelligence/`)
-Instead of optimizing attention capture or isolated firm margin, Syntrophic AI engines and formal specifications (`syntrophic.ai/llm` and [`domains/intelligence/`](../domains/intelligence/README.md)) are architected around five living system-dynamics operations:
+Instead of optimizing attention capture or isolated firm margin, our Reciprocal AI R&D program (`syntrophic.ai/intelligence`, `in-development` under `SYN-008` polymorphic candidate architectures) and formal specifications ([`domains/intelligence/`](../domains/intelligence/README.md)) orient machine reasoning around five living system-dynamics operations:
 
 1. **Multi-Capital Backward Viability Kernels (*Syntropy*, `DOM-INT-001`):** Starting from a community's chosen 10-to-30-year Six-Capital horizon, AI computes set-valued Aubin viability constraint tubes over non-aggregable floors — never collapsing living floors into a single scalar payoff.
 2. **Cadence-Buffered Metabolic Coupling Discovery (*Syntrophy*, `DOM-DEV-004`):** Scanning consented resource profiles across farms, kitchens, builders, clinics, municipalities, and fractional credit pools to uncover non-obvious **waste-to-resource** couplings verified for seasonal storage-buffer feasibility.
@@ -262,7 +262,7 @@ flowchart TD
     CORE ==> MYC
     CORE ==> INT
     CORE ==> SOC
-    INT -.->|"In Trial: syntrophic.ai"| CORE
+    INT -.->|"In R&D: syntrophic.ai/intelligence"| CORE
     SPORE -.->|"3-Watershed Promotion / Compost"| CORE
 ```
 
@@ -283,7 +283,7 @@ Foundational manifestos usually die in one of two ways. Either they harden into 
 Syntrophic is engineered as a **cybernetically self-correcting literature** (`04-REALITY-LAW.md`), governed by four enforceable mechanisms:
 
 ### 8.1 Confident Engineering Honesty (Dual-Axis Status Law & The Vienna Test)
-We speak with bold builder optimism about our design horizon while maintaining zero tolerance for fabricated traction or unmeasured hype multipliers. Every Syntrophic document and pillar declares **Epistemic Claim Status** (`established`, `contested`, `inference`, `analogy`, `proposal`, `speculation`) alongside **Operational Reality Status** (`observed-operation`, `in-trial`, `exercised-method`, `specified`, `archival`). Ten internal documents repeating an idea equal one internal hypothesis — never independent proof — and external empirical claims must pass **The Vienna Test** (*named place + named organization + dated primary-source outcome + honest boundary limits*).
+We speak with bold builder optimism about our design horizon while maintaining zero tolerance for fabricated traction or unmeasured hype multipliers. Every Syntrophic document and pillar declares **Epistemic Claim Status** (`established`, `contested`, `inference`, `analogy`, `proposal`, `speculation`) alongside **Operational Reality Status** (`observed-operation`, `in-trial`, `exercised-method`, `in-development`, `specified`, `archival`). Ten internal documents repeating an idea equal one internal hypothesis — never independent proof — and external empirical claims must pass **The Vienna Test** (*named place + named organization + dated primary-source outcome + honest boundary limits*).
 
 ### 8.2 Four Algedonic Reality Signals Wired Into v1.0 (`RS-001`..`RS-004`)
 Borrowing Stafford Beer's cybernetic **algedonic channel**, internal benchmark findings and historical-formation syntheses propagate into `living/reality-signals/` (with offline synthetic benchmarks explicitly disclosed as `proposal` / `specified` rather than live external operations):

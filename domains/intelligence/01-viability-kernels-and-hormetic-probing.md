@@ -14,7 +14,7 @@ provenance:
 
 Classical Pontryagin optimal control differentiates a **single scalar payoff** $J(x, u)$ using backward costate/adjoint equations. That violates [`SYN-025`](../../02-GRAMMAR.md), which forbids collapsing the Six-Capital Vector (`Ecological`, `Social`, `Human`, `Cultural & Intellectual`, `Infrastructural`, `Financial`) into a weighted scalar score.
 
-- **`DOM-INT-001` — Non-Scalar Multi-Capital Viability Kernel:** Following Jean-Pierre Aubin's Viability Theory `[established: mathematical control theory]`, Syntrophic AI operates backward from a **constraint set** $K = \{x \mid \forall k \in \{1..6\}: x_k \ge F_k\}$ rather than maximizing a single scalar score. Given an explicit dynamical transition model $x_{t+1} = f(x_t, u_t, \xi_t)$ running on **Plane A** (deterministic solver / interval propagator — never prose guesswork), the finite-horizon Viability Kernel is:
+- **`DOM-INT-001` — Non-Scalar Multi-Capital Viability Kernel:** Following Jean-Pierre Aubin's Viability Theory `[established: mathematical control theory]`, a conformant Reciprocal AI solver evaluates backward from a **constraint set** $K = \{x \mid \forall k \in \{1..6\}: x_k \ge F_k\}$ rather than maximizing a single scalar score. Given an explicit dynamical transition model $x_{t+1} = f(x_t, u_t, \xi_t)$ running on **Plane A** (deterministic solver / interval propagator — never prose guesswork), the finite-horizon Viability Kernel is:
 
 $$\mathcal{V}(T) = \Bigl\{x_0 \;\Big|\; \exists\, u_{0:T-1} \text{ s.t. } \forall t \in [0,T],\; \forall k \in \{1..6\}:\; x_k(t) \ge F_k\Bigr\}$$
 
@@ -22,13 +22,15 @@ Where $F_k$ is the non-averageable living floor for capital $k$ (marked `"not_es
 
 ## 2. Continuous Hormetic Stress-Probing
 
-- **`DOM-INT-002` — Hormetic Stress-Probing Operator:** Alongside scheduled 183-day Disturbance Audits (`04-REALITY-LAW.md` §4.3), Syntrophic AI continuously perturbs candidate trajectories across bounded shock families $\Delta \xi \in \Xi_{\text{hormetic}}$:
+- **`DOM-INT-002` — Hormetic Stress-Probing Operator:** Alongside scheduled 183-day Disturbance Audits (`04-REALITY-LAW.md` §4.3), the stress-probing operator perturbs candidate trajectories across bounded shock families $\Delta \xi \in \Xi_{\text{hormetic}}$:
   1. **Hydrological / Climate Shock:** Multi-year dry-season recharge drop (e.g., `-25%` to `-45%`).
   2. **Coupling Partner Dropout:** Loss of a primary upstream waste/water/freight supplier (`SYN-022`).
   3. **Financial Liquidity / Exit Run:** Simultaneous demand drop (`-35%` to `-50%`) plus cooperative redemption-queue stress (`DOM-FIN-005`).
   4. **Statutory Delay:** Extended permitting, notarial, or lockup delay on `legal_clock` (`SYN-026`).
 
 For each capital $k$, the operator reports the **minimum margin-to-floor-breach interval** $[\mu_{k,\text{low}}, \mu_{k,\text{high}}]$ where $\mu_k = \min_t (x_k(t) - F_k)$, highlighting the thinnest structural seam while reinforcement is still inexpensive.
+
+> **Open R&D Frontier (`SYN-008`):** Exact 6-dimensional Aubin kernels hit severe dimensionality limits when `Social` and `Cultural` floors are non-smooth. Active R&D compares tractable interval/constraint approximations against simplified low-dimensional models to prevent both silent scalarization and a hidden simulator priesthood.
 
 ## 3. Formal Pass / Fail Counterexample Table
 

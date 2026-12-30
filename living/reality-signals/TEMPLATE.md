@@ -16,7 +16,7 @@ Copy this file to `living/reality-signals/RS-NNN-<short-slug>.md` whenever a rea
 provenance:
   source: <originating repo, pilot site, or review>
   claim-status: <established | inference | proposal>
-  operational-status: <observed-operation | in-trial | exercised-method | specified>
+  operational-status: <observed-operation | in-trial | exercised-method | in-development | specified>
   pace-layer: 4-living-signal
   last-reviewed: YYYY-MM-DD
 -->

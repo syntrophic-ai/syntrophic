@@ -32,3 +32,5 @@ A raw language model emitting `"confidence: 0.85"` produces fluent tokens, not e
 | `INT-SG-03` | LLM self-reports `[0.85, 0.92]` in prose with `estimator_kind: "llm_self_report"` (no Plane A calibration) | `silenced` | `UNCALIBRATED_LLM_CONFIDENCE` |
 | `INT-SG-04` | `ecological` recharge marked `"not_estimated"` on a Day-1 pioneer parcel | `instrumentation_quest` | `MISSING_CAPITAL_TRIAGE` |
 | `INT-SG-05` | Assessed `social` floor breached despite 5 independent primary origins and calibrated `[0.90, 0.96]` | `rejected` | `LIVING_FLOOR_BREACH` |
+
+> **Open R&D Frontier (`SYN-008`):** Day-1 small-$N$ parcels rarely have exchangeable historical samples for conformal calibration. Active R&D tests how conservative prior bounds, structured field checklists, and `instrumentation_quest` triage unblock pioneers without false confidence or nagging paperwork.

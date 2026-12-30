@@ -35,3 +35,5 @@ provenance:
 | `INT-MEM-03` | Evaluation probe detects model recalling post-cutoff benchmark answers | `void_benchmark` | `POST_CUTOFF_LEAKAGE_DETECTED` |
 | `INT-MEM-04` | Quantitative site comparison omits the `*not estimated*` column | `invalid` | `MISSING_NOT_ESTIMATED_COLUMN` |
 | `INT-MEM-05` | Memory summary strips recorded minority dissent from a ratified council decision | `invalid` | `DISSENT_RECORD_DROPPED` |
+
+> **Open R&D Frontier (`SYN-008`):** Two live questions remain open in R&D: *(1)* privacy-preserving cross-boundary excerpt matching without introducing a central broker, and *(2)* whether Socratic trade-off prompting measurably builds 12-month human mastery rather than fatiguing busy practitioners.

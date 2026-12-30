@@ -17,6 +17,7 @@ const ALLOWED_OPERATIONAL = new Set([
   'observed-operation',
   'in-trial',
   'exercised-method',
+  'in-development',
   'specified',
   'archival',
 ]);

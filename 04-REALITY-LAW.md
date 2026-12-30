@@ -35,6 +35,7 @@ We write boldly about the world we are building—without defensive apologies an
 | `observed-operation` (`Live`) | Running in production or physical territory with dated, externally checkable records. |
 | `in-trial` (`In Trial`) | Operating with real users, stewards, or partners in a bounded research trial or field pilot. |
 | `exercised-method` (`Prototype / Verified Gate`) | Real runnable runtime or protocol implementation executed and verified on real fixtures (never mock cryptographic stubs or bare boolean validators), not yet deployed as an ongoing service. |
+| `in-development` (`In Development`) | Active engineering R&D underway against a published Ring-2 specification and offline benchmark fixtures, with competing mechanisms under evaluation and zero live external user trial or production deployment claimed. |
 | `specified` (`Specified`) | Designed in prose, math, legal templates, or schemas; not yet operating. |
 | `archival` (`Archived`) | Frozen historical snapshot preserved for provenance; no longer active authority. |
 

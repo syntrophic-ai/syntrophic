@@ -145,7 +145,7 @@ if (!fs.existsSync(ecoPath)) {
     }
   }
   const statusMatches = [...ecoText.matchAll(/^\s*operational_status:\s*"([^"]+)"/gm)];
-  const allowedOp = new Set(['observed-operation', 'in-trial', 'exercised-method', 'specified', 'archival']);
+  const allowedOp = new Set(['observed-operation', 'in-trial', 'exercised-method', 'in-development', 'specified', 'archival']);
   for (const sm of statusMatches) {
     if (!allowedOp.has(sm[1])) {
       errors.push(`[REGISTRY-ECO-STATUS] ECOSYSTEM.yaml contains invalid operational_status '${sm[1]}'`);

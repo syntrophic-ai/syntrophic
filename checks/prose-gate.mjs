@@ -37,11 +37,14 @@ const BANNED_OPERATIONAL_OVERCLAIMS = [
   /\bzones operational\b/i,
   /\bmarshall islands dao formed\b/i,
   /\bsmart contracts enforce allocation\b/i,
+  /\bactive research trials?\b/i,
 ];
 
 const HISTORICAL_ADR_FILES = new Set([
   'living/decisions/0001-founding-reconciliation.md',
   'living/decisions/0002-unified-monograph-and-ontological-primitives.md',
+  'living/decisions/0003-three-ring-antifragile-evolutionary-ontology.md',
+  'living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md',
 ]);
 
 const BANNED_UK_SPELLING =
@@ -90,8 +93,8 @@ for (const file of mdFiles) {
     }
   }
 
-  // Arm 4: present-tense operational overclaims barred everywhere outside overturned/declined records
-  if (!rel.startsWith('living/corrections/') && !rel.startsWith('living/declined/')) {
+  // Arm 4: present-tense operational overclaims barred everywhere outside overturned/declined records and historical ADRs
+  if (!rel.startsWith('living/corrections/') && !rel.startsWith('living/declined/') && !HISTORICAL_ADR_FILES.has(rel)) {
     for (const re of BANNED_OPERATIONAL_OVERCLAIMS) {
       const m = prose.match(re);
       if (m) {

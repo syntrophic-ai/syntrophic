@@ -94,7 +94,7 @@ if (!fs.existsSync(saiDir)) {
         continue;
       }
       const block = m[0];
-      const expectedStatus = id === 'ai' ? 'in-trial' : 'specified';
+      const expectedStatus = id === 'ai' ? 'in-development' : 'specified';
       if (!new RegExp(`status:\\s*'${expectedStatus}'`).test(block)) {
         errors.push(
           `[PARITY-PILLAR-STATUS] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' must have status '${expectedStatus}'`

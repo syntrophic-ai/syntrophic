@@ -261,6 +261,15 @@ provenance:
       );
     },
   },
+  {
+    name: 'unverified active research trial claim in active domain prose',
+    gate: 'prose-gate.mjs',
+    expectedTag: '[PROSE-OVERCLAIM]',
+    mutate(dir) {
+      const p = path.join(dir, 'domains/intelligence/README.md');
+      fs.appendFileSync(p, '\nOur engine operates an active research trial today.\n');
+    },
+  },
 ];
 
 let failures = 0;

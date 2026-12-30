@@ -20,7 +20,7 @@ Dedicated production runtime infrastructure is being built separately from these
 > - **[Open-Sourcing the Syntrophic Nucleus (Founding Announcement)](papers/founding-press-release.md)** · *(Web Dispatch: [`syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus`](https://syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus))*
 > - **[Six Ring-2 Domain Organs (`domains/`)](domains/README.md)** *(`development`, `legal`, `finance`, `mycelium`, `intelligence`, `societies` — zero mock code)*
 > - **[Ring-3 Frontier Spores (`living/experiments/`)](living/experiments/EXP-DEV-001-seed-calculator-parcel-kit.md)** *(bonded edge trials, starting with `EXP-DEV-001` Seed Calculator V1)*
-> - **Web Companion (`syntrophic.ai`):** [Mediabook](https://syntrophic.ai/mediabook/architecture-of-the-pull) · [Research Library](https://syntrophic.ai/library) · [Syntrophic AI Trial](https://syntrophic.ai/llm) · [Collaborate](https://syntrophic.ai/collaborate)
+> - **Web Companion (`syntrophic.ai`):** [Mediabook](https://syntrophic.ai/mediabook/architecture-of-the-pull) · [Research Library](https://syntrophic.ai/library) · [Reciprocal AI R&D](https://syntrophic.ai/intelligence) · [Collaborate](https://syntrophic.ai/collaborate)
 
 ---
 
@@ -59,7 +59,8 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 
 ## Engineering Status & Stewardship
 
-- **Three-Ring Monograph (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `20/20` negative-mutation checks).
-- **Active Research Trial (`Syntrophic AI`):** `In Trial` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`syntrophic.ai`](https://syntrophic.ai).
-- **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`20/20` single-defect negative-mutation checks).
+- **Three-Ring Monograph (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `21/21` negative-mutation checks).
+- **Public Research Lab Web (`syntrophic.ai`):** `Observed-Operation` (236-concept Library, 22-chapter Digital Mediabook, `/collaborate`).
+- **Reciprocal AI Runtime R&D (`syntrophic.ai/intelligence`):** `In Development` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`living/decisions/0004`](living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md).
+- **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`21/21` single-defect negative-mutation checks).
 - **License:** Prose, formal specifications, and templates in this repository are published under [CC BY-SA 4.0](LICENSE).
