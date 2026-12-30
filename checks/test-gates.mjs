@@ -2,7 +2,7 @@
 /**
  * "Watched Red" Self-Test Suite for Syntrophic Central Repository Gates.
  * Principle: "A green you have not seen go red is unproven."
- * Copies the clean repo to an isolated temp workspace and injects 21 distinct
+ * Copies the clean repo to an isolated temp workspace and injects 22 distinct
  * single-defect mutations, verifying that each gate fails specifically on its
  * intended defect class while the unmodified tree passes cleanly.
  */
@@ -268,6 +268,15 @@ provenance:
     mutate(dir) {
       const p = path.join(dir, 'domains/intelligence/README.md');
       fs.appendFileSync(p, '\nOur engine operates an active research trial today.\n');
+    },
+  },
+  {
+    name: 'retired Syntrophic AI / AI terminology in active core prose',
+    gate: 'prose-gate.mjs',
+    expectedTag: '[PROSE-TERMINOLOGY]',
+    mutate(dir) {
+      const p = path.join(dir, '01-NUCLEUS.md');
+      fs.appendFileSync(p, '\nSyntrophic AI uses AI models today.\n');
     },
   },
 ];

@@ -20,13 +20,13 @@ Dedicated production runtime infrastructure is being built separately from these
 > - **[Open-Sourcing the Syntrophic Nucleus (Founding Announcement)](papers/founding-press-release.md)** · *(Web Dispatch: [`syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus`](https://syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus))*
 > - **[Six Ring-2 Domain Organs (`domains/`)](domains/README.md)** *(`development`, `legal`, `finance`, `mycelium`, `intelligence`, `societies` — zero mock code)*
 > - **[Ring-3 Frontier Spores (`living/experiments/`)](living/experiments/EXP-DEV-001-seed-calculator-parcel-kit.md)** *(bonded edge trials, starting with `EXP-DEV-001` Seed Calculator V1)*
-> - **Web Companion (`syntrophic.ai`):** [Mediabook](https://syntrophic.ai/mediabook/architecture-of-the-pull) · [Research Library](https://syntrophic.ai/library) · [Reciprocal AI R&D](https://syntrophic.ai/intelligence) · [Collaborate](https://syntrophic.ai/collaborate)
+> - **Web Companion (`syntrophic.ai`):** [Mediabook](https://syntrophic.ai/mediabook/architecture-of-the-pull) · [Research Library](https://syntrophic.ai/library) · [Reciprocal Machine Intelligence R&D](https://syntrophic.ai/intelligence) · [Collaborate](https://syntrophic.ai/collaborate)
 
 ---
 
 ## Reading Order & Core Load Budget
 
-Files `01` through `05` form the **Core Load** — capped strictly under **7,500 words total** so any builder, land steward, legal architect, financier, community member, or AI system can hold the entire constitutional foundation in one sitting:
+Files `01` through `05` form the **Core Load** — capped strictly under **7,500 words total** so any builder, land steward, legal architect, financier, community member, or machine intelligence system can hold the entire constitutional foundation in one sitting:
 
 | Order | Document | Pace Layer | Question It Answers |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 | **2** | [`02-GRAMMAR.md`](02-GRAMMAR.md) | `2-constitutional` *(Slow)* | **What Exists in the Language:** Five entity kinds, standing relations vs. crossings, the `Receive → Transform → Offer → Connect` cycle, three boundary natures, the Six-Capital Vector, Dual Clocks, and continuation. |
 | **3** | [`03-INTERSECTIONS.md`](03-INTERSECTIONS.md) | `2-constitutional` *(Slow)* | **How Domains Compose:** Core vs. Domain module separation, the *One Irreducible Commitment* rule, the five minimal conceptual seams (including amended Seam 5), and the Arbiter Test. |
 | **4** | [`04-REALITY-LAW.md`](04-REALITY-LAW.md) | `2-constitutional` *(Slow)* | **How the System Self-Corrects:** Dual-axis status law (evidence × operational reality), naming & bounded analogy rules, the Algedonic Reality-Signal protocol, revision without semantic immunity, and scheduled disturbance audits. |
-| **5** | [`05-AI-CONSTITUTION.md`](05-AI-CONSTITUTION.md) | `2-constitutional` *(Slow)* | **How Intelligence Participates:** Biomimetic pull dynamics, deterministic verifiable records underneath probabilistic AI, range + `*not estimated*` honesty, open scientific memory, and agent onboarding rules. |
+| **5** | [`05-machine intelligence-CONSTITUTION.md`](05-AI-CONSTITUTION.md) | `2-constitutional` *(Slow)* | **How Intelligence Participates:** Biomimetic pull dynamics, deterministic verifiable records underneath probabilistic machine intelligence, range + `*not estimated*` honesty, open scientific memory, and agent onboarding rules. |
 
 ---
 
@@ -59,8 +59,8 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 
 ## Engineering Status & Stewardship
 
-- **Three-Ring Monograph (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `21/21` negative-mutation checks).
+- **Three-Ring Monograph (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `22/22` negative-mutation checks).
 - **Public Research Lab Web (`syntrophic.ai`):** `Observed-Operation` (236-concept Library, 22-chapter Digital Mediabook, `/collaborate`).
-- **Reciprocal AI Runtime R&D (`syntrophic.ai/intelligence`):** `In Development` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`living/decisions/0004`](living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md).
-- **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`21/21` single-defect negative-mutation checks).
+- **Reciprocal Machine Intelligence Runtime R&D (`syntrophic.ai/intelligence`):** `In Development` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`living/decisions/0004`](living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md).
+- **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`22/22` single-defect negative-mutation checks).
 - **License:** Prose, formal specifications, and templates in this repository are published under [CC BY-SA 4.0](LICENSE).

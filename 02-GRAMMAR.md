@@ -17,7 +17,7 @@ This document states the bare conceptual language of a syntrophic system—the m
 
 Every Syntrophic model recognizes five primary entity kinds without privileging silicon over people or corporations over communities:
 
-1. **Agent:** Any acting or stewarded participant—a human individual, a household, a constituted organization (cooperative, company, trust, municipality), a software/AI participant, or a formally represented ecological body (such as a watershed trust).
+1. **Agent:** Any acting or stewarded participant—a human individual, a household, a constituted organization (cooperative, company, trust, municipality), a software/machine intelligence participant, or a formally represented ecological body (such as a watershed trust).
 2. **Resource:** Any stock, input, residual, capability, or flow—water, soil carbon, housing stock, capital, compute, craft skill, or verified knowledge. Naming something a resource implies no market price.
 3. **Process:** Work or metabolism that takes resources in and yields transformed outputs—fermenting grain, hosting guests, restoring a riparian corridor, clearing mutual credit, or running a system-dynamics simulation.
 4. **Relationship:** A standing structural connection between two or more entities that persists across individual transactions.

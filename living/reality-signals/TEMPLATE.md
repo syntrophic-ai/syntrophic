@@ -9,7 +9,7 @@ provenance:
 
 # Algedonic Reality-Signal Template (`RS-NNN`)
 
-Copy this file to `living/reality-signals/RS-NNN-<short-slug>.md` whenever a real-world experiment, legal review, financial kernel test, ecological measurement, community deliberation, or AI benchmark collides with—or materially sharpens—an assumption in `01–05`, `VOCABULARY.md`, or `profiles/`.
+Copy this file to `living/reality-signals/RS-NNN-<short-slug>.md` whenever a real-world experiment, legal review, financial kernel test, ecological measurement, community deliberation, or machine intelligence benchmark collides with—or materially sharpens—an assumption in `01–05`, `VOCABULARY.md`, or `profiles/`.
 
 ```markdown
 <!--

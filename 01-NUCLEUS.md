@@ -15,7 +15,7 @@ This document is the constitutional root of the Syntrophic ecosystem. Every doma
 
 ## 1. The Turn and the Nourishment (`SYN-001`)
 
-Humanity now possesses extraordinary creative instruments—planetary communication, programmable finance, precision ecological science, and frontier artificial intelligence. Yet most inherited institutions still run on a **push**. Legacy engines push forward from sunk costs, yesterday's balance sheets, and narrow single-metric optimization. Pointed along that old vector, even brilliant tools merely make outdated, extractive machinery faster at exhausting the places and people inside it.
+Humanity now possesses extraordinary creative instruments—planetary communication, programmable finance, precision ecological science, and frontier machine intelligence. Yet most inherited institutions still run on a **push**. Legacy engines push forward from sunk costs, yesterday's balance sheets, and narrow single-metric optimization. Pointed along that old vector, even brilliant tools merely make outdated, extractive machinery faster at exhausting the places and people inside it.
 
 The world allows for far richer forms of organization than we have yet built (`SYN-002`). One question drives all Syntrophic work:
 
@@ -47,7 +47,7 @@ In nature, "waste" is simply an orphaned output—an energy or material gradient
 Syntrophic design never romanticizes human suffering and never promises perpetual-motion miracles. Instead, it treats stranded capacity and costly residuals as **design invitations for coupling**:
 
 1. **Separate Capability from Inherited Mechanism (`SYN-008`):** Honor what inherited infrastructure genuinely achieved—clean tap water, literacy, mobility, medicine, commerce—while running polymorphic **`1 Capability : N Competing Mechanisms`** selection so regional and technical mechanisms compete empirically against identical human and ecological floors.
-2. **Train Intelligence on Living System Dynamics (`SYN-009`):** Artificial intelligence is not an alien threat to keep on a 19th-century leash; it is humanity's newest organ of systemic perception. Instead of optimizing legacy click-rates or extractive margins, Syntrophic AI systems are architected around biomimetic pull dynamics—computing backward from multi-capital viability constraints and surfacing hidden waste-to-nourishment couplings across whole communities and supply networks, while contributor memory stays sovereign and the humans who bear the consequences of each decision hold standing, moral responsibility, and final authority within non-votable ecological and safety floors (`SYN-016`, `SYN-017`).
+2. **Train Intelligence on Living System Dynamics (`SYN-009`):** Machine intelligence is not an alien threat to keep on a 19th-century leash; it is humanity's newest organ of systemic perception. Instead of optimizing legacy click-rates or extractive margins, Syntrophic Intelligence systems are architected around biomimetic pull dynamics—computing backward from multi-capital viability constraints and surfacing hidden waste-to-nourishment couplings across whole communities and supply networks, while contributor memory stays sovereign and the humans who bear the consequences of each decision hold standing, moral responsibility, and final authority within non-votable ecological and safety floors (`SYN-016`, `SYN-017`).
 
 ---
 

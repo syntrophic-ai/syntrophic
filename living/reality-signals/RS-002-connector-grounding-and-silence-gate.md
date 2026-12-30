@@ -7,13 +7,13 @@ provenance:
   last-reviewed: 2026-12-29
 -->
 
-# RS-002 — Biomimetic AI Coupling Engines Require Substantive Grounding Excerpts, Silence Gates & Pre-Cutoff Void Gates
+# RS-002 — Biomimetic Machine Intelligence Coupling Engines Require Substantive Grounding Excerpts, Silence Gates & Pre-Cutoff Void Gates
 
 - **Date:** 2026-12-20 *(reclassified 2026-12-29 per [`living/decisions/0002`](../decisions/0002-unified-monograph-and-ontological-primitives.md) as an offline internal corpus benchmark)*
 - **Origin Repo / Field Site:** Offline internal corpus benchmark (`precursor-coupling-benchmark-archive` — 157 internal specification documents, 436-node spec graph distinct from the 236-concept public Library)
 - **Target Concept IDs / Seams:** `SYN-009`, `03-INTERSECTIONS.md` (Seam 5), `05-AI-CONSTITUTION.md` (§1 & §4)
 - **Collision Type:** `validated-refinement`
-- **Recommended Disposition:** `amend-profile` *(codified in [`05-AI-CONSTITUTION.md`](../../05-AI-CONSTITUTION.md) §1 and [`domains/intelligence/02-calibrated-silence-gates-and-instrumentation-quests.md`](../../domains/intelligence/02-calibrated-silence-gates-and-instrumentation-quests.md))*
+- **Recommended Disposition:** `amend-profile` *(codified in [`05-machine intelligence-CONSTITUTION.md`](../../05-AI-CONSTITUTION.md) §1 and [`domains/intelligence/02-calibrated-silence-gates-and-instrumentation-quests.md`](../../domains/intelligence/02-calibrated-silence-gates-and-instrumentation-quests.md))*
 - **Counterexample Antibody Row Added:** `INT-SG-02`, `INT-SG-03`, `INT-SG-04`, `INT-MEM-03` (`domains/intelligence/`)
 
 ## 1. What Was Tested in Offline Simulation

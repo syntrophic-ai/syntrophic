@@ -46,6 +46,7 @@ const HISTORICAL_ADR_FILES = new Set([
   'living/decisions/0003-three-ring-antifragile-evolutionary-ontology.md',
   'living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md',
   'living/decisions/0005-scale-matched-language-and-consequence-standing.md',
+  'living/decisions/0006-syntrophic-name-and-machine-intelligence-terminology.md',
 ]);
 
 const BANNED_UK_SPELLING =
@@ -115,6 +116,33 @@ for (const file of mdFiles) {
       if (m) {
         errors.push(`[PROSE-RETIRED] ${rel}: retired dogma or private slug ("${m[0]}")`);
       }
+    }
+  }
+
+  // Arm 6: Brand & terminology discipline — 'Syntrophic' (not 'Syntrophic AI') and 'machine intelligence' (not 'AI' / 'artificial intelligence')
+  if (
+    !HISTORICAL_ADR_FILES.has(rel) &&
+    !rel.startsWith('living/corrections/') &&
+    !rel.startsWith('living/declined/')
+  ) {
+    const cleaned = prose
+      .replace(/https?:\/\/[^\s)'"`>\]]+/g, '')
+      .replace(/05-AI-CONSTITUTION\.md/g, '')
+      .replace(/profiles\/ai\.md/g, '')
+      .replace(/syntrophic-ai\/[A-Za-z0-9._-]+/gi, '')
+      .replace(/Syntrophic-AI/g, '')
+      .replace(/syntrophic\.ai(?:\/[^\s)'"`>\]]*)?/gi, '')
+      .replace(/human-ai-collaboration/gi, '')
+      .replace(/cooperatives-in-the-ai-age/gi, '')
+      .replace(/cosmolocal-metabolism-and-the-ai-fork/gi, '');
+    const exactSynAi = cleaned.match(/\bSyntrophic\s+AI\b/i);
+    const exactArtInt = cleaned.match(/\bartificial intelligence\b/i);
+    const exactAi = cleaned.match(/\bAI\b/);
+    const hit = exactSynAi || exactArtInt || exactAi;
+    if (hit) {
+      errors.push(
+        `[PROSE-TERMINOLOGY] ${rel}: retired term "${hit[0]}" — use "Syntrophic" (or "Syntrophic Intelligence") and "machine intelligence"`
+      );
     }
   }
 }

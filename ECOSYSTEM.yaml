@@ -56,10 +56,10 @@ domain_pillars:
     domain_path: "domains/intelligence"
     profile: "profiles/ai.md"
     public_runtime: "https://syntrophic.ai/intelligence"
-    commitment: "Formalize non-scalar Aubin Viability Kernels, Hormetic Stress-Probing, calibrated Two-State Silence Gates (instrumentation_quest), 3-tier Open Memory, and Socratic AI invariants; evaluate competing Reciprocal AI runtime mechanisms in active R&D under SYN-008."
+    commitment: "Formalize non-scalar Aubin Viability Kernels, Hormetic Stress-Probing, calibrated Two-State Silence Gates (instrumentation_quest), 3-tier Open Memory, and Socratic Machine Intelligence invariants; evaluate competing Reciprocal Machine Intelligence runtime mechanisms in active R&D under SYN-008."
     claim_status: "proposal"
     operational_status: "in-development"
-    status_note: "Formal specification consolidated in syntrophic/domains/intelligence (CC BY-SA 4.0, specified) plus offline RS-002 Void-Gate benchmark; candidate Reciprocal AI runtime architectures in active R&D at syntrophic.ai/intelligence (in-development; zero live external trials)."
+    status_note: "Formal specification consolidated in syntrophic/domains/intelligence (CC BY-SA 4.0, specified) plus offline RS-002 Void-Gate benchmark; candidate Reciprocal Machine Intelligence runtime architectures in active R&D at syntrophic.ai/intelligence (in-development; zero live external trials)."
     touches_concepts: ["SYN-004", "SYN-009", "SYN-015", "SYN-025"]
 
   - id: "mycelium"

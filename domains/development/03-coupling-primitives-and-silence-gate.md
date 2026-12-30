@@ -23,7 +23,7 @@ Coordination mechanisms are domain-neutral declarative records defining `id`, `v
 ## 2. The Agent Rule (`Seam 1`) & Cadence-Buffer Feasibility (`SYN-026`)
 
 - **`DOM-DEV-004` — Seasonal / Cadence Buffer Check:** Two partners whose residual supply peak and downstream demand peak occur on mismatched `domain_clock` seasons (e.g., autumn harvest prunings vs. spring mulch demand, episodic rain vs. dry-season irrigation) form a valid physical coupling **only** when `buffer_capacity >= cadence_gap_demand` (accounting for conversion and storage losses).
-- Every participant declares `actor_kind` (`human_individual | constituted_organization | software_ai_participant | stewarded_ecological_entity`); AI-proposed couplings always carry `requires_human_ratification: true`.
+- Every participant declares `actor_kind` (`human_individual | constituted_organization | software_ai_participant | stewarded_ecological_entity`); machine intelligence-proposed couplings always carry `requires_human_ratification: true`.
 
 ## 3. Two-State Calibrated Silence Gate (`DOM-INT-003`, `RS-002`)
 
@@ -35,7 +35,7 @@ Aligned with [`../intelligence/02-calibrated-silence-gates-and-instrumentation-q
 
 | Case ID | Input Condition | Expected Outcome | Named Invariant |
 |---|---|---|---|
-| `DEV-SG-01` | `pre-arrival-carrying-capacity`: 3 independent primary origins, calibrated `[0.84, 0.92]`, assessed & unbreached | `emitted` (`requires_human_ratification` if AI) | Silence Gate cleared |
+| `DEV-SG-01` | `pre-arrival-carrying-capacity`: 3 independent primary origins, calibrated `[0.84, 0.92]`, assessed & unbreached | `emitted` (`requires_human_ratification` if Machine Intelligence) | Silence Gate cleared |
 | `DEV-SG-02` | Only 2 independent primary origins when `minIndependentOrigins = 3` | `silenced` | `INSUFFICIENT_EVIDENCE` |
 | `DEV-SG-03` | Interval `[0.65, 0.95]` when `minConfidenceLow = 0.80` | `silenced` | `LOW_CONFIDENCE_BOUND` |
 | `DEV-SG-04` | `ecological` marked `"not_estimated"` on a Day-1 parcel when in `requiredCapitals` | `instrumentation_quest` | `MISSING_CAPITAL_TRIAGE` |

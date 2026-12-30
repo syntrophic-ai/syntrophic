@@ -13,7 +13,7 @@ provenance:
 
 - **`DOM-DEV-005` — Exploratory Brownfield `Ecotype` Retrofit Standard:** All street cross-sections below carry `ecotype-scope: arid-town-corridor` (`SYN-008` regional mechanism, never a global one-size-fits-all template).
 
-> **Epistemic Scope Notice:** All geometric cross-sections and visual plates (`VIS-001`..`VIS-003`) in this document are **exploratory spatial models** (`claim-status: proposal`, `operational-status: specified`). AI-generated visual plates illustrate spatial concepts only — they are **never** engineering proof, kinematic certification, hydraulic sizing, or cost estimates. Any physical build requires stamped civil, structural, hydraulic, accessibility, and local fire-marshal engineering.
+> **Epistemic Scope Notice:** All geometric cross-sections and visual plates (`VIS-001`..`VIS-003`) in this document are **exploratory spatial models** (`claim-status: proposal`, `operational-status: specified`). machine-generated visual plates illustrate spatial concepts only — they are **never** engineering proof, kinematic certification, hydraulic sizing, or cost estimates. Any physical build requires stamped civil, structural, hydraulic, accessibility, and local fire-marshal engineering.
 
 ## 1. Principle-Over-Template Adaptation (`SYN-004`, `SYN-007`, `SYN-008`)
 

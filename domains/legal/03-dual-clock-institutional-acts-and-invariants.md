@@ -10,7 +10,7 @@ provenance:
 
 # 03 — Dual-Clock Institutional Acts, Mutation Envelopes & Conformance Receipts
 
-- **`DOM-LEG-003` — Dual-Clock Detached-Envelope Institutional Act:** Separates Descriptive Claims (`established | contested | falsified`) from Institutional Acts (`valid | void`), enforces `legal_clock` windows and detached outer `proofs[]`, and bars AI-only authorization (`Seam 1`).
+- **`DOM-LEG-003` — Dual-Clock Detached-Envelope Institutional Act:** Separates Descriptive Claims (`established | contested | falsified`) from Institutional Acts (`valid | void`), enforces `legal_clock` windows and detached outer `proofs[]`, and bars machine intelligence-only authorization (`Seam 1`).
 - **`DOM-LEG-004` — Bonded Trial / Mutation Envelope:** Any local rule variation, `EXP-*` field experiment, or `DEV-BAL-03` maintenance waiver is `valid` only when walled inside Layer-2 risk capital (zero Root recourse), backed by an upfront escrowed First-Loss Remediation Bond, and carrying a fail-closed `expires_on_domain_clock` auto-sunset reverting to baseline without a committee vote.
 - **`DOM-LEG-005` — Verifier-Relative Conformance Co-Signing (`TP-05`):** Replaces central global certification with a verifier-checkable receipt bundle co-signed by Role-3 affected inhabitants and an independent material witness (`SYN-024`), carrying zero unanswered acute Algedonic Challenge Receipts.
 
@@ -29,7 +29,7 @@ Every consequential Institutional Act records two independent timestamps:
 ## 3. Detached Proof Envelopes (`Seam 2`) & The Agent Rule (`Seam 1`)
 
 1. **Detached Signatures & Notarial Seals:** Canonical act payloads NEVER embed `sig`, `signature`, or `notary_seal` inside payload bytes. Signatures and notarial attestations sit in an outer `proofs[]` envelope referencing `SHA-256(canonicalPayload)` using a real, audited cryptographic or statutory-notarial scheme selected by the implementing jurisdiction (never mock string stubs).
-2. **Accountable Authorizing Actors (`Seam 1`):** A software or AI participant may draft or simulate an act, but any binding Institutional Act whose `authorizing_actors[]` lacks at least one `human_individual` or `constituted_organization` is **`void` (`AI_CANNOT_AUTHORIZE_LEGAL_ACT`)**.
+2. **Accountable Authorizing Actors (`Seam 1`):** A software or machine intelligence participant may draft or simulate an act, but any binding Institutional Act whose `authorizing_actors[]` lacks at least one `human_individual` or `constituted_organization` is **`void` (`AI_CANNOT_AUTHORIZE_LEGAL_ACT`)**.
 
 ## 4. Formal Pass / Fail Counterexample Table
 

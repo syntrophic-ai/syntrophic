@@ -18,16 +18,16 @@ provenance:
 
 ## Abstract
 
-Humanity now commands extraordinary creative instruments: planetary communication networks, programmable financial rails, high-resolution ecological science, and frontier artificial intelligence. Yet across cities, living ecosystems, and enterprises, applying faster tools to inherited institutions routinely produces deeper exhaustion. The root failure is structural: inherited economic and technical systems run on a **push**—extrapolating forward from sunk costs, isolated balance sheets, and single-metric extraction while discarding ecological, social, and human residuals as someone else's loss.
+Humanity now commands extraordinary creative instruments: planetary communication networks, programmable financial rails, high-resolution ecological science, and frontier machine intelligence. Yet across cities, living ecosystems, and enterprises, applying faster tools to inherited institutions routinely produces deeper exhaustion. The root failure is structural: inherited economic and technical systems run on a **push**—extrapolating forward from sunk costs, isolated balance sheets, and single-metric extraction while discarding ecological, social, and human residuals as someone else's loss.
 
 This paper introduces the **Syntrophic Nucleus**: a compact, living, self-correcting constitutional architecture through which independent technologies, legal wrappers, financial substrates, and physical settlements evolve naturally from a single pioneer parcel to federated bioregions. At its center sits **The Architecture of the Pull** (`SYN-004`), uniting two concepts separated by a single Greek letter: **syntropy** (*syn-tropos*, the temporal pull of a viable future held in human responsibility and backward optimal control) and **syntrophy** (*syn-trophē*, the relational metabolic pull of microbial cross-feeding, where downstream consumption of an upstream byproduct turns an energetically uphill impossibility, $\Delta G^{\circ\prime} > 0$, into spontaneous vitality, $\Delta G < 0$).
 
 From this synthesis, we derive four practical pillars:
 
 1. **The Two-Layer Coupled Capital Engine (`SYN-010`, `SYN-011`):** Moving onto higher ground beyond the socialism-versus-capitalism deadlock by coupling an anti-speculative **Stewardship Root** (stewardship trusts, perpetual purpose trusts, civil-law fiduciary estates, asset-locked foundations, and dual-key cooperative charters) beneath a vibrant **Fractional Market Canopy** (manufacturing, clinics, research labs, housing, food systems, hospitality, craft, and compliant fractional co-ownership backed by real cashflows, funded maintenance reserves, and progressive inhabitant equity).
-2. **Biomimetic System-Dynamics Intelligence (`SYN-009`):** Training and orienting frontier AI around backward viability constraints, waste-to-nourishment coupling discovery, and typed Silence Gates—standing on an offline-replayable deterministic record where contributor memory stays private by default and decision authority rests with the humans who bear the consequences of each decision within non-votable ecological and safety floors (`SYN-016`, `SYN-017`).
+2. **Biomimetic System-Dynamics Intelligence (`SYN-009`):** Training and orienting frontier machine intelligence around backward viability constraints, waste-to-nourishment coupling discovery, and typed Silence Gates—standing on an offline-replayable deterministic record where contributor memory stays private by default and decision authority rests with the humans who bear the consequences of each decision within non-votable ecological and safety floors (`SYN-016`, `SYN-017`).
 3. **Scale-Matched Embryogenesis (`SYN-012`):** Enabling daring pioneers to start immediately at **Scale 1** (one site, workshop, enterprise, or parcel under four lightweight DNA invariants) before federating into Mondragón-lineage mutual credit (**Scale 2**) and cosmolocal bioregional meshes (**Scale 3**).
-4. **Algedonic Reality Alignment (`04-REALITY-LAW.md`):** Ensuring the central literature stays simple and genuinely alive through dual-axis engineering honesty, upward **Algedonic Reality Signals** (`RS-001`..`RS-004`), automated negative-mutation verification checks (`21/21`), and scheduled six-month adversarial disturbance audits.
+4. **Algedonic Reality Alignment (`04-REALITY-LAW.md`):** Ensuring the central literature stays simple and genuinely alive through dual-axis engineering honesty, upward **Algedonic Reality Signals** (`RS-001`..`RS-004`), automated negative-mutation verification checks (`22/22`), and scheduled six-month adversarial disturbance audits.
 
 ---
 
@@ -35,11 +35,11 @@ From this synthesis, we derive four practical pillars:
 
 Every generation inherits two things at once: vital human capabilities won through centuries of effort, and the flawed historical machinery originally built to deliver them. Modern sanitation, clean tap water, electricity, clinical medicine, literacy, global logistics, and capital markets represent genuine triumphs of human coordination (`SYN-008`). Nothing in regenerative design gains credibility by romanticizing scarcity or wishing away modern capability.
 
-Yet look closely at what happens when we point today's most powerful amplifier—artificial intelligence and digital capital velocity—down the tracks of yesterday's institutional geometry. Making an inefficient, extractive system more efficient does not heal it; it accelerates the rate at which it liquidates its own foundations at the shared expense of everyone inside it:
+Yet look closely at what happens when we point today's most powerful amplifier—machine intelligence and digital capital velocity—down the tracks of yesterday's institutional geometry. Making an inefficient, extractive system more efficient does not heal it; it accelerates the rate at which it liquidates its own foundations at the shared expense of everyone inside it:
 
 - **In real estate and urban development**, faster capital syndication decoupled from local stewardship turns beloved coastal towns, cultural districts, and agricultural valleys into speculative monocultures—pricing out the artisans, teachers, ecological caretakers, and hospitality workers whose living presence made those places magnetic in the first place.
 - **In enterprise and supply chains**, narrow single-ledger optimization treats degraded topsoil, thermal waste, seasonal unemployment, and fragmented neighborhoods as "externalities"—orphaned outputs pushed outside the boundary of the firm.
-- **In artificial intelligence**, extraordinary neural architectures capable of perceiving multi-scale planetary feedback are spent optimizing ad-click addiction, opaque rent extraction, or isolated bureaucratic throughput—provoking a fearful counter-reaction that begs humanity to keep its machines small, timid, or apologetic.
+- **In machine intelligence**, extraordinary neural architectures capable of perceiving multi-scale planetary feedback are spent optimizing ad-click addiction, opaque rent extraction, or isolated bureaucratic throughput—provoking a fearful counter-reaction that begs humanity to keep its machines small, timid, or apologetic.
 
 Syntrophic rejects both extractive acceleration and technophobic fear. The crisis of inherited institutions is not an excess of technology or market energy; it is a **poverty of coupling and direction**.
 
@@ -68,7 +68,7 @@ Whether physical waves propagate backward in spacetime remains unsettled and con
 
 In human civilization, we have an older, unmistakable word for the act of holding a viable future boundary condition so firmly that it constrains and organizes present behavior. That word is **responsibility** (`SYN-003`).
 
-Forecasting asks passively where yesterday's momentum is pushing us. **Responsibility turns cause and effect around.** When founders, stewards, inhabitants, and investors accept binding answerability for local ecological integrity, housing dignity, and economic vitality thirty years hence, the future ceases to be an afterthought. It enters the present room as an active pulling force—shaping trust deeds, revenue waterfalls, corridor widths, and the objective functions of our AI systems today.
+Forecasting asks passively where yesterday's momentum is pushing us. **Responsibility turns cause and effect around.** When founders, stewards, inhabitants, and investors accept binding answerability for local ecological integrity, housing dignity, and economic vitality thirty years hence, the future ceases to be an afterthought. It enters the present room as an active pulling force—shaping trust deeds, revenue waterfalls, corridor widths, and the objective functions of our machine intelligence systems today.
 
 ### 2.2 Syntrophy (*syn-trophē*): Cross-Feeding as the Relational Pull (`SYN-006`)
 
@@ -89,7 +89,7 @@ Notice two rigorous distinctions required by scientific honesty (`04-REALITY-LAW
 ```mermaid
 flowchart LR
     PAST["Inherited Push Systems\n(Sunk-Cost Momentum, Isolated Silos,\nOrphaned Waste & Displacement)"]
-    NUC["Present Syntrophic Nucleus\n(Coupled Charters, Biomimetic AI,\nStewardship Root + Market Canopy)"]
+    NUC["Present Syntrophic Nucleus\n(Coupled Charters, Biomimetic Machine Intelligence,\nStewardship Root + Market Canopy)"]
     FUT["Chosen Viable Horizon\n(Flourishing Bioregion, Resident Equity,\nSix-Capital Vitality)"]
     UP["Upstream Transformation\n(Alone: Uphill / Stalled, dG > 0)"]
     DOWN["Downstream Coupled Partner\n(Consumes Residual -> Spontaneous dG < 0)"]
@@ -193,14 +193,14 @@ Historical reality proves this higher ground works at scale `[established]`: **V
 
 ## 5. Biomimetic Intelligence Over a Deterministic Verifiable Fabric
 
-How do we train and deploy artificial intelligence so it serves this living transformation rather than replicating old extractive habits?
+How do we train and deploy machine intelligence so it serves this living transformation rather than replicating old extractive habits?
 
 Donella Meadows demonstrated `[established: system dynamics]` that tweaking low-level parameters inside a flawed system (subsidies, minor tax rates, faster status-quo execution) sits at the bottom of systemic leverage. High-leverage interventions transform **who sees what feedback in time, how independent actors self-organize, and what goal the system optimizes**.
 
-### 5.1 Five Biomimetic AI Capabilities (`05-AI-CONSTITUTION.md` §1, `domains/intelligence/`)
-Instead of optimizing attention capture or isolated firm margin, our Reciprocal AI R&D program (`syntrophic.ai/intelligence`, `in-development` under `SYN-008` polymorphic candidate architectures) and formal specifications ([`domains/intelligence/`](../domains/intelligence/README.md)) orient machine reasoning around five living system-dynamics operations:
+### 5.1 Five Biomimetic Machine Intelligence Capabilities (`05-AI-CONSTITUTION.md` §1, `domains/intelligence/`)
+Instead of optimizing attention capture or isolated firm margin, our Reciprocal Machine Intelligence R&D program (`syntrophic.ai/intelligence`, `in-development` under `SYN-008` polymorphic candidate architectures) and formal specifications ([`domains/intelligence/`](../domains/intelligence/README.md)) orient machine reasoning around five living system-dynamics operations:
 
-1. **Multi-Capital Backward Viability Kernels (*Syntropy*, `DOM-INT-001`):** Starting from a community's chosen 10-to-30-year Six-Capital horizon, AI computes set-valued Aubin viability constraint tubes over non-aggregable floors — never collapsing living floors into a single scalar payoff.
+1. **Multi-Capital Backward Viability Kernels (*Syntropy*, `DOM-INT-001`):** Starting from a community's chosen 10-to-30-year Six-Capital horizon, machine intelligence computes set-valued Aubin viability constraint tubes over non-aggregable floors — never collapsing living floors into a single scalar payoff.
 2. **Cadence-Buffered Metabolic Coupling Discovery (*Syntrophy*, `DOM-DEV-004`):** Scanning consented resource profiles across farms, kitchens, builders, clinics, municipalities, and fractional credit pools to uncover non-obvious **waste-to-resource** couplings verified for seasonal storage-buffer feasibility.
 3. **Practical Consensus Bridging:** Surfacing concrete, high-agreement neighborhood actions across stakeholders who hold different political or cultural worldviews—convening builders around shared material reality rather than polarizing rhetoric.
 4. **Two-State Silence Gates & Minimum Instrumentation Quests (`DOM-INT-003`):** Informed by offline internal 436-node benchmarks (`RS-002`): insufficient source-independent evidence or uncalibrated/low lower-bound confidence returns **`silenced`**; missing measurements on required capitals return **`instrumentation_quest`** naming the exact sensor or witness check needed.
@@ -209,11 +209,11 @@ Instead of optimizing attention capture or isolated firm margin, our Reciprocal 
 ### 5.2 Deterministic Record Underneath Probabilistic Perception
 Living governance demands both creative discovery and incorruptible memory. Syntrophic enforces a hard architectural boundary between two planes:
 
-- **Plane A — The Deterministic Verifiable Fabric (System of Record):** Fiduciary positions, Dual-Clock institutional acts, Stewardship Root locks, Six-Capital balance equations, statistical interval estimators, dissenting minority votes, and detached-signature continuation receipts are specified as deterministic, human-inspectable, offline-replayable state invariants (dedicated production runtimes build separately from these open primitives). You never have to trust an AI model to verify who owns a trust unit, whether a lockup expired, or whether a conservation balance closed.
-- **Plane B — Probabilistic Biomimetic AI (System of Perception & Proposal):** AI models act strictly as **identifiable software participants standing on that deterministic record** (Seam 1, *The Agent Rule*). Because a neural network cannot bear human moral or civic consequence, AI widens human perception while **human beings with consequence-based standing make and sign every binding decision**.
+- **Plane A — The Deterministic Verifiable Fabric (System of Record):** Fiduciary positions, Dual-Clock institutional acts, Stewardship Root locks, Six-Capital balance equations, statistical interval estimators, dissenting minority votes, and detached-signature continuation receipts are specified as deterministic, human-inspectable, offline-replayable state invariants (dedicated production runtimes build separately from these open primitives). You never have to trust a machine-intelligence model to verify who owns a trust unit, whether a lockup expired, or whether a conservation balance closed.
+- **Plane B — Probabilistic Biomimetic Machine Intelligence (System of Perception & Proposal):** machine intelligence models act strictly as **identifiable software participants standing on that deterministic record** (Seam 1, *The Agent Rule*). Because a neural network cannot bear human moral or civic consequence, machine intelligence widens human perception while **human beings with consequence-based standing make and sign every binding decision**.
 
 > [!TIP]
-> **Mandatory AI Output Hygiene (`05-AI-CONSTITUTION.md` §3):** Every Syntrophic AI quantitative evaluation must return **(1) honest probability intervals** rather than false point-certainty, **(2) inspectable load-bearing assumptions** that local practitioners can challenge and re-run, and **(3) an explicit `*not estimated*` column** naming qualitative cultural, ecological-tail, and dignity dimensions the math did not price.
+> **Mandatory Machine Intelligence Output Hygiene (`05-AI-CONSTITUTION.md` §3):** Every Syntrophic quantitative evaluation must return **(1) honest probability intervals** rather than false point-certainty, **(2) inspectable load-bearing assumptions** that local practitioners can challenge and re-run, and **(3) an explicit `*not estimated*` column** naming qualitative cultural, ecological-tail, and dignity dimensions the math did not price.
 
 Finally, communities retain permanent sovereignty over their **Open Scientific Memory** (`05-AI-CONSTITUTION.md` §4): soil logs, governance precedents, minority dissents, and failure post-mortems live in open, portable files across *personal sovereign*, *community-stewarded*, and *public commons* tiers—decoupled from replaceable inference models routed transparently by privacy class (`private`, `pseudonymous`, `public`).
 
@@ -246,7 +246,7 @@ Under [`living/decisions/0002`](../living/decisions/0002-unified-monograph-and-o
 
 ```mermaid
 flowchart TD
-    CORE["Ring 1: Conserved Genome\n01-NUCLEUS .. 05-AI-CONSTITUTION (< 7,500 words, SYN-001..028)"]
+    CORE["Ring 1: Conserved Genome\n01-NUCLEUS .. 05-machine intelligence-CONSTITUTION (< 7,500 words, SYN-001..028)"]
 
     DEV["domains/development\nScale-1 Baseline, Split-Dissipation &\nSeasonal Buffers (DOM-DEV-*)"]
     LEG["domains/legal\nFour-Role Risk Isolation, Bonded Envelopes &\n3 Model Templates (DOM-LEG-*)"]
@@ -268,7 +268,7 @@ flowchart TD
 
 Independent implementations may choose any programming language, jurisdiction, or release cadence, provided that wherever two Syntrophic systems touch across a boundary, they honor **Five Minimal Intersection Seams**:
 
-1. **Seam 1 — Identity, Agency & The Agent Rule:** Distinguish `human individual`, `constituted organization`, `software / AI participant`, and `stewarded ecological entity`; keep local IDs distinct from cross-boundary resolvable IDs; never grant AI agents disguised civic personhood.
+1. **Seam 1 — Identity, Agency & The Agent Rule:** Distinguish `human individual`, `constituted organization`, `software / machine intelligence participant`, and `stewarded ecological entity`; keep local IDs distinct from cross-boundary resolvable IDs; never grant machine intelligence agents disguised civic personhood.
 2. **Seam 2 — Dual-Clock Append-Only Facts & Detached Envelopes:** Record `wall_clock` + `domain_clock`, consented disclosure scope, physical witness attribution, and **detached cryptographic/notarial proof envelopes** wrapping canonical payload bytes from the outside (`RS-001`).
 3. **Seam 3 — Six-Capital Vector, Conservation & Non-Harm Floors:** Preserve `absent ≠ 0` and `*not estimated*`, enforce strict step-wise transfer conservation in financial substrates, and treat local ecological or living-floor degradation as non-averageable failure.
 4. **Seam 4 — Constituted Authority & The Arbiter Test (`SYN-028`):** Any shared fiduciary, cooperative board, or Zone council holding binding obligational power must be **(a) Constituted** openly by participants, **(b) Scoped** in mandate, risk-isolation terms, and finite term, and **(c) Revocable & Exitable** along a materially non-punitive path that does not depend on the arbiter's permission.
@@ -289,12 +289,12 @@ We speak with bold builder optimism about our design horizon while maintaining z
 Borrowing Stafford Beer's cybernetic **algedonic channel**, internal benchmark findings and historical-formation syntheses propagate into `living/reality-signals/` (with offline synthetic benchmarks explicitly disclosed as `proposal` / `specified` rather than live external operations):
 
 - **`RS-001` (*Offline Synthetic Fixture — Fiduciary Fractional Real Estate*, zero live funds):** Replay-testing a synthetic 12-event civil-law fiduciary real-estate fixture surfaced three rules now encoded across Seams 2 and 3: statutory lockups require a `legal_clock` distinct from UTC `wall_clock`; embedding signatures inside signed JSON payloads creates mutation bugs solved by detached outer envelopes; and step-wise transfer conservation must be separated from multi-tranche subscription closure.
-- **`RS-002` (*Offline Internal Corpus Benchmark — Biomimetic AI Coupling*):** Running 48 scripted coupling evaluations and an 8-probe Void Gate over an internal 157-document / 436-node specification graph informed typed `silenced` abstentions when context is thin, plus consented substantive excerpts under Open Scientific Memory.
+- **`RS-002` (*Offline Internal Corpus Benchmark — Biomimetic Machine Intelligence Coupling*):** Running 48 scripted coupling evaluations and an 8-probe Void Gate over an internal 157-document / 436-node specification graph informed typed `silenced` abstentions when context is thin, plus consented substantive excerpts under Open Scientific Memory.
 - **`RS-003` (*Offline Contract-Schema Benchmark — Scale-1 Hospitality*, zero live settlements):** Analyzing coordination schemas across 346 internally cataloged public hospitality and stay listings in 12 arid coastal and marine biosphere corridors informed **zero-custody vendor-direct settlement**, two-party `C-n` revision parity, and hard pre-arrival marine/coastal/curfew locks before pooled fiduciary formation.
-- **`RS-004` (*Historical Cooperative Formation Synthesis — School-First Pedagogy*):** Comparative records from Mondragón (1943 school → 1956 ULGOR), Nordic Folk High Schools (1844), Colombia's *Escuela Nueva* (1975), and Barefoot College (1972) anchor **Scale 0** lifelong capability formation and glass-box Socratic AI learning.
+- **`RS-004` (*Historical Cooperative Formation Synthesis — School-First Pedagogy*):** Comparative records from Mondragón (1943 school → 1956 ULGOR), Nordic Folk High Schools (1844), Colombia's *Escuela Nueva* (1975), and Barefoot College (1972) anchor **Scale 0** lifelong capability formation and glass-box Socratic Machine Intelligence learning.
 
 ### 8.3 Mechanized Escalation Gates and Scheduled Disturbance Audits
-Prose promises decay unless backed by executable law. In `syntrophic-ai/syntrophic`, `./checks/check.sh` and `node ./checks/test-gates.mjs` (`21/21` single-defect negative-mutation checks) mechanically enforce:
+Prose promises decay unless backed by executable law. In `syntrophic-ai/syntrophic`, `./checks/check.sh` and `node ./checks/test-gates.mjs` (`22/22` single-defect negative-mutation checks) mechanically enforce:
 - **The `7,500`-Word & `28`-ID Core Load Cap** (`SYN-001`..`SYN-028`) under Compression-by-Subsumption, alongside scoped `DOM-*` and `EXP-*` namespaces;
 - **The 1-Signal Acute & CRISPR Antibody Ratchet:** Answered non-refinement Reality Signals turn `living-gate.mjs` **red** (`[LIVING-MISSING-ANTIBODY]`) until linked to an ADR/correction **and** at least one permanent `FAIL` counterexample row in `domains/*`;
 - **The 3-Signal Escalation & Symmetric `3-Context` Promotion Laws:** Three unanswered friction signals mandate Core review (`[LIVING-3SIGNAL-ESCALATION]`); three independent context corroborations qualify edge Spores for Ring-2 promotion;
