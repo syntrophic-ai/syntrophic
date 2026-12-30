@@ -13,7 +13,8 @@ provenance:
 - **Origin Repo / Field Site:** Offline internal corpus benchmark (`precursor-coupling-benchmark-archive` — 157 internal specification documents, 436-node spec graph distinct from the 236-concept public Library)
 - **Target Concept IDs / Seams:** `SYN-009`, `03-INTERSECTIONS.md` (Seam 5), `05-AI-CONSTITUTION.md` (§1 & §4)
 - **Collision Type:** `validated-refinement`
-- **Recommended Disposition:** `amend-profile` *(codified in [`05-AI-CONSTITUTION.md`](../../05-AI-CONSTITUTION.md) §1 and [`domains/development/03-coupling-primitives-and-silence-gate.md`](../../domains/development/03-coupling-primitives-and-silence-gate.md))*
+- **Recommended Disposition:** `amend-profile` *(codified in [`05-AI-CONSTITUTION.md`](../../05-AI-CONSTITUTION.md) §1 and [`domains/intelligence/02-calibrated-silence-gates-and-instrumentation-quests.md`](../../domains/intelligence/02-calibrated-silence-gates-and-instrumentation-quests.md))*
+- **Counterexample Antibody Row Added:** `INT-SG-02`, `INT-SG-03`, `INT-SG-04`, `INT-MEM-03` (`domains/intelligence/`)
 
 ## 1. What Was Tested in Offline Simulation
 

@@ -34,8 +34,8 @@ const errors = [];
 const checked = [];
 const skipped = [];
 
-// 1. Consolidated domains/ inside this monograph
-for (const domainId of ['development', 'legal', 'finance', 'mycelium']) {
+// 1. Consolidated domains/ inside this monograph (6 Ring-2 Domain Organs)
+for (const domainId of ['development', 'legal', 'finance', 'mycelium', 'intelligence', 'societies']) {
   const domainReadme = path.join(root, 'domains', domainId, 'README.md');
   if (!fs.existsSync(domainReadme)) {
     errors.push(`[PARITY-DOMAIN-MISSING] domains/${domainId}/README.md is missing`);
@@ -105,6 +105,32 @@ if (!fs.existsSync(saiDir)) {
           `[PARITY-PILLAR-URL] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' repoUrl must point under github.com/syntrophic-ai/syntrophic`
         );
       }
+      if (/repoSlug:\s*'syntrophic-ai\/Syntrophic-AI'/.test(block)) {
+        errors.push(
+          `[PARITY-PRIVATE-SLUG] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' must not expose private repoSlug 'syntrophic-ai/Syntrophic-AI'`
+        );
+      }
+    }
+  }
+
+  // Verify blog.ts metadata and speedbump dispatch parity
+  const blogTsPath = path.join(saiDir, 'src', 'lib', 'blog.ts');
+  if (fs.existsSync(blogTsPath)) {
+    const blogTxt = fs.readFileSync(blogTsPath, 'utf8');
+    if (/Four Foundational Domain Kernels|five open-source repositories/i.test(blogTxt)) {
+      errors.push(
+        '[PARITY-BLOG-META] Syntrophic-AI/src/lib/blog.ts: contains stale multi-repo / Four Foundational Domain Kernels copy'
+      );
+    }
+  }
+
+  const roadsPostPath = path.join(saiDir, 'public', 'posts', 'speedbump-economics-and-syntrophic-roads.md');
+  if (fs.existsSync(roadsPostPath)) {
+    const roadsTxt = fs.readFileSync(roadsPostPath, 'utf8');
+    if (/2\.35\s*m\b/.test(roadsTxt)) {
+      errors.push(
+        '[PARITY-STREET-CLEARWAY] Syntrophic-AI/public/posts/speedbump-economics-and-syntrophic-roads.md: contains retired 2.35 m boulder pinch instead of >= 3.5 m emergency clearway'
+      );
     }
   }
 

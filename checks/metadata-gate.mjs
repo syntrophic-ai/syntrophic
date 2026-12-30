@@ -84,6 +84,29 @@ for (const file of mdFiles) {
   if (!reviewed || !/^\d{4}-\d{2}-\d{2}$/.test(reviewed)) {
     errors.push(`[METADATA-DATE] ${rel}: invalid or missing 'last-reviewed' (${reviewed})`);
   }
+
+  // Ring-2 Domain Organ specifications require falsified-if: predicate
+  const normRel = rel.replace(/\\/g, '/');
+  if (/^domains\/[^/]+\/0\d-.*\.md$/.test(normRel)) {
+    const falsified = getField('falsified-if');
+    if (!falsified) {
+      errors.push(`[METADATA-FALSIFIER] ${rel}: Ring-2 spec must declare a non-empty 'falsified-if:' predicate`);
+    }
+  }
+
+  // Ring-3 Frontier Spores require complete Skin-in-the-Game Spore Envelope
+  if (/^living\/experiments\/EXP-.*\.md$/.test(normRel)) {
+    const ring = getField('ring');
+    const blastCap = getField('blast-radius-cap');
+    const bond = getField('remediation-bond');
+    const expires = getField('expires-on-domain-clock');
+    const falsified = getField('falsified-if');
+    if (ring !== '3-spore' || !blastCap || !bond || !expires || !/^\d{4}-\d{2}-\d{2}$/.test(expires) || !falsified) {
+      errors.push(
+        `[METADATA-SPORE-ENVELOPE] ${rel}: Ring-3 Spore requires ring: 3-spore, blast-radius-cap, remediation-bond, expires-on-domain-clock (YYYY-MM-DD), and falsified-if`
+      );
+    }
+  }
 }
 
 let coreWords = 0;

@@ -180,12 +180,12 @@ Underlying land title, watershed and biosphere covenants, heritage corridors, an
 ### 4.2 Layer 2: The Fractional Market Canopy (Entrepreneurship & City-Ecosystem Co-Ownership)
 Growing directly above that protected root, courageous builders launch high-vitality market enterprises — boutique regenerative hospitality, farm-to-table culinary programs, somatic and clinical wellness retreats, bioregional timber and craft fabrication, renewable micro-utilities, and neighborhood commerce.
 
-Through `syntrophic-finance` and `syntrophic-legal`, communities and outside investors alike can participate in **compliant fractional or tokenized real-estate and district business-ecosystem instruments** (fiduciary beneficiary units, Real Estate Investment Cooperatives, Community Investment Trusts, and permissioned RWA standards such as ERC-3643 enforcing real KYC, statutory lockup clocks, and transfer rules—never fake "regulation-immune" hype).
+Through [`domains/finance/`](../domains/finance/README.md) and [`domains/legal/`](../domains/legal/README.md), communities and outside investors alike can participate in **compliant fractional or tokenized real-estate and district business-ecosystem instruments** (fiduciary beneficiary units, Real Estate Investment Cooperatives, Community Investment Trusts, and permissioned RWA standards such as ERC-3643 enforcing real KYC, statutory lockup clocks, and transfer rules—never fake "regulation-immune" hype).
 
 Three structural couplings turn market velocity into regenerative abundance:
-1. **Tier-1 Maintenance-First Waterfall:** Before a single peso or dollar distributes as investor yield, the deterministic financial kernel funds **Tier-1 Ecological & Infrastructural Maintenance Reserves**—paying real local wages for watershed care, swale upkeep, and building longevity.
-2. **Cashflow Yield, Zero Displacement Gain:** Fractional holders earn transparent returns from real hospitality, wellness, agricultural, and commercial productivity—never from evicting inhabitants or flipping underlying Root land.
-3. **Progressive Inhabitant & Worker Equity Ramp:** A defined share of Canopy surplus recycles continuously into inhabitant and worker beneficiary units, giving the people who inhabit a neighborhood or bioregion increasing ownership and voice in shaping its economic future.
+1. **Statutorily Valid Priority Waterfall (`DOM-FIN-002`):** Accrued worker wages and statutory taxes clear first (`O_statutory`), followed by mandatory **funded ecological and structural maintenance reserves (`M_req`)** and lean-quarter arrears locking all discretionary surplus splits until funded — paying real local wages for watershed care, swale upkeep, and building longevity.
+2. **Cashflow Yield, Zero Displacement Gain:** Fractional holders earn transparent returns from real hospitality, wellness, agricultural, and commercial productivity (modeled with an illustrative Scale-1 unit-economics stress range in `domains/finance/01`) — never from evicting inhabitants or flipping underlying Root land.
+3. **Conserved Stewardship-Pool Equity Ramp & FIFO Exit Queue (`DOM-FIN-004`, `DOM-FIN-005`):** A defined share of post-maintenance surplus transfers fractional units from a pre-authorized **Stewardship Reserve Pool** (conserving `S_total`), while non-punitive redemptions settle in `legal_clock` FIFO order out of a dedicated sinking reserve with an annual cap preventing liquidity runs.
 
 Historical reality proves this higher ground works at scale `[established]`: **Vienna's** limited-profit housing associations house roughly 60% of residents while keeping private architecture and urban commerce vibrant; **Mondragón's** federated worker cooperatives compete globally in advanced manufacturing and finance while recycling surplus locally; and **Community Land Trusts** preserve generational affordability across hundreds of municipalities with foreclosure rates a fraction of the conventional market. Syntrophic brings programmable event-sourced finance and biomimetic intelligence to compose these proven legal mechanics anywhere on Earth.
 
@@ -197,18 +197,19 @@ How do we train and deploy artificial intelligence so it serves this living tran
 
 Donella Meadows demonstrated `[established: system dynamics]` that tweaking low-level parameters inside a flawed system (subsidies, minor tax rates, faster status-quo execution) sits at the bottom of systemic leverage. High-leverage interventions transform **who sees what feedback in time, how independent actors self-organize, and what goal the system optimizes**.
 
-### 5.1 Four Biomimetic AI Capabilities (`05-AI-CONSTITUTION.md` §1)
-Instead of optimizing attention capture or isolated firm margin, Syntrophic AI engines and coordination harnesses (`Syntrophic-AI` and `syntrophic-development`) are architected around four living system-dynamics operations:
+### 5.1 Five Biomimetic AI Capabilities (`05-AI-CONSTITUTION.md` §1, `domains/intelligence/`)
+Instead of optimizing attention capture or isolated firm margin, Syntrophic AI engines and formal specifications (`syntrophic.ai/llm` and [`domains/intelligence/`](../domains/intelligence/README.md)) are architected around five living system-dynamics operations:
 
-1. **Backward Adjoint Viability Reasoning (*Syntropy*):** Starting from a community's chosen 10-to-30-year Six-Capital horizon—e.g., aquifer balance, 40 resident-steward households, solvent hospitality cashflow, zero coastal runoff—AI computes backward to identify today's critical legal, hydraulic, and capital-sequencing bottlenecks.
-2. **Metabolic & Want–Have Coupling Discovery (*Syntrophy*):** Scanning consented resource profiles across farms, kitchens, builders, clinics, municipalities, and fractional credit pools to uncover non-obvious **waste-to-resource** couplings (where vineyard prunings + hotel organic residuals + biochar feed syntropic agroforestry corridors, or off-peak resort solar/water capacity anchors community cold-storage).
+1. **Multi-Capital Backward Viability Kernels (*Syntropy*, `DOM-INT-001`):** Starting from a community's chosen 10-to-30-year Six-Capital horizon, AI computes set-valued Aubin viability constraint tubes over non-aggregable floors — never collapsing living floors into a single scalar payoff.
+2. **Cadence-Buffered Metabolic Coupling Discovery (*Syntrophy*, `DOM-DEV-004`):** Scanning consented resource profiles across farms, kitchens, builders, clinics, municipalities, and fractional credit pools to uncover non-obvious **waste-to-resource** couplings verified for seasonal storage-buffer feasibility.
 3. **Practical Consensus Bridging:** Surfacing concrete, high-agreement neighborhood actions across stakeholders who hold different political or cultural worldviews—convening builders around shared material reality rather than polarizing rhetoric.
-4. **The Silence Gate (*Silence Over Fabricated Noise*):** Informed by offline internal 436-node coupling benchmarks (`RS-002`): whenever graph context or primary evidence is insufficient to justify a causal claim or coupling recommendation, returning **`silenced` (`no candidate emitted`, accompanied by full `considered` audit metadata)** is treated as a successful computation — never padded with plausible LLM hallucination.
+4. **Two-State Silence Gates & Minimum Instrumentation Quests (`DOM-INT-003`):** Informed by offline internal 436-node benchmarks (`RS-002`): insufficient source-independent evidence or uncalibrated/low lower-bound confidence returns **`silenced`**; missing measurements on required capitals return **`instrumentation_quest`** naming the exact sensor or witness check needed.
+5. **Hormetic Stress-Probing (`DOM-INT-002`):** Continuously shaking candidate Viability Kernels with bounded-shock perturbations (droughts, partner dropouts, cooperative redemption queues, legal lockups) to expose the thinnest margin-to-floor-breach while joints remain cheap to reinforce.
 
 ### 5.2 Deterministic Record Underneath Probabilistic Perception
 Living governance demands both creative discovery and incorruptible memory. Syntrophic enforces a hard architectural boundary between two planes:
 
-- **Plane A — The Deterministic Verifiable Fabric (System of Record):** Fiduciary positions, Dual-Clock institutional acts, Stewardship Root locks, Six-Capital balance equations, dissenting minority votes, and detached-signature continuation receipts run on **pure, zero-dependency, offline-replayable state kernels**. You never have to trust an AI model to verify who owns a trust unit, whether a lockup expired, or whether a conservation balance closed.
+- **Plane A — The Deterministic Verifiable Fabric (System of Record):** Fiduciary positions, Dual-Clock institutional acts, Stewardship Root locks, Six-Capital balance equations, statistical interval estimators, dissenting minority votes, and detached-signature continuation receipts are specified as deterministic, human-inspectable, offline-replayable state invariants (dedicated production runtimes build separately from these open primitives). You never have to trust an AI model to verify who owns a trust unit, whether a lockup expired, or whether a conservation balance closed.
 - **Plane B — Probabilistic Biomimetic AI (System of Perception & Proposal):** AI models act strictly as **identifiable software participants standing on that deterministic record** (Seam 1, *The Agent Rule*). Because a neural network cannot bear human moral or civic consequence, AI widens human perception while **human beings with consequence-based standing make and sign every binding decision**.
 
 > [!TIP]
@@ -239,32 +240,30 @@ Consider a founding team partnering with local artisans, chefs, marine guides, a
 
 ---
 
-## 7. Unified Monograph Architecture and Five Minimal Intersection Seams
+## 7. Three-Ring Antifragile Monograph & Five Minimal Intersection Seams
 
-Why consolidate all open ontological primitives inside `syntrophic-ai/syntrophic` (`domains/*`) rather than fragmenting ~35 pages of specifications across five tiny Markdown repositories?
-
-Because premature repository fragmentation breeds cross-repo drift (incompatible statuses, licenses, and copied press releases) while tempting builders to dress ontological rules up as toy npm packages. Under [`living/decisions/0002`](../living/decisions/0002-unified-monograph-and-ontological-primitives.md), the **compact `< 7,500`-word Core (`01`–`05` + `VOCABULARY.md`)** stays strictly constitutional, while the four domain specification suites live cleanly beside it under [`domains/`](../domains/README.md) (`CC BY-SA 4.0`, `specified`) until dedicated production runtime infrastructure graduates into standalone software repositories:
+Under [`living/decisions/0002`](../living/decisions/0002-unified-monograph-and-ontological-primitives.md) and [`living/decisions/0003`](../living/decisions/0003-three-ring-antifragile-evolutionary-ontology.md), `syntrophic-ai/syntrophic` organizes open knowledge into a **Three-Ring Antifragile Evolutionary Architecture** — **Ring 1** (`01`–`05` + `VOCABULARY.md`, strictly `< 7,500` words and `28` Core IDs), **Ring 2** (six Formal Domain Organs under [`domains/`](../domains/README.md) with `DOM-<ORGAN>-NNN` IDs, `falsified-if:` blocks, and monotonically growing CRISPR counterexample tables), and **Ring 3** (permissionless bonded Frontier Spores in `living/experiments/` with `EXP-<ORGAN>-NNN` IDs, `Compost` receipts, and `366-day` *via negativa* senescence):
 
 ```mermaid
 flowchart TD
-    CORE["syntrophic-ai/syntrophic\nUnified Open Monograph (CC BY-SA 4.0, Specified)\n01-NUCLEUS .. 05-AI-CONSTITUTION (< 7,500 words)"]
+    CORE["Ring 1: Conserved Genome\n01-NUCLEUS .. 05-AI-CONSTITUTION (< 7,500 words, SYN-001..028)"]
 
-    DEV["domains/development\nSuccessional Corridors, Conserved Six-Capital\nEquations & Silence-Gate Axioms (Specified)"]
-    LEG["domains/legal\nFour-Role Risk Isolation, Scale-1 Charters,\nReturn Agreements & Dual-Clock Acts (Specified)"]
-    FIN["domains/finance\nCoupled Capital Waterfalls, Fiduciary Axioms &\nCost-Covering Mutual Credit (Specified)"]
-    MYC["domains/mycelium\nInter-Organizational Topology &\nVerifier-Relative Continuation (Specified)"]
-    AI["Syntrophic-AI (syntrophic.ai)\nBiomimetic AI Research Trial, 236-Concept Library &\n22-Chapter Digital Mediabook (In Trial)"]
+    DEV["domains/development\nScale-1 Baseline, Split-Dissipation &\nSeasonal Buffers (DOM-DEV-*)"]
+    LEG["domains/legal\nFour-Role Risk Isolation, Bonded Envelopes &\n3 Model Templates (DOM-LEG-*)"]
+    FIN["domains/finance\nStatutory Waterfall, Stewardship Pool &\nScale-1 Pro-Forma (DOM-FIN-*)"]
+    MYC["domains/mycelium\nContinuation Receipts & Algedonic\nChallenge Receipts (DOM-MYC-*)"]
+    INT["domains/intelligence\nViability Kernels, Hormetic Probing &\nInstrumentation Quests (DOM-INT-*)"]
+    SOC["domains/societies\nScale-0 Capability, Host-Town Endowments &\nConflict Repair (DOM-SOC-*)"]
+    SPORE["Ring 3: Bonded Frontier Spores\nEXP-DEV-001 & Edge Trials (366-day Sunset)"]
 
     CORE ==> DEV
     CORE ==> LEG
     CORE ==> FIN
     CORE ==> MYC
-    CORE ==> AI
-
-    DEV -.->|"RS-002 / RS-003 Offline Benchmarks"| CORE
-    LEG -.->|"RS-001 / RS-003 Legal & Custody Constraints"| CORE
-    FIN -.->|"RS-001 / RS-003 Conservation Axioms"| CORE
-    AI -.->|"RS-004 Pedagogy & Trial Findings"| CORE
+    CORE ==> INT
+    CORE ==> SOC
+    INT -.->|"In Trial: syntrophic.ai"| CORE
+    SPORE -.->|"3-Watershed Promotion / Compost"| CORE
 ```
 
 Independent implementations may choose any programming language, jurisdiction, or release cadence, provided that wherever two Syntrophic systems touch across a boundary, they honor **Five Minimal Intersection Seams**:
@@ -295,11 +294,11 @@ Borrowing Stafford Beer's cybernetic **algedonic channel**, internal benchmark f
 - **`RS-004` (*Historical Cooperative Formation Synthesis — School-First Pedagogy*):** Comparative records from Mondragón (1943 school → 1956 ULGOR), Nordic Folk High Schools (1844), Colombia's *Escuela Nueva* (1975), and Barefoot College (1972) anchor **Scale 0** lifelong capability formation and glass-box Socratic AI learning.
 
 ### 8.3 Mechanized Escalation Gates and Scheduled Disturbance Audits
-Prose promises decay unless backed by executable law. In `syntrophic-ai/syntrophic`, `./checks/check.sh` and `node ./checks/test-gates.mjs` (`14/14` single-defect negative-mutation checks) mechanically enforce:
-- **The 7,500-Word Core Load Budget** (across `01`–`05`) so constitutional comprehension never bloats out of human reach;
-- **The 1-Signal Acute Rule:** A single Reality Signal reporting `falsified-claim` or `unexpected-harm` turns `living-gate.mjs` **red** (`[LIVING-ACUTE-UNANSWERED]`) until answered by a numbered constitutional ADR (`living/decisions/`) or permanent Overturned-Claims entry (`living/corrections/`);
-- **The 3-Signal Escalation Law:** Three unanswered friction signals against the same `SYN-XXX` Concept ID turn `living-gate.mjs` **red** (`[LIVING-3SIGNAL-ESCALATION]`), legally binding the Core to hold a Constitutional Review without erasing prior meaning;
-- **Six-Month Scheduled Disturbance Audits:** Like controlled fire in a living forest, `living-gate.mjs` enforces a 183-day adversarial audit clock (`DA-0001` scheduled for **`2027-06-20`**), testing `ECOSYSTEM.yaml` drift, pruning Scale-1 bureaucratic creep, monitoring our five held oscillating tensions (`TP-01`..`TP-05`), and governing graduation from Stage 1 Founding Stewardship to Stage 2 cross-domain council stewardship.
+Prose promises decay unless backed by executable law. In `syntrophic-ai/syntrophic`, `./checks/check.sh` and `node ./checks/test-gates.mjs` (`20/20` single-defect negative-mutation checks) mechanically enforce:
+- **The `7,500`-Word & `28`-ID Core Load Cap** (`SYN-001`..`SYN-028`) under Compression-by-Subsumption, alongside scoped `DOM-*` and `EXP-*` namespaces;
+- **The 1-Signal Acute & CRISPR Antibody Ratchet:** Answered non-refinement Reality Signals turn `living-gate.mjs` **red** (`[LIVING-MISSING-ANTIBODY]`) until linked to an ADR/correction **and** at least one permanent `FAIL` counterexample row in `domains/*`;
+- **The 3-Signal Escalation & Symmetric `3-Watershed` Promotion Laws:** Three unanswered friction signals mandate Core review (`[LIVING-3SIGNAL-ESCALATION]`); three independent watershed corroborations qualify edge Spores for Ring-2 promotion;
+- **Six-Month Disturbance Audits & `366-Day` *Via Negativa* Senescence:** `living-gate.mjs` enforces the 183-day `DA-0001` clock (`2027-06-20`) and fails expired or untouched Ring-3 Spores (`[LIVING-SPORE-EXPIRED]`).
 
 ---
 

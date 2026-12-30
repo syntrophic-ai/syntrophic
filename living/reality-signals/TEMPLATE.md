@@ -2,9 +2,9 @@
 provenance:
   source: algedonic reality-signal protocol (04-REALITY-LAW.md §3)
   claim-status: proposal
-  operational-status: exercised-method
+  operational-status: specified
   pace-layer: 4-living-signal
-  last-reviewed: 2026-12-20
+  last-reviewed: 2026-12-29
 -->
 
 # Algedonic Reality-Signal Template (`RS-NNN`)
@@ -16,7 +16,7 @@ Copy this file to `living/reality-signals/RS-NNN-<short-slug>.md` whenever a rea
 provenance:
   source: <originating repo, pilot site, or review>
   claim-status: <established | inference | proposal>
-  operational-status: <observed-operation | in-trial | exercised-method>
+  operational-status: <observed-operation | in-trial | exercised-method | specified>
   pace-layer: 4-living-signal
   last-reviewed: YYYY-MM-DD
 -->
@@ -28,6 +28,7 @@ provenance:
 - **Target Concept IDs / Seams:** `SYN-XXX`, `03-INTERSECTIONS.md#seam-X`
 - **Collision Type:** `falsified-claim | broken-seam | unexpected-harm | legal-constraint | market-viability | validated-refinement`
 - **Recommended Disposition:** `log-tension | amend-profile | open-constitutional-adr | update-status`
+- **Counterexample Antibody Row Added:** `<e.g., DEV-BAL-06 (required for non-refinement answered signals)>`
 
 ## 1. What Was Attempted in Material / Technical Reality
 <2–4 concrete sentences naming the real mechanism, legal structure, financial flow, land intervention, or code harness executed.>

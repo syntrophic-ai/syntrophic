@@ -18,11 +18,11 @@ provenance:
 
 ## 1. Purpose: Preventing Constitutional Crystallization
 
-Living forests require periodic disturbance so canopy dogma never chokes new growth. On or before **`2027-06-20`**, stewards across the active domain repositories must run this adversarial audit, answer all five disturbance probes against dated material evidence, refresh `last-reviewed` timestamps only where verified, and schedule `DA-0002`. If `2027-06-20` passes without executing this audit, `checks/living-gate.mjs` turns the repository gate red (`[LIVING-AUDIT-OVERDUE]`).
+Living forests require periodic disturbance so canopy dogma never chokes new growth. On or before **`2027-06-20`**, stewards across the active domain organs and field trials must run this adversarial audit, answer all six disturbance probes against dated material evidence, refresh `last-reviewed` timestamps only where verified, and schedule `DA-0002`. If `2027-06-20` passes without executing this audit, `checks/living-gate.mjs` turns the repository gate red (`[LIVING-AUDIT-OVERDUE]`).
 
 ---
 
-## 2. Five Mandatory Adversarial Disturbance Probes
+## 2. Six Mandatory Adversarial Disturbance Probes
 
 1. **Field Collision & Algedonic Signal Tally (`living/reality-signals/`):**
    - Review [`RS-001`](../reality-signals/RS-001-fideicomiso-dual-clock-and-detached-proof.md), [`RS-002`](../reality-signals/RS-002-connector-grounding-and-silence-gate.md), [`RS-003`](../reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md), [`RS-004`](../reality-signals/RS-004-human-development-and-convivial-pedagogy.md), and all signals filed between `2026-12-20` and `2027-06-20`.
@@ -34,4 +34,6 @@ Living forests require periodic disturbance so canopy dogma never chokes new gro
 4. **Polyrhythm Balance Audit ([`living/tensions/0001-active-polyrhythms.md`](../tensions/0001-active-polyrhythms.md)):**
    - Check `TP-01` through `TP-05`: is Market Canopy velocity crowding out Stewardship Root affordability, or is Stewardship Root caution starving Canopy capital formation? Record observed early-warning indicators on both poles.
 5. **Graduated Stewardship Readiness (`Stage 1 → Stage 2`, `SYN-028`):**
-   - Evaluate whether three or more independent domain pillars or territorial pilots have reached sustained `in-trial` or `observed-operation` with distinct human stewards. When met, ratify a Stage 2 stewardship ADR (`living/decisions/0003-stage-2-stewardship-council.md`) activating cross-domain steward review, cooling windows, and published minority reports for constitutional edits to `01`–`05`.
+   - Evaluate whether three or more independent domain organs or territorial pilots have reached sustained `in-trial` or `observed-operation` with distinct human stewards. When met, ratify a Stage 2 stewardship ADR (`living/decisions/0004-stage-2-stewardship-council.md`) activating cross-domain steward review, cooling windows, and published minority reports **strictly for Ring-1 edits (`01`–`05`, `VOCABULARY.md`)**.
+6. **Two-Audit (`366-Day`) *Via Negativa* Spore Senescence & `3-Watershed` Promotion Tally (`ADR-0003`):**
+   - Audit every Ring-3 Spore in [`living/experiments/`](../experiments/TEMPLATE.md) (starting with [`EXP-DEV-001`](../experiments/EXP-DEV-001-seed-calculator-parcel-kit.md)): promote any adaptation corroborated across `>= 3` independent watersheds into Ring-2 `domains/`, and compost any expired or untouched Spore past two 183-day audits into `archival` with a signed Negative-Knowledge Receipt.

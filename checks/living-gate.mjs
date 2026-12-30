@@ -93,7 +93,24 @@ if (!fs.existsSync(auditsDir)) {
   }
 }
 
-// 2. Parse Algedonic Reality Signals & enforce 1-Signal Acute + 3-Signal Escalation Rules
+// 2. Collect all Ring-2 counterexample Case IDs in domains/**/*.md for CRISPR Antibody Ratchet
+const definedCaseIds = new Set();
+const domainsRoot = path.join(root, 'domains');
+function walkDomains(dir) {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkDomains(full);
+    else if (entry.isFile() && entry.name.endsWith('.md')) {
+      const txt = fs.readFileSync(full, 'utf8');
+      const matches = txt.match(/\b(?:DEV|LEG|FIN|MYC|INT|SOC)-[A-Z]+-\d{2}\b/g) || [];
+      for (const cid of matches) definedCaseIds.add(cid);
+    }
+  }
+}
+walkDomains(domainsRoot);
+
+// 3. Parse Algedonic Reality Signals & enforce 1-Signal Acute, CRISPR Antibody & 3-Signal Escalation Rules
 const signalsDir = path.join(root, 'living', 'reality-signals');
 const ALLOWED_COLLISIONS = new Set([
   'falsified-claim',
@@ -164,6 +181,17 @@ if (fs.existsSync(signalsDir)) {
       );
     }
 
+    // CRISPR Counterexample Antibody Ratchet (04-REALITY-LAW.md §3.2)
+    if (collisionToken !== 'validated-refinement' && hasAnsweringDecisionOrCorrection) {
+      const citedCases = text.match(/\b(?:DEV|LEG|FIN|MYC|INT|SOC)-[A-Z]+-\d{2}\b/g) || [];
+      const hasValidAntibody = citedCases.some((cid) => definedCaseIds.has(cid));
+      if (!hasValidAntibody) {
+        errors.push(
+          `[LIVING-MISSING-ANTIBODY] ${rel}: answered non-refinement signal must cite a valid counterexample Case ID in domains/ (CRISPR Antibody Ratchet)`
+        );
+      }
+    }
+
     // 3-Signal Persistent Friction Escalation Rule (04-REALITY-LAW.md §3.2)
     if (collisionToken !== 'validated-refinement' && !hasAnsweringDecisionOrCorrection) {
       const targetIds = [...new Set(targetsLine.match(/\bSYN-\d{3}\b/g) || [])];
@@ -180,6 +208,34 @@ for (const [conceptId, files] of unansweredFrictionByConcept.entries()) {
     errors.push(
       `[LIVING-3SIGNAL-ESCALATION] ${conceptId} has ${files.length} unanswered friction signals (${files.join(', ')}); 04-REALITY-LAW.md §3.2 mandates a Constitutional Review ADR in living/decisions/`
     );
+  }
+}
+
+// 4. Two-Audit (366-Day) Via Negativa Spore Senescence (living/experiments/EXP-*.md)
+const expDir = path.join(root, 'living', 'experiments');
+if (fs.existsSync(expDir)) {
+  const expFiles = fs.readdirSync(expDir).filter((f) => /^EXP-.*\.md$/.test(f)).sort();
+  for (const ef of expFiles) {
+    const txt = fs.readFileSync(path.join(expDir, ef), 'utf8');
+    const prov = txt.match(/^<!--\s*\nprovenance:\s*\n([\s\S]*?)-->/);
+    if (!prov) continue;
+    const block = prov[1];
+    const getF = (k) => {
+      const m = block.match(new RegExp(`^\\s*${k}:\\s*(.+)$`, 'm'));
+      return m ? m[1].trim() : null;
+    };
+    const op = getF('operational-status');
+    if (op === 'archival') continue;
+    const expStr = getF('expires-on-domain-clock');
+    const revStr = getF('last-reviewed');
+    const expMs = expStr ? parseIsoDate(expStr) : null;
+    const revMs = revStr ? parseIsoDate(revStr) : null;
+    const maxStaleMs = 2 * cadenceDays * 86400000;
+    if ((expMs !== null && asOfMs > expMs) || (revMs !== null && asOfMs - revMs > maxStaleMs)) {
+      errors.push(
+        `[LIVING-SPORE-EXPIRED] living/experiments/${ef}: Ring-3 Spore expired (${expStr}) or untouched past 2 Disturbance Audits (${2 * cadenceDays}d) as of ${asOfStr}; renew on evidence or compost to archival`
+      );
+    }
   }
 }
 

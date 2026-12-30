@@ -9,17 +9,18 @@ provenance:
 
 # 03 — Cross-System Intersections
 
-Syntrophic is designed as a **lean constitutional monograph with modular domain specifications** (`domains/development`, `domains/legal`, `domains/finance`, `domains/mycelium`) that can graduate into independent production repositories once dedicated runtime infrastructure earns its own codebase.
+Syntrophic is designed as a **Three-Ring Antifragile Monograph**—a conserved `< 7,500`-word Genome (`01`–`05` + `VOCABULARY.md`), six modular Formal Domain Organs (`domains/{development,legal,finance,mycelium,intelligence,societies}`), and permissionless bonded Frontier Spores (`living/experiments/`)—allowing rapid edge expansion without central bottlenecks or substrate gravity.
 
-If the constitutional core dictated wire schemas, programming languages, or one global legal wrapper, it would freeze evolution under **substrate gravity**. If domains shared nothing at all, they would splinter into incompatible silos. Syntrophic resolves this through **Core vs. Domain Separation** and **Five Minimal Intersection Seams**.
+If the constitutional core dictated wire schemas, programming languages, or one global legal wrapper, it would freeze evolution under **substrate gravity**. If domains shared nothing at all, they would splinter into incompatible silos. Syntrophic resolves this through **Three-Ring Separation**, **Scoped Namespaces**, and **Five Minimal Intersection Seams**.
 
 ---
 
-## 1. Core vs. Domain Modules & The One-Commitment Rule
+## 1. Three-Ring Evolutionary Architecture & The One-Commitment Rule
 
-1. **Core (`01`–`05` + `VOCABULARY.md`):** Defines *only* the shared compass (`01`), conceptual grammar (`02`), five boundary seams (`03`), reality-alignment law (`04`), biomimetic AI orientation (`05`), and stable Concept IDs (`VOCABULARY.md`). Strictly capped under `7,500` words with zero runtime dependencies, zero vendor lock-in, and zero premature wire schemas.
-2. **Domain Specifications (`domains/*` & Future Runtime Repos):** Open ontological primitives, mathematical conservation invariants, pass/fail counterexample tables, and model legal templates live under [`domains/`](domains/README.md) in this monograph (`operational-status: specified`, CC BY-SA 4.0) — referencing Core concepts by stable ID (`SYN-001`..`SYN-028`) rather than duplicating Core prose. Standalone runtime repositories (such as `Syntrophic-AI` today, and future software engines) compose across these five seams without polluting open prose with toy code.
-3. **One Irreducible Commitment per Domain:** Every pillar registered in [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) holds **one** clear, non-overlapping commitment and is forbidden from silently absorbing a sibling pillar's domain. When a venture spans land architecture, legal trusts, fractional finance, and AI coordination, it **composes** those domain pillars across their seams rather than collapsing them into a monolith.
+1. **Ring 1 — Conserved Genome (`01`–`05` + `VOCABULARY.md`, `SYN-001`..`SYN-028`):** Defines *only* the shared compass (`01`), evolutionary grammar (`02`), five boundary seams (`03`), antifragile reality law (`04`), biomimetic AI constitution (`05`), and exactly **28** permanent Core Concept IDs (`VOCABULARY.md`). Strictly capped under `7,500` words under Compression-by-Subsumption (`1-in-1-out`).
+2. **Ring 2 — Formal Domain Organs (`domains/*`, `DOM-<ORGAN>-NNN`):** Open ontological primitives, mathematical/statutory invariants, optional `ecotype-scope` tags (for climate/jurisdiction-specific adaptations), mandatory `falsified-if` blocks, monotonically growing pass/fail counterexample tables, and model legal templates (`operational-status: specified`, CC BY-SA 4.0)—referencing Core IDs rather than duplicating prose. Active runtimes (such as `syntrophic.ai` today and future standalone engines) compose across these five seams without polluting open specs with toy code.
+3. **Ring 3 — Permissionless Frontier Spores (`living/experiments/`, `EXP-<ORGAN>-NNN`):** Zero committee approval is required to spawn an edge experiment, parcel model, or regional variation when wrapped in a valid **Spore Envelope** (Layer-2 blast-radius cap, upfront first-loss remediation bond, fail-closed `expires-on-domain-clock`, and `falsified-if` predicate).
+4. **One Irreducible Commitment per Domain:** Every organ registered in [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) holds **one** clear, non-overlapping commitment and never silently absorbs a sibling organ's scope. Real ventures **compose** organs across their seams rather than collapsing into a monolith.
 
 ---
 
@@ -52,15 +53,18 @@ Independent Syntrophic implementations may use any technology stack, legal juris
 ### Seam 5 — Formal Ontological Primitives, Falsifiable Invariants & Upward Reality Signals
 *(Amended by [`living/decisions/0002`](living/decisions/0002-unified-monograph-and-ontological-primitives.md).)*
 - Open domain specifications under [`domains/`](domains/README.md) publish **ontological primitives, explicit mathematical/conservation equations, statutory invariants, and static pass/fail counterexample tables** — keeping premature or mock runtime packages off the specification branch until dedicated production engines ship.
-- Specification repositories verify prose, status, link, and Concept ID integrity with automated single-defect negative-mutation checks (`./checks/check.sh` and `node ./checks/test-gates.mjs`). Future production runtime repositories must add full two-sided executable conformance suites upon graduation.
+- This monograph and federated specification suites verify prose, status, link, namespace, falsifier, and antibody integrity with automated single-defect negative-mutation checks (`./checks/check.sh` and `node ./checks/test-gates.mjs`). Future production runtime repositories must add full two-sided executable conformance suites upon graduation.
 - Whenever real-world pilots, legal review, financial modeling, ecological monitoring, or offline AI benchmarks expose friction or flaws in Core assumptions, stewards emit an upward **Algedonic Reality Signal** into [`living/reality-signals/`](living/reality-signals/TEMPLATE.md).
 
 ---
 
-## 3. Graduating a Domain to an Independent Runtime Repository
+## 3. Domain Organ Plug-In, `3-Watershed` Promotion & Runtime Graduation
 
-A domain specification graduates from [`domains/`](domains/README.md) into a standalone public runtime repository only when **real production software, operational traffic, or legal execution** earns its own codebase and software license — never to create thin Markdown org-chart padding:
+New external disciplines or bioregional `Ecotypes` plug into Ring 2 horizontally without touching Core `01`–`05` by satisfying the **4-Part Organ Membrane Contract**: *(1) One Irreducible Commitment, (2) explicit `SYN-*` and Seam 1–5 bindings, (3) conserved or statutory boundary equations with `falsified-if`, and (4) `>= 4` pass/fail counterexamples*.
 
-1. Maintain its **One Irreducible Commitment**, operational status (`specified`, `in-trial`, `exercised-method`, `observed-operation`), and Concept ID touchpoints in [`profiles/`](profiles/README.md) and [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml).
-2. Link back to `syntrophic` Concept IDs (`SYN-*`) instead of duplicating constitutional prose.
+Under the **Symmetric `3-Watershed` Promotion Law**, a Ring-3 Spore (`EXP-*`) or external `Ecotype` corroborated independently across **`>= 3` organizationally and geographically distinct stewards or watersheds** (passing the Anti-Echo Rule) qualifies for canonical promotion into Ring-2 `domains/*` and [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml).
+
+A domain specification graduates into a standalone public runtime repository only when **real production software, operational traffic, or legal execution** earns its own codebase and software license:
+1. Maintain its **One Irreducible Commitment**, operational status, and Concept ID touchpoints in [`profiles/`](profiles/README.md) and [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml).
+2. Link back to `syntrophic` Concept IDs (`SYN-*` / `DOM-*`) instead of duplicating constitutional prose.
 3. Ship verified executable conformance tests (never mock cryptographic stubs) before claiming `exercised-method` or higher.

@@ -25,7 +25,14 @@ if (!fs.existsSync(vocabPath)) {
   }
 }
 
-// 2. Walk markdown & check Concept ID citations + relative markdown links
+const MAX_CORE_CONCEPTS = 28;
+if (definedConcepts.size > MAX_CORE_CONCEPTS) {
+  errors.push(
+    `[REGISTRY-CORE-CAP] VOCABULARY.md defines ${definedConcepts.size} Core SYN-* IDs (exceeds ${MAX_CORE_CONCEPTS}-gene Compression-by-Subsumption cap)`
+  );
+}
+
+// 2. Walk markdown & yaml; collect scoped DOM-* / EXP-* definitions first
 function walkFiles(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     if (entry.name === '.git' || entry.name === 'internal' || entry.name === 'node_modules') continue;
@@ -37,6 +44,38 @@ function walkFiles(dir, out = []) {
 }
 
 const allFiles = walkFiles(root).sort();
+const definedScoped = new Set();
+
+for (const file of allFiles) {
+  const rel = path.relative(root, file).replace(/\\/g, '/');
+  if (path.basename(file) === 'TEMPLATE.md') continue;
+  const text = fs.readFileSync(file, 'utf8');
+
+  if (rel.startsWith('domains/') && file.endsWith('.md')) {
+    const domRe = /^-\s+\*\*`(DOM-[A-Z]{2,8}-\d{3})`\s+—/gm;
+    let dm;
+    while ((dm = domRe.exec(text)) !== null) {
+      if (definedScoped.has(dm[1])) {
+        errors.push(`[REGISTRY-SCOPED-DUP] ${rel}: duplicate scoped ID definition ${dm[1]}`);
+      }
+      definedScoped.add(dm[1]);
+    }
+  }
+
+  if (rel.startsWith('living/experiments/EXP-') && file.endsWith('.md')) {
+    const expRe = /^(?:#\s+(EXP-[A-Z]{2,8}-\d{3})\s+—|-\s+\*\*`(EXP-[A-Z]{2,8}-\d{3})`\s+—)/gm;
+    let em;
+    while ((em = expRe.exec(text)) !== null) {
+      const id = em[1] || em[2];
+      if (definedScoped.has(id)) {
+        errors.push(`[REGISTRY-SCOPED-DUP] ${rel}: duplicate scoped ID definition ${id}`);
+      }
+      definedScoped.add(id);
+    }
+  }
+}
+
+// 3. Check Concept ID + scoped ID citations and relative markdown links
 for (const file of allFiles) {
   const rel = path.relative(root, file).replace(/\\/g, '/');
   const text = fs.readFileSync(file, 'utf8');
@@ -46,6 +85,16 @@ for (const file of allFiles) {
   for (const id of idMatches) {
     if (!definedConcepts.has(id)) {
       errors.push(`[REGISTRY-CONCEPT-REF] ${rel}: references undefined Concept ID ${id}`);
+    }
+  }
+
+  // Scoped Ring-2 / Ring-3 ID check (skip TEMPLATE.md placeholders)
+  if (path.basename(file) !== 'TEMPLATE.md') {
+    const scopedMatches = text.match(/\b(?:DOM|EXP)-[A-Z]{2,8}-\d{3}\b/g) || [];
+    for (const sid of scopedMatches) {
+      if (!definedScoped.has(sid)) {
+        errors.push(`[REGISTRY-SCOPED-REF] ${rel}: references undefined scoped ID ${sid}`);
+      }
     }
   }
 

@@ -25,6 +25,7 @@ Anchored upstream in [`../../01-NUCLEUS.md`](../../01-NUCLEUS.md), [`../../02-GR
 | [`02-scale-matched-governance-and-arbiter-test.md`](02-scale-matched-governance-and-arbiter-test.md) | Scale 1–3 governance differentiation, Cultural Respect & Threshold of Harm (`SYN-016`), Lifecycle Roles (`SYN-018`), and the three-part Arbiter Test (`SYN-028`) |
 | [`03-dual-clock-institutional-acts-and-invariants.md`](03-dual-clock-institutional-acts-and-invariants.md) | Descriptive Claims vs. Institutional Acts, Dual-Clock time (`SYN-026`), Detached Proof Envelopes, Agent Rule (`Seam 1`), and pass/fail counterexample table |
 | [`templates/scale-1-pioneer-stewardship-charter.md`](templates/scale-1-pioneer-stewardship-charter.md) | Model Scale-1 Pioneer Micro-Nucleus Stewardship Charter template (requires local counsel) |
+| [`templates/scale-1-bilateral-coupling-compact.md`](templates/scale-1-bilateral-coupling-compact.md) | Model Scale-1 Bilateral Coupling Compact for two independent cross-feeding operators (requires local counsel) |
 | [`templates/cross-boundary-return-agreement.md`](templates/cross-boundary-return-agreement.md) | Model cross-boundary watershed & corridor Return Agreement template (requires local counsel) |
 
 ## Explicit Non-Goals (Delegated Across Seams)

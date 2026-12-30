@@ -5,9 +5,12 @@ provenance:
   operational-status: specified
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-29
+  falsified-if: licensed insolvency counsel in Mexico, the US, or the EU finds that role separation fails to lower routine Canopy-to-Root foreclosure risk relative to a single merged corporate entity
 -->
 
 # 01 — The Four-Role Jurisdiction-Adapted Legal Stack (`SYN-011`)
+
+- **`DOM-LEG-001` — Four-Role Stewardship Risk Isolation:** Maps four functional roles onto mature statutory entities with licensed local counsel, explicitly disclosing lower land-collateral leverage and statutory piercing exceptions (tax liens, eminent domain, cross-guarantees).
 
 ## 1. Functional Roles Over Wrapper Dogma
 

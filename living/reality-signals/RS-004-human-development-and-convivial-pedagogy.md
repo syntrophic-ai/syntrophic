@@ -9,15 +9,16 @@ provenance:
 
 # RS-004 — Durable Cooperative & Ecological Institutions Require School-First Capability Formation and Convivial Socratic AI
 
-- **Date:** 2026-12-21 *(codifying historical cooperative formation evidence and public learning-architecture requirements across `syntrophic-ai/Syntrophic-AI`)*
-- **Origin Repo / Field Site:** `syntrophic-ai/Syntrophic-AI` & verified comparative precedents (Mondragón Polytechnic School 1943 → ULGOR 1956, Nordic Folk High Schools 1844, Colombia *Escuela Nueva* 1975, Barefoot College 1972)
+- **Date:** 2026-12-21 *(codifying historical cooperative formation evidence and public learning-architecture requirements on `syntrophic.ai`)*
+- **Origin Repo / Field Site:** `syntrophic.ai` & verified comparative precedents (Mondragón Polytechnic School 1943 → ULGOR 1956, Nordic Folk High Schools 1844, Colombia *Escuela Nueva* 1975, Barefoot College 1972)
 - **Target Concept IDs / Seams:** `SYN-009`, `SYN-012`, `SYN-015`, `SYN-018`, `SYN-019`, `SYN-025`, [`03-INTERSECTIONS.md`](../../03-INTERSECTIONS.md) (Seams 1 & 3), [`05-AI-CONSTITUTION.md`](../../05-AI-CONSTITUTION.md)
 - **Collision Type:** `validated-refinement`
-- **Recommended Disposition:** `amend-profile` *(codified in [`profiles/human-development.md`](../../profiles/human-development.md) and cross-linked from [`profiles/ai.md`](../../profiles/ai.md))*
+- **Recommended Disposition:** `amend-profile` *(codified in [`domains/societies/`](../../domains/societies/README.md) and [`profiles/human-development.md`](../../profiles/human-development.md))*
+- **Counterexample Antibody Row Added:** `SOC-CAP-01`, `SOC-CAP-02`, `SOC-POP-01`, `INT-MEM-04` (`domains/societies/`, `domains/intelligence/`)
 
 ## 1. What Was Attempted in Material / Technical Reality
 
-Audited why technical, legal, and financial blueprints for regenerative settlements frequently stall at first-contact onboarding or decay during generational handoff, while structuring the public Syntrophic progressive learning ladder (`/journey`, `/human-development`, `/in-practice`, and the 7-stratum AI-training curriculum in `syntrophic-ai/Syntrophic-AI`).
+Audited why technical, legal, and financial blueprints for regenerative settlements frequently stall at first-contact onboarding or decay during generational handoff, while structuring the public Syntrophic learning architecture (`/human-development`, `/residencies`, `/in-practice`, and the 7-stratum AI-training curriculum on `syntrophic.ai`).
 
 ## 2. What Reality Returned (Evidence & Locator)
 

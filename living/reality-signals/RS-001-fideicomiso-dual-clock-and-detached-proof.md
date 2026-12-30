@@ -14,6 +14,7 @@ provenance:
 - **Target Concept IDs / Seams:** `SYN-011`, `SYN-024`, `SYN-026`, `03-INTERSECTIONS.md` (Seam 2 & Seam 3)
 - **Collision Type:** `validated-refinement`
 - **Recommended Disposition:** `amend-profile` *(codified in [`02-GRAMMAR.md`](../../02-GRAMMAR.md) §6, [`03-INTERSECTIONS.md`](../../03-INTERSECTIONS.md) Seams 2–3, and [`domains/finance/02-fiduciary-coownership-and-conservation-invariants.md`](../../domains/finance/02-fiduciary-coownership-and-conservation-invariants.md))*
+- **Counterexample Antibody Row Added:** `FIN-FID-01`, `FIN-FID-04`, `FIN-FID-05` (`domains/finance/02-fiduciary-coownership-and-conservation-invariants.md`)
 
 ## 1. What Was Tested in Offline Simulation
 

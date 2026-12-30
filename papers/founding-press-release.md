@@ -43,12 +43,14 @@ Every pillar publishes dual-axis status labels separating *evidential support* f
 
 | Pillar & Canonical Location | Operational Status | Irreducible Commitment & Released Artifacts |
 |---|---|---|
-| **[`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic)** | `Specified` *(CC BY-SA 4.0)* | **Constitutional Core:** `< 7,500`-word literature (`01`–`05`), 28 Concept IDs (`SYN-001`..`SYN-028`), Five Minimal Seams, Reality-Signal protocol (`RS-001`..`RS-004`), and `14/14` automated negative-mutation verification checks. |
-| **[`domains/development/`](../domains/development/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Built Form & Conserved Metabolism:** Successional staging, Six-Capital conservation equations, Silence-Gate coupling axioms, counterexample tables, and exploratory 3-lane street cross-sections (`>= 3.5 m` mountable emergency-vehicle clearway). |
-| **[`domains/legal/`](../domains/legal/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Jurisdiction-Adapted Legal Stacks:** Four-Role matrix (Mexico, US, Europe), risk-isolation trade-offs, Scale-1 Charter & Return Agreement templates, Dual-Clock & Arbiter-Test invariants (requires local counsel for formation). |
-| **[`domains/finance/`](../domains/finance/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Coupled Capital & Cost-Covering Credit:** Conserved 4-tier maintenance-first waterfalls, split issuance-vs-transfer fiduciary axioms, detached proof envelope spec, and cost-covering mutual-credit invariants (zero live custodial funds). |
-| **[`domains/mycelium/`](../domains/mycelium/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Inter-Organizational Topology:** Non-obligational continuation receipts and verifier-relative corroboration without central registries. |
-| **Syntrophic AI** *(`syntrophic.ai`)* | `In Trial` *(Active Research Trial)* | **Biomimetic AI & Public Research Interface:** Privacy-first system-dynamics reasoning trial, 236-concept Research Library, 22-chapter Digital Mediabook, and collaboration tracks separating selective science residencies from societal residencies. |
+| **[`syntrophic-ai/syntrophic`](https://github.com/syntrophic-ai/syntrophic)** | `Specified` *(CC BY-SA 4.0)* | **Ring-1 Conserved Genome:** `< 7,500`-word Core (`01`–`05`), 28 Concept IDs (`SYN-001`..`SYN-028`), Five Seams, `RS-001`..`RS-004`, and `20/20` watched-red evolutionary checks. |
+| **[`domains/development/`](../domains/development/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Built Form & Conserved Metabolism:** Scale-1 parcel baseline, split-dissipation balances, seasonal buffers, and `>= 3.5 m` clearway street retrofits. |
+| **[`domains/legal/`](../domains/legal/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Jurisdiction-Adapted Legal Stacks:** Four-Role matrix, Bonded Mutation Envelopes, Verifier-Relative Conformance, and **3** model templates (incl. Bilateral Coupling Compact). |
+| **[`domains/finance/`](../domains/finance/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Coupled Capital & Cost-Covering Credit:** Statutory wage/tax waterfall + Scale-1 pro-forma, Stewardship Pool conservation, FIFO exit cap, and mutual credit. |
+| **[`domains/mycelium/`](../domains/mycelium/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Inter-Organizational Topology:** Horizontal `Ecotype` continuation receipts and signed Algedonic Challenge Receipts without central registries. |
+| **[`domains/intelligence/`](../domains/intelligence/README.md)** | `Specified` *(Trial: `syntrophic.ai/llm`)* | **Biomimetic AI Formal Spec:** Non-scalar Aubin Viability Kernels, Hormetic Stress-Probing, calibrated Two-State Silence Gates (`instrumentation_quest`), Open Memory & Socratic mastery. |
+| **[`domains/societies/`](../domains/societies/README.md)** | `Specified` *(CC BY-SA 4.0)* | **Societal Primitives (`RS-004`):** Scale-0 school-first precondition, craft/lifecycle complementarity, Societal Spore Host-Town Endowments, graduated conflict repair & floor adjudication. |
+| **Syntrophic AI** *(`syntrophic.ai`)* | `In Trial` *(Active Research Trial)* | **Research Lab Interface & Narrative Companion:** Active AI trial, 236-concept Library, 22-chapter Digital Mediabook, and 4 collaboration tracks. |
 
 *(Prior standalone v0.1 repos — `syntrophic-development`, `syntrophic-legal`, `syntrophic-finance`, `mycelium` — and the deprecated `Syntrophic-Futures` literary draft are archived as provenance records; the 22-chapter Digital Mediabook on `syntrophic.ai` is the active public narrative companion.)*
 
@@ -69,11 +71,12 @@ Automated verification (`./checks/check.sh`) enforces the `7,500`-word Core budg
 
 ### Collaborate With the Research Lab
 
-Syntrophic invites collaborators through [`syntrophic.ai/collaborate`](https://syntrophic.ai/collaborate):
+Syntrophic invites collaborators through [`syntrophic.ai/collaborate`](https://syntrophic.ai/collaborate) across four tracks:
 
-1. **Selective Science-Based Research Residencies & Peer Review:** Domain-selected researchers testing formal conservation invariants, coupling engines, ecology, law, or comparative economics.
-2. **Societal Residencies, Pop-Up Cities & Startup Societies:** Communities and cohorts coming together to explore societal organization using open governance and Six-Capital primitives.
-3. **Capital, Legal & Systems Collaborators:** Counsel, cooperatives, and engineers stress-testing risk-isolation structures, cost-covering credit, and future production runtime architectures.
+1. **Selective Science-Based Research Residencies & Peer Review:** Domain-selected researchers testing Viability Kernels, conservation invariants, ecology, law, or AI coupling models.
+2. **Societal Residencies, Pop-Up Cities & Startup Societies:** Cohorts testing societal organization coupled to permanent host-town schools and trusts (`domains/societies/`).
+3. **Existing Neighborhoods, Land Trusts & Projects:** Place-rooted stewards applying Scale-1 parcel kits, Bilateral Coupling Compacts, and Return Agreements.
+4. **Cooperatives, Open Businesses & Capital Partners:** Counsel, worker cooperatives, and patient capital exploring statutory Coupled Capital waterfalls and cost-covering mutual credit.
 
 ---
 

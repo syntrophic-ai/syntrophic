@@ -6,7 +6,7 @@
 #   pace-layer: 3-ecosystem
 #   last-reviewed: 2026-12-29
 
-schema_version: "2.0.0"
+schema_version: "2.1.0"
 last_reviewed: "2026-12-29"
 next_disturbance_audit: "2027-06-20"
 disturbance_audit_cadence_days: 183
@@ -15,7 +15,7 @@ stewardship_stage: "stage-1-founding-stewardship"
 nucleus:
   id: "syntrophic"
   repo: "syntrophic-ai/syntrophic"
-  commitment: "Hold the compact, living constitutional monograph, shared grammar, five intersection seams, reality-alignment law, biomimetic AI constitution, and consolidated CC BY-SA 4.0 domain specification suites."
+  commitment: "Hold the Three-Ring Antifragile Monograph: conserved 28-gene Genome (01-05, <7,500 words), six Formal Domain Organs (domains/*), and bonded Ring-3 Frontier Spores (living/experiments/*)."
   claim_status: "proposal"
   operational_status: "specified"
   license: "CC-BY-SA-4.0"
@@ -52,12 +52,14 @@ domain_pillars:
     touches_concepts: ["SYN-006", "SYN-010", "SYN-011", "SYN-024", "SYN-025", "SYN-026", "SYN-028"]
 
   - id: "syntrophic-ai"
-    repo: "syntrophic-ai/Syntrophic-AI"
+    repo: "syntrophic-ai/syntrophic"
+    domain_path: "domains/intelligence"
     profile: "profiles/ai.md"
-    commitment: "Build and operate privacy-respecting biomimetic system-dynamics AI services, open scientific memory tools, the 22-chapter Syntrophic Digital Mediabook, and the public research-lab interface."
+    public_runtime: "https://syntrophic.ai/llm"
+    commitment: "Formalize non-scalar Aubin Viability Kernels, Hormetic Stress-Probing, calibrated Two-State Silence Gates (instrumentation_quest), 3-tier Open Memory, and Socratic AI invariants; operate the active research trial at syntrophic.ai."
     claim_status: "proposal"
     operational_status: "in-trial"
-    status_note: "Active research trial with participating researchers, civic practitioners, cooperatives, and enterprise partners; public 6-pillar research-lab IA, dual-tab Nucleus Whitepaper, 236-concept Library, and 22-chapter Digital Mediabook."
+    status_note: "Formal specification consolidated in syntrophic/domains/intelligence (CC BY-SA 4.0, specified); active research trial, 236-concept Library, and 22-chapter Digital Mediabook running on syntrophic.ai (in-trial)."
     touches_concepts: ["SYN-004", "SYN-009", "SYN-015", "SYN-025"]
 
   - id: "mycelium"
@@ -71,12 +73,14 @@ domain_pillars:
     touches_concepts: ["SYN-020", "SYN-021", "SYN-023", "SYN-024", "SYN-027"]
 
   - id: "human-development"
-    repo: "syntrophic-ai/Syntrophic-AI"
+    repo: "syntrophic-ai/syntrophic"
+    domain_path: "domains/societies"
     profile: "profiles/human-development.md"
-    commitment: "Cultivate school-first ecological perception, cooperative civic literacy, lifespan belonging, and glass-box Socratic human-AI learning (RS-004)."
+    public_runtime: "https://syntrophic.ai/human-development"
+    commitment: "Formalize Scale-0 school-first capability formation (RS-004), craft/lifecycle complementarity, Societal Spore Host-Town Endowments, graduated conflict repair, and non-ecological floor adjudication."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Published educational curriculum and progressive context ladder on syntrophic.ai (/human-development, /journey); selective science residencies kept explicitly distinct from societal residencies and pop-up cities (/residencies)."
+    status_note: "Formal specification consolidated in syntrophic/domains/societies (CC BY-SA 4.0); public curriculum and residency distinction on syntrophic.ai (/human-development, /residencies)."
     touches_concepts: ["SYN-009", "SYN-012", "SYN-015", "SYN-016", "SYN-018", "SYN-019"]
 
 incubators_and_front_doors:

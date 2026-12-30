@@ -5,13 +5,14 @@ provenance:
   operational-status: specified
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-29
+  falsified-if: active mutual-credit circles applying cost-covering clearing fees suffer >10% annual member default rates or require undocumented subsidies to cover clearing operations across >=2 years
 -->
 
 # 03 — Federated Cooperative Pooling & Cost-Covering Mutual Credit
 
 ## 1. Local Liquidity Priced at Transparent Operating Cost (`SYN-006`)
 
-Communities rich in real productive capacity — builders, farmers, cooks, mechanics, caregivers, and solar microgrids — often stall when external fiat liquidity drains outward. Comparative precedents including Switzerland's **WIR Bank** (1934), Sardinia's **Sardex** B2B circuit (2009), **JAK** cooperative banking, and **Mondragón's** *Caja Laboral* / *Laboral Kutxa* `[established: historical record]` demonstrate that mutual and cooperative credit can supply counter-cyclical working liquidity — **by covering real clearing, operating, IT, and bad-debt reserve costs transparently**, rather than pretending credit administration is costless.
+- **`DOM-FIN-006` — Cost-Covering Zero-Sum Principal Clearing:** Comparative precedents including Switzerland's **WIR Bank** (1934), Sardinia's **Sardex** B2B circuit (2009), **JAK** cooperative banking, and **Mondragón's** *Caja Laboral* / *Laboral Kutxa* `[established: historical record]` demonstrate that mutual and cooperative credit supply counter-cyclical working liquidity — **by covering real clearing, operating, IT, and bad-debt reserve costs transparently**, rather than pretending credit administration is costless.
 
 *(Correction Note per `living/decisions/0002`: Earlier drafts inaccurately described these precedents as strictly free of interest. In reality, Mondragón's Caja Laboral operates on interest-bearing cooperative credit, and both WIR Bank and Sardex fund clearing operations and risk reserves via transparent service, membership, or cost-covering fees.)*
 

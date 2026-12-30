@@ -2,7 +2,7 @@
 provenance:
   source: epistemic & cybernetic self-correction law (living/decisions/0001)
   claim-status: proposal
-  operational-status: exercised-method
+  operational-status: specified
   pace-layer: 2-constitutional
   last-reviewed: 2026-12-29
 -->
@@ -55,25 +55,26 @@ We write boldly about the world we are building—without defensive apologies an
 
 ---
 
-## 3. The Algedonic Reality-Signal Protocol (How Material Reality Corrects the Core)
+## 3. The Algedonic Reality-Signal Protocol & CRISPR Antibody Ratchet
 
-Borrowing Stafford Beer's cybernetic **algedonic channel**, local reality has a direct, unfiltered wire to the constitutional core:
+Borrowing Stafford Beer's cybernetic **algedonic channel**, local reality has a direct, unfiltered wire to the constitutional core—paired with a biological immune ratchet so one bounded failure vaccinates every future node:
 
-1. **Filing a Signal:** Whenever a pilot site, legal review, financial substrate test, community council, or AI evaluation encounters material friction that contradicts or strains an assumption in `01–05`, `VOCABULARY.md`, or `profiles/`, the discovering repo or steward files [`living/reality-signals/RS-NNN-<slug>.md`](living/reality-signals/TEMPLATE.md) naming: *(a) Concept ID(s) touched, (b) concrete material action attempted, (c) observed material outcome/evidence, (d) collision type, and (e) proposed disposition*.
-2. **Pace-Layered Routing & The 3-Signal Escalation Rule:**
-   - **Domain adaptation first:** Domain repos adapt their own code, legal templates, and profiles immediately without waiting on central permission.
-   - **1 Signal of factual falsification or acute harm:** Immediately triggers a constitutional review ADR (`living/decisions/`) and records the overthrown assumption in [`living/corrections/`](living/corrections/0001-inherited-overturned-claims.md).
-   - **1–2 Signals of design trade-off:** Logged openly in [`living/tensions/`](living/tensions/0001-active-polyrhythms.md) so the paradox stays visible across pillars.
-   - **3+ Independent Signals against the same Core seam or definition:** Mandatory Constitutional Review ADR—the Core is legally bound to answer persistent material friction.
+1. **Filing a Signal & Falsifiability-on-Entry:** Every Ring-2 domain spec and Ring-3 Spore declares a **`falsified-if:`** predicate at birth. Whenever a pilot site, legal review, financial test, community council, or AI evaluation hits material friction against `01–05`, `domains/*`, or `VOCABULARY.md`, stewards file [`living/reality-signals/RS-NNN-<slug>.md`](living/reality-signals/TEMPLATE.md) (or broadcast a signed peer Challenge Receipt) naming: *(a) Concept ID(s) touched, (b) concrete action attempted, (c) observed outcome/evidence, (d) collision type, and (e) proposed disposition*.
+2. **Pace-Layered Routing, CRISPR Antibodies & Symmetric Selection:**
+   - **Edge adaptation first:** Domain organs and field stewards run bonded Ring-3 Spores and `Ecotype` adaptations immediately without waiting on central permission.
+   - **1 Signal of factual falsification or acute harm:** Turns `living-gate.mjs` red until answered by an immutable ADR (`living/decisions/`), an overturned entry (`living/corrections/`), and **at least one newly spliced `FAIL` counterexample antibody row** in `domains/**/0*.md` (`[LIVING-MISSING-ANTIBODY]`). Counterexample tables grow monotonically—scars are never erased.
+   - **1–2 Signals of design trade-off:** Logged openly in [`living/tensions/`](living/tensions/0001-active-polyrhythms.md) so the paradox stays visible across organs.
+   - **3+ Independent Friction Signals against one Core seam:** Mandatory Constitutional Review ADR (`[LIVING-3SIGNAL-ESCALATION]`).
+   - **Symmetric `3-Watershed` Promotion:** Adaptations or `validated-refinement` breakthroughs corroborated across `>= 3` independent stewards/watersheds qualify for Ring-2 promotion.
 
 ---
 
-## 4. Revision Without Semantic Immunity, Watched-Red Gates & Disturbance
+## 4. Revision Without Semantic Immunity, *Via Negativa* Senescence & Disturbance
 
-1. **No Semantic Immunity:** Core terms must stay stable enough to fail an empirical test. When a definition or principle changes, an immutable ADR in `living/decisions/` must state *what the working meaning was, what material evidence forced the change, and what future evidence would change it again*. Past decisions and overturned claims are never silently rewritten.
-2. **"Watched Red" Executable Gates:** Prose rules decay without mechanical enforcement. `./checks/check.sh` verifies terminology discipline, dual-axis provenance headers, the 7,500-word Core Load budget, link resolution, and `ECOSYSTEM.yaml` / `VOCABULARY.md` parity. Following our verification law—*a green check you have never seen go red is unproven*—`node ./checks/test-gates.mjs` provokes each gate arm independently with single-defect fixtures.
-3. **Scheduled Disturbance Audit (Every 6 Months):** Living forests require periodic disturbance lest they crystallize. Every six months, an adversarial audit asks: *Which assumptions in `01–05` are showing friction in the field? Which statuses in `ECOSYSTEM.yaml` drifted? Where are we accidentally recreating bureaucracy, exclusion, or uncoupled waste?*
-4. **Graduated Stewardship:**
-   - *Stage 1 (Founding Nucleus):* Founder ratifies constitutional ADRs transparently while domain repos evolve autonomously and emit Reality Signals.
-   - *Stage 2 (≥3 Active Domain Pillars/Pilots):* Constitutional edits to `01–05` require cross-domain steward review, a cooling window, and published minority reports.
+1. **No Semantic Immunity & Compression-by-Subsumption:** Core terms stay sharp enough to fail. Any ADR modifying `01`–`05` or `VOCABULARY.md` states *prior meaning, forcing evidence, and future falsifier*—and obeys **Compression-by-Subsumption** within the `7,500`-word / `28`-ID Core cap, replacing verbose special cases with cleaner general laws rather than accreting exceptions.
+2. **"Watched Red" Executable Gates:** `./checks/check.sh` enforces terminology, provenance headers, `falsified-if` & Spore-Envelope metadata, the `7,500`-word / `28`-ID caps, scoped `DOM-*`/`EXP-*` refs, CRISPR antibodies, Spore expiry, and ecosystem parity. Every arm is proven red first by `node ./checks/test-gates.mjs`.
+3. **Scheduled Disturbance Audit (183 Days) & `366-Day` *Via Negativa* Senescence:** Every six months, an adversarial audit probes field friction, status drift, bureaucratic creep, and held tensions (`TP-01`..`TP-05`). Any Ring-3 Spore (`EXP-*`) passing its `expires-on-domain-clock` or sitting untouched across **two Disturbance Audits (`366 days`)** without dated new evidence fails `[LIVING-SPORE-EXPIRED]` until renewed on evidence or composted to `archival`.
+4. **Graduated Stewardship (Ring 1 Only):**
+   - *Stage 1 (Founding Nucleus):* Founder ratifies Ring-1 ADRs transparently while Ring-2/3 edge experiments evolve autonomously.
+   - *Stage 2 (≥3 Active Domain Organs/Pilots):* **Ring-1 edits (`01`–`05`, `VOCABULARY.md`)** require cross-domain steward review, a cooling window, and published minority reports; Ring-3 Spores never wait on a committee.
    - *Stage 3 (Federated Scale):* Polycentric stewardship council passing the **Arbiter Test** (`SYN-028`) with mixed selection, capped terms, rotating memory-bearers, and independent review.

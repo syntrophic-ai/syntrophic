@@ -17,12 +17,13 @@ Syntrophic rejects both extractive automation and technophobic fear. Frontier ar
 
 ## 1. Biomimetic Pull Dynamics: Deep-Leverage AI Orientation
 
-Following Donella Meadows's hierarchy of system leverage points, tuning low-level parameters inside a broken system only accelerates exhaustion; deep transformation shifts **information flows, feedback loops, self-organization capacity, and system goals**. Every Syntrophic AI model, prompt harness, and coordination engine is oriented around four biomimetic capabilities:
+Following Donella Meadows's hierarchy of system leverage points, tuning low-level parameters inside a broken system only accelerates exhaustion; deep transformation shifts **information flows, feedback loops, self-organization capacity, and system goals**. Every Syntrophic AI model, prompt harness, and coordination engine is oriented around five biomimetic capabilities (formalized in [`domains/intelligence/`](domains/intelligence/README.md)):
 
-1. **Backward Viability & Adjoint Reasoning (*Temporal Pull — Syntropy*):** Given a human-chosen future horizon—a flourishing watershed, a solvent regenerative hospitality micro-economy, a 30-year housing and agroforestry corridor—AI works backward from multi-capital viability constraints to identify which present bottlenecks, legal structures, and sequencing steps matter most today.
-2. **Metabolic & Want–Have Coupling (*Relational Pull — Syntrophy*):** Scanning across diverse, independent participants (farms, builders, hospitality operators, local artisans, municipalities, fractional capital pools) to discover non-obvious **waste-to-resource** and **complementary-function** couplings where one actor's stranded capacity or costly residual pulls another actor's impossible-alone project into viability.
-3. **Bridging Across Difference:** Ranking and synthesis mechanisms surface shared concrete tasks and overlapping practical consensus across neighbors or organizations that disagree ideologically—convening collaborators around a shared strip of reality rather than amplifying outrage.
-4. **Silence Over Fabricated Noise:** Grounded in our offline 436-node coupling-benchmark evaluations (`RS-002`): when evidence or graph grounding is insufficient to support a genuine coupling or causal claim, **silence (`no candidate emitted`) is a first-class, successful computation**—never padded with plausible-sounding slop.
+1. **Multi-Capital Backward Viability Kernels (*Temporal Pull — Syntropy*):** Given a human-chosen future horizon—a flourishing watershed, a solvent hospitality micro-economy, a 30-year housing corridor—AI computes set-valued backward **Viability Kernels** preserving non-aggregable Six-Capital floors (`SYN-025`), never collapsing distinct living floors into one scalar objective.
+2. **Metabolic & Want–Have Coupling (*Relational Pull — Syntrophy*):** Scanning diverse participants to discover non-obvious **waste-to-resource** and **complementary-function** couplings while verifying seasonal and storage-buffer feasibility (`SYN-026`).
+3. **Bridging Across Difference:** Surfacing shared concrete tasks and overlapping practical consensus across actors that disagree ideologically—convening collaborators around a shared strip of reality rather than amplifying outrage.
+4. **Two-State Silence Gates & Minimum Instrumentation Quests:** Grounded in `RS-002`: insufficient source-independent evidence or uncalibrated/low lower-bound confidence returns **`silenced`** (`no candidate emitted`); missing measurements on required capitals return **`instrumentation_quest`** naming the exact sensor or witness check needed—never padding gaps with fabricated prose.
+5. **Hormetic Stress-Probing:** Continuously shaking a plan's Viability Kernel with bounded-shock perturbations (droughts, upstream partner dropouts, cooperative redemption queues, legal lockups) to expose the thinnest margin-to-floor-breach while joints remain cheap to reinforce.
 
 ---
 
@@ -58,7 +59,7 @@ No single proprietary model or centralized company should ever own a community's
 
 Every coding, research, legal, financial, or editorial AI agent operating inside any Syntrophic repository MUST follow these five rules:
 
-1. **Load the Nucleus First:** Read `01-NUCLEUS.md` → `04-REALITY-LAW.md` → [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) → the target repository's `CHARTER.md` or [`profiles/`](profiles/README.md) brief before proposing architecture or prose.
+1. **Load the Nucleus First:** Read `01-NUCLEUS.md` → `04-REALITY-LAW.md` → [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) → the target domain organ under [`domains/`](domains/README.md) or [`profiles/`](profiles/README.md) brief before proposing architecture or prose.
 2. **Write from Grounded Techno-Optimism:** Reject collapse doom, technophobic fear, and defensive apology prose—and equally reject unverified hype, fabricated metrics, and physics-as-moral-proof shortcuts.
 3. **Single-Source Every Fact & Link by Concept ID:** Never copy Core definitions into downstream repos where they will drift; cite `syntrophic` Concept IDs (`SYN-001`..`SYN-028`) and derive ecosystem statuses from `ECOSYSTEM.yaml`.
 4. **Watch Every Check Go Red:** Never trust a test, schema validator, or prose gate until you have watched it fail on its exact intended defect via an independent check.

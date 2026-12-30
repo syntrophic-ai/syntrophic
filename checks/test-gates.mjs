@@ -190,6 +190,77 @@ provenance:
       this.extraArgs = ['--siblings-dir', fakeSiblings];
     },
   },
+  {
+    name: 'Core Concept ID count exceeding 28-gene Compression-by-Subsumption cap',
+    gate: 'registry-gate.mjs',
+    expectedTag: '[REGISTRY-CORE-CAP]',
+    mutate(dir) {
+      fs.appendFileSync(path.join(dir, 'VOCABULARY.md'), '\n- **`SYN-029` — Extra Gene:** Overflow.\n');
+    },
+  },
+  {
+    name: 'undefined scoped Ring-2 ID DOM-INT-999',
+    gate: 'registry-gate.mjs',
+    expectedTag: '[REGISTRY-SCOPED-REF]',
+    mutate(dir) {
+      fs.appendFileSync(path.join(dir, 'domains/intelligence/README.md'), '\nSee `DOM-INT-999`.\n');
+    },
+  },
+  {
+    name: 'Ring-2 domain spec missing falsified-if predicate',
+    gate: 'metadata-gate.mjs',
+    expectedTag: '[METADATA-FALSIFIER]',
+    mutate(dir) {
+      const p = path.join(dir, 'domains/intelligence/01-viability-kernels-and-hormetic-probing.md');
+      fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/\s*falsified-if:.*\n/, '\n'));
+    },
+  },
+  {
+    name: 'Ring-3 Spore missing remediation-bond in envelope',
+    gate: 'metadata-gate.mjs',
+    expectedTag: '[METADATA-SPORE-ENVELOPE]',
+    mutate(dir) {
+      const p = path.join(dir, 'living/experiments/EXP-DEV-001-seed-calculator-parcel-kit.md');
+      fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/\s*remediation-bond:.*\n/, '\n'));
+    },
+  },
+  {
+    name: 'answered non-refinement signal missing CRISPR counterexample Case ID',
+    gate: 'living-gate.mjs',
+    expectedTag: '[LIVING-MISSING-ANTIBODY]',
+    mutate(dir) {
+      const sig = `<!--
+provenance:
+  source: mutation test fixture
+  claim-status: established
+  operational-status: specified
+  pace-layer: 4-living-signal
+  last-reviewed: 2026-12-29
+-->
+
+# RS-920 — Answered Broken Seam Without Antibody
+
+- **Date:** 2026-12-29
+- **Origin Repo / Field Site:** \`test-fixture\`
+- **Target Concept IDs / Seams:** \`SYN-023\`
+- **Collision Type:** \`broken-seam\`
+- **Recommended Disposition:** \`amend-profile\` (answered by [ADR-0003](../decisions/0003-three-ring-antifragile-evolutionary-ontology.md))
+`;
+      fs.writeFileSync(path.join(dir, 'living/reality-signals/RS-920-no-antibody.md'), sig);
+    },
+  },
+  {
+    name: 'expired Ring-3 Spore past expires-on-domain-clock',
+    gate: 'living-gate.mjs',
+    expectedTag: '[LIVING-SPORE-EXPIRED]',
+    mutate(dir) {
+      const p = path.join(dir, 'living/experiments/EXP-DEV-001-seed-calculator-parcel-kit.md');
+      fs.writeFileSync(
+        p,
+        fs.readFileSync(p, 'utf8').replace(/expires-on-domain-clock:\s*\d{4}-\d{2}-\d{2}/, 'expires-on-domain-clock: 2026-01-01')
+      );
+    },
+  },
 ];
 
 let failures = 0;

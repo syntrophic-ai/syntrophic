@@ -26,8 +26,9 @@ provenance:
 
 ## Article 2 — Open Six-Capital Books & Non-Harm Floor (`SYN-025`)
 
-1. At least `[annually / seasonally]`, stewards publish an open accounting to all participants across the Six-Capital Vector (`Ecological`, `Social`, `Human`, `Cultural & Intellectual`, `Infrastructural`, `Financial`), marking unmeasured items explicitly as `*not estimated*` rather than `0`.
-2. Material breach of an ecological or human safety floor halts discretionary Canopy distributions until a funded remediation plan is active.
+1. At least `[annually / seasonally]`, stewards publish an open accounting across the Six-Capital Vector (`Ecological`, `Social`, `Human`, `Cultural & Intellectual`, `Infrastructural`, `Financial`), marking unmeasured items `*not estimated*` rather than `0`.
+2. **Statutory Priority & Maintenance Surplus Lock (`DOM-FIN-002`):** Accrued worker wages and statutory tax obligations clear first (`O_statutory`). Required ecological/structural maintenance reserves (`M_req`) and any arrears lock *all* discretionary equity-vesting or investor yield distributions until funded. Any verified living-floor breach (`DOM-SOC-005`, two independent witnesses or statutory notice) pauses discretionary distributions pending remediation.
+3. **Bonded Auto-Expiring Variances (`DOM-LEG-004`):** Any temporary operational variance carries an escrowed First-Loss Remediation Bond and fail-closed `expires_on_domain_clock` auto-sunset (`<= 180` days).
 
 ## Article 3 — Consequence-Based Voice, Cultural Respect & Threshold of Harm (`SYN-016`, `SYN-017`, `SYN-018`)
 
@@ -38,4 +39,4 @@ provenance:
 ## Article 4 — Materially Non-Punitive Exit (`SYN-012`, `SYN-028`)
 
 1. Any resident, worker, or fractional Canopy participant may dissent or exit without forfeiting personal safety, personal property, or vested earned equity.
-2. Redemption of earned or fractional Canopy positions follows the transparent liquidity schedule attached in `Schedule B` (disclosing illiquidity and notice periods upfront), and may be initiated without requiring discretionary permission from `[ARBITER_OR_BOARD]`.
+2. Redemption queue entry requires **zero discretionary permission** from `[ARBITER_OR_BOARD]`. Cash payouts settle strictly in `legal_clock` FIFO order out of the funded Exit-Redemption Sinking Reserve under `Schedule B` (annual redemption cap `<= [RHO_MAX]%`, deferred automatically whenever maintenance arrears exist, `DOM-FIN-005`).

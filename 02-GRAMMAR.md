@@ -9,7 +9,7 @@ provenance:
 
 # 02 — The Shared Grammar
 
-This document states the bare conceptual language of a syntrophic system—the minimal set of entities, relations, cycles, boundaries, capitals, and temporal rules shared across all Syntrophic literature and software. It cites [`01-NUCLEUS.md`](01-NUCLEUS.md) and deliberately stays in prose: wire schemas, database tables, legal clauses, and smart-contract interfaces belong in independent domain repositories where real operational constraints shape them.
+This document states the bare conceptual language of a syntrophic system—the minimal set of entities, relations, cycles, boundaries, capitals, and temporal rules shared across all Syntrophic literature and software. It cites [`01-NUCLEUS.md`](01-NUCLEUS.md) and deliberately stays in prose: wire schemas, database tables, legal clauses, and smart-contract interfaces belong in modular domain organ specifications (`domains/*`) and dedicated production runtime repositories where real operational constraints shape them.
 
 ---
 
@@ -40,16 +40,17 @@ Naming a relationship describes its **geometry**, never its automatic moral good
 
 ---
 
-## 3. The Metabolic Cycle: `Receive → Transform → Offer → Connect` (`SYN-023`)
+## 3. The Metabolic & Evolutionary Cycle: `Receive → Transform → Offer → Connect | Compost` (`SYN-023`)
 
-Across ecology, enterprise, finance, and knowledge commons, syntrophic circulation moves through four ordered states, returning to `Receive` at a higher level of systemic capacity:
+Across ecology, enterprise, finance, and knowledge commons, syntrophic circulation moves through four ordered states, returning to `Receive` at a higher level of systemic capacity—with an evolutionary fifth branch (`Compost`) for bounded experiments:
 
 1. **Receive:** Take in energy, materials, capital, signals, or inherited conditions with honest accounting of origin.
 2. **Transform:** Add structure, care, craft, purification, or insight through real work.
 3. **Offer:** Make the transformed output—and any remaining residual—legibly available to the surrounding network. (*Note:* `Offer` here names a phase in a metabolic recurrence, not a binding commercial quote.)
 4. **Connect:** Couple that output to a downstream receiver whose consumption pulls the next turn of the cycle forward.
+5. **Compost (Bounded Trial Evolution):** Edge trials operate as **Skin-in-the-Game Spore Envelopes**—walled inside Layer-2 risk capital (zero recourse to the Root), backed by an upfront first-loss remediation bond, a fail-closed `expires_on_domain_clock` auto-sunset, and a pre-committed `falsified-if` predicate. When falsified or expired, a Spore **composts** automatically into a signed Negative-Knowledge Receipt in Open Scientific Memory so one bounded failure immunizes the entire network.
 
-Where an irreducible residual has no safe downstream receiver yet, the system must contain, minimize, and visibly account for it—never hiding uncoupled waste behind circular rhetoric.
+Physical remainders distinguish harmless **`benign_dissipation`** (radiant heat, clean evapotranspiration) from **`uncoupled_burden`** (landfill, brine, untreated effluent), which must be minimized and visibly accounted for rather than hidden behind circular rhetoric.
 
 ---
 
@@ -91,4 +92,4 @@ Living and institutional systems inhabit more than one clock simultaneously:
 - **Wall Clock (`wall_clock`):** Precise UTC computational instants for event ordering, telemetry, and cryptographic logs.
 - **Legal & Ecological Clock (`domain_clock`):** Statutory/notarial business days, trust accounting periods, tidal cycles, and agricultural seasons that actually govern legal effectiveness and biological readiness. Consequential event records preserve both clocks rather than flattening law or nature into server timestamps.
 
-Finally, how do independent participants corroborate that value genuinely circulated without relying on a single central censor? Through **Continuation** (`SYN-027`): a transformation yields an attributable **receipt**, and that receipt gains weight as downstream participants visibly cite and build upon its output in subsequent cycles. Corroboration is **verifier-relative**: circulation makes a chain of work undeniable to verifiers along trust paths they recognize, while respecting that every living chain always has a fresh, uncorroborated frontier—and that chain topology demonstrates *real use*, never an automatic dollar valuation.
+Finally, how do independent participants corroborate value circulation, adopt edge adaptations, and prevent greenwashing without a central censor? Through **Continuation** (`SYN-027`): a transformation yields an attributable **receipt**, and that receipt gains weight as downstream participants visibly cite and build upon it (`continues`)—letting winning `Ecotype` adaptations propagate horizontally across peers. Active Syntrophic conformance requires detached co-signatures from affected Role-3 inhabitants and an independent material witness (`SYN-024`) with zero unanswered acute **Algedonic Challenge Receipts**. Corroboration stays **verifier-relative**: every living chain retains a fresh, uncorroborated frontier, and chain topology demonstrates *real use*, never an automatic dollar valuation.

@@ -16,9 +16,11 @@ This repository is the **single canonical open research monograph** of the Syntr
 Dedicated production runtime infrastructure is being built separately from these primitives and will graduate into standalone software-licensed repositories once live systems ship ([`living/decisions/0002`](living/decisions/0002-unified-monograph-and-ontological-primitives.md)).
 
 > **Start with the Public Synthesis:**
-> - **[The Architecture of the Pull — Syntrophic Nucleus Whitepaper (v1.0)](papers/syntrophic-nucleus-whitepaper.md)** *(Flagship vision & constitutional synthesis)*
-> - **[Open-Sourcing the Syntrophic Nucleus (Founding Announcement)](papers/founding-press-release.md)** *(Aligned 1:1 with `syntrophic.ai`)*
-> - **[Domain Ontological Primitives (`domains/`)](domains/README.md)** *(`development`, `legal`, `finance`, and `mycelium` — zero mock code)*
+> - **[The Architecture of the Pull — Syntrophic Nucleus Whitepaper (v1.0)](papers/syntrophic-nucleus-whitepaper.md)** · *(Web Edition: [`syntrophic.ai/whitepaper`](https://syntrophic.ai/whitepaper))*
+> - **[Open-Sourcing the Syntrophic Nucleus (Founding Announcement)](papers/founding-press-release.md)** · *(Web Dispatch: [`syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus`](https://syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus))*
+> - **[Six Ring-2 Domain Organs (`domains/`)](domains/README.md)** *(`development`, `legal`, `finance`, `mycelium`, `intelligence`, `societies` — zero mock code)*
+> - **[Ring-3 Frontier Spores (`living/experiments/`)](living/experiments/EXP-DEV-001-seed-calculator-parcel-kit.md)** *(bonded edge trials, starting with `EXP-DEV-001` Seed Calculator V1)*
+> - **Web Companion (`syntrophic.ai`):** [Mediabook](https://syntrophic.ai/mediabook/architecture-of-the-pull) · [Research Library](https://syntrophic.ai/library) · [Syntrophic AI Trial](https://syntrophic.ai/llm) · [Collaborate](https://syntrophic.ai/collaborate)
 
 ---
 
@@ -51,13 +53,13 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 | [`living/corrections/`](living/corrections/0001-inherited-overturned-claims.md) | `3-ecosystem` | Permanent Overturned-Claims Ledger. |
 | [`living/tensions/`](living/tensions/0001-active-polyrhythms.md) | `3-ecosystem` | Load-bearing oscillating paradoxes held openly in dynamic balance (`TP-01`..`TP-05`). |
 | [`living/declined/`](living/declined/0001-retired-patterns.md) | `3-ecosystem` | Considered-but-declined architectural patterns archived with clear reasoning. |
-| [`checks/check.sh`](checks/check.sh) | `3-ecosystem` | Automated verification suite enforcing terminology, American English, dual-axis headers, core word budget, link integrity, Concept IDs, and ecosystem parity. |
+| [`checks/check.sh`](checks/check.sh) | `3-ecosystem` | Automated verification suite enforcing terminology, American English, dual-axis headers, `falsified-if` & Spore-Envelope metadata, `7,500`-word / `28`-ID caps, scoped `DOM-*`/`EXP-*` refs, CRISPR antibodies, `366-day` senescence, and ecosystem parity. |
 
 ---
 
 ## Engineering Status & Stewardship
 
-- **Monograph & Domain Specifications (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh`).
+- **Three-Ring Monograph (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `20/20` negative-mutation checks).
 - **Active Research Trial (`Syntrophic AI`):** `In Trial` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`syntrophic.ai`](https://syntrophic.ai).
-- **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`14/14` single-defect negative-mutation checks).
+- **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`20/20` single-defect negative-mutation checks).
 - **License:** Prose, formal specifications, and templates in this repository are published under [CC BY-SA 4.0](LICENSE).

@@ -5,9 +5,13 @@ provenance:
   operational-status: specified
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-29
+  ecotype-scope: arid-town-corridor (Baja California Sur exploratory retrofit)
+  falsified-if: municipal fire-marshal, ADA accessibility, utility-relocation, or geotechnical vault cost review fails to clear >=3.5 m mountable emergency access and positive lifecycle benefit against surface bioswales
 -->
 
 # 04 — Context-Adaptive Material Reality, Street Reclamation Cross-Section & Visual Protocol (`VIS-NNN`)
+
+- **`DOM-DEV-005` — Exploratory Brownfield `Ecotype` Retrofit Standard:** All street cross-sections below carry `ecotype-scope: arid-town-corridor` (`SYN-008` regional mechanism, never a global one-size-fits-all template).
 
 > **Epistemic Scope Notice:** All geometric cross-sections and visual plates (`VIS-001`..`VIS-003`) in this document are **exploratory spatial models** (`claim-status: proposal`, `operational-status: specified`). AI-generated visual plates illustrate spatial concepts only — they are **never** engineering proof, kinematic certification, hydraulic sizing, or cost estimates. Any physical build requires stamped civil, structural, hydraulic, accessibility, and local fire-marshal engineering.
 

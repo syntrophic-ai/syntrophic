@@ -14,6 +14,7 @@ provenance:
 - **Target Concept IDs / Seams:** `SYN-011`, `SYN-012`, `SYN-024`, `SYN-025`, `SYN-028`, [`03-INTERSECTIONS.md`](../../03-INTERSECTIONS.md) (Seams 2, 3, & 4)
 - **Collision Type:** `validated-refinement`
 - **Recommended Disposition:** `amend-profile` *(codified in [`domains/finance/01-two-layer-coupled-capital-waterfall.md`](../../domains/finance/01-two-layer-coupled-capital-waterfall.md), [`domains/legal/01-four-role-legal-stack.md`](../../domains/legal/01-four-role-legal-stack.md), and [`domains/development/03-coupling-primitives-and-silence-gate.md`](../../domains/development/03-coupling-primitives-and-silence-gate.md))*
+- **Counterexample Antibody Row Added:** `FIN-DIR-01`, `FIN-DIR-02`, `DEV-SG-01` (`domains/finance/`, `domains/development/`)
 
 ## 1. What Was Modeled in Offline Simulation
 

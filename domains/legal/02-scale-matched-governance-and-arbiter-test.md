@@ -5,9 +5,12 @@ provenance:
   operational-status: specified
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-29
+  falsified-if: >=2 Scale-1 cooperatives using the four DNA rules experience governance paralysis exceeding 4 hours/month per resident or fail to satisfy the Arbiter Test under external counsel review
 -->
 
-# 02 — Scale-Matched Governance & The Arbiter Test (`SYN-012`, `SYN-028`)
+# 02 — Scale-Matched Governance, Bonded Variances & The Arbiter Test
+
+- **`DOM-LEG-002` — Scale-1 Four-Rule DNA Ceiling:** Permanently caps Scale-1 governance obligations at four lightweight DNA rules (`DA-0001` Probe 3); adding a Scale-1 rule requires retiring or merging an existing one.
 
 ## 1. Scale-Matched Legal Embryogenesis (`SYN-012`)
 
