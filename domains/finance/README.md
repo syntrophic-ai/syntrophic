@@ -28,9 +28,9 @@ Anchored upstream in [`../../01-NUCLEUS.md`](../../01-NUCLEUS.md), [`../../02-GR
 ## Explicit Non-Goals (Delegated Across Seams)
 
 - **No unbacked speculative tokenomics or fabricated multipliers:** `04-REALITY-LAW.md` permanently bars unmeasured multipliers and guaranteed-APY claims decoupled from real operating cashflows and securities compliance.
-- **No statutory entity formation or legal opinions:** Trust deeds, *fideicomiso* charters, cooperative bylaws, and securities filings live in [`../legal/`](../legal/README.md).
+- **No statutory entity formation or legal opinions:** Trust deeds, fiduciary charters, foundation statutes, cooperative bylaws, and securities filings live in [`../legal/`](../legal/README.md).
 - **No physical site balance or coupling matching:** Material balances and Silence Gates live in [`../development/`](../development/README.md).
 
 ## Upward Reality Signals
 
-Unit-economic stress tests, custody and money-transmitter boundaries, liquidity/redemption friction, compliance costs, and insolvency edge cases propagate upward to [`../../living/reality-signals/`](../../living/reality-signals/TEMPLATE.md) (see [`RS-001`](../../living/reality-signals/RS-001-fideicomiso-dual-clock-and-detached-proof.md) and [`RS-003`](../../living/reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md)).
+Unit-economic stress tests, custody and money-transmitter boundaries, liquidity/redemption friction, compliance costs, and insolvency edge cases propagate upward to [`../../living/reality-signals/`](../../living/reality-signals/TEMPLATE.md) (see [`RS-001`](../../living/reality-signals/RS-001-fiduciary-dual-clock-and-detached-proof.md) and [`RS-003`](../../living/reality-signals/RS-003-coastal-hospitality-zero-custody-and-biosphere-locks.md)).

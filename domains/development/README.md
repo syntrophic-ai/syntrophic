@@ -32,4 +32,4 @@ Anchored upstream in [`../../01-NUCLEUS.md`](../../01-NUCLEUS.md), [`../../02-GR
 
 ## Upward Reality Signals
 
-Measured maintenance-hour actuals, seasonal water/soil balances, fire-marshal and municipal code constraints, and offline benchmark findings propagate upward to [`../../living/reality-signals/`](../../living/reality-signals/TEMPLATE.md) (see [`RS-002`](../../living/reality-signals/RS-002-connector-grounding-and-silence-gate.md) and [`RS-003`](../../living/reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md)).
+Measured maintenance-hour actuals, seasonal water/soil balances, fire-marshal and municipal code constraints, and offline benchmark findings propagate upward to [`../../living/reality-signals/`](../../living/reality-signals/TEMPLATE.md) (see [`RS-002`](../../living/reality-signals/RS-002-connector-grounding-and-silence-gate.md) and [`RS-003`](../../living/reality-signals/RS-003-coastal-hospitality-zero-custody-and-biosphere-locks.md)).

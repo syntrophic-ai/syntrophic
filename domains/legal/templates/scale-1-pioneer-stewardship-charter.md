@@ -12,7 +12,7 @@ provenance:
 > **Drafting Notice:** Model architectural template for review and adaptation by qualified local legal counsel in `[JURISDICTION]`. Do not present or execute as an active charter until adapted, signed, and filed under applicable local law.
 
 - **Project / Micro-Nucleus Name:** `[PROJECT_NAME]`
-- **Governing Jurisdiction & Wrapper Pair:** `[e.g., Mexican Patrimonial Fideicomiso + Sociedad Cooperativa / US CLT + LCA / EU Co-op + Foundation]`
+- **Governing Jurisdiction & Wrapper Pair:** `[e.g., Perpetual Purpose / Stewardship Trust + Operating Cooperative / Patrimonial Fiduciary Estate + Dual-Key Lessee / Asset-Locked Foundation + Worker-Resident Cooperative]`
 - **Parcel / Watershed Identifier:** `[PARCEL_AND_WATERSHED_ID]`
 - **Effective Legal Date (`legal_clock`):** `[YYYY-MM-DD]`
 

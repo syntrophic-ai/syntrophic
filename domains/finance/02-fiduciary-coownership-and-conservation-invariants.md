@@ -10,12 +10,12 @@ provenance:
 
 # 02 — Compliant Fractional Co-Ownership, Stewardship Pool & Exit-Liquidity Conservation
 
-## 1. Jurisdiction-Real Fractional Instrument Families (`SYN-011`)
+## 1. Compliant Fractional Instrument Families (`SYN-011`)
 
-When paired with [`../legal/`](../legal/README.md), three mature instrument families support compliant fractional participation:
-1. **Fiduciary Beneficiary Positions (*Derechos Fideicomisarios*):** Fractional positions inside a patrimonial or bank *fideicomiso* with `stay` vs. `yield` elections.
-2. **Community Investment Trusts (CITs) & Real Estate Investment Cooperatives (REICs):** Accessible community ownership vehicles (e.g., East Portland CIT, Northeast Investment Cooperative).
-3. **Permissioned Compliant Digital Registers (e.g., ERC-3643 / Regulated Transfer Agents):** Identity-gated mirrors of lawful fiduciary or cooperative positions — never anonymous bearer tokens claiming regulatory immunity.
+When paired with [`../legal/`](../legal/README.md), three country-neutral instrument families support compliant fractional participation across legal traditions:
+1. **Fiduciary & Purpose-Trust Beneficiary Positions:** Fractional positions inside a patrimonial fiduciary estate or stewardship trust with `stay` vs. `yield` elections.
+2. **Cooperative & Community Investment Vehicles:** Accessible community ownership vehicles, including indivisible-reserve real-estate investment cooperatives and neighborhood investment trusts.
+3. **Permissioned Digital Transfer Registers:** Identity-verified statutory mirrors enforcing `legal_clock` lockups and lawful fiduciary or cooperative transfer rules — never anonymous bearer tokens claiming regulatory immunity.
 
 ## 2. Formal Conservation, Stewardship Pool & Exit-Run Invariants (`RS-001`)
 

@@ -12,14 +12,14 @@ provenance:
 
 ## 1. Resolving Two Opposite Failure Modes
 
-1. **Grant-Dependent Commons Under-Capitalization:** Community Land Trusts and conservation initiatives frequently struggle to raise upfront building and working capital when pure philanthropy moves slowly relative to land markets.
+1. **Grant-Dependent Commons Under-Capitalization:** Non-speculative land trusts, purpose foundations, and conservation initiatives frequently struggle to raise upfront building and working capital when pure philanthropy moves slowly relative to land markets.
 2. **Uncoupled Speculative Real Estate & Tokenization:** Conventional hospitality and tokenized property vehicles monetize underlying land appreciation — driving rent displacement that erodes ecological vitality and local culture.
 
 - **`DOM-FIN-001` — Two-Layer Coupled Capital Structure (`SYN-010`, `SYN-011`):** Couples a protected **Layer 1 Stewardship Root** (grants, easements, patient concessionary debt, cooperative/municipal co-funding, resident base deposits) beneath a productive **Layer 2 Fractional Market Canopy** (hybrid enterprise equity, revenue-share notes, compliant fractional co-ownership positions) yielding strictly from productive cashflows — never land-flip displacement.
 
 ## 2. Statutorily Valid Four-Priority Waterfall (`R_gross`)
 
-Under labor and tax law in Mexico (*Ley Federal del Trabajo* Art. 113/123), the US, and the EU, accrued worker wages and tax remittances carry mandatory **statutory super-priority**. An enterprise cannot escrow maintenance reserves ahead of accrued payroll or taxes. Maintenance-first therefore operates legally as a **hard surplus distribution lock** ahead of equity vesting and investor yield:
+Across statutory labor and tax regimes globally, accrued worker wages and tax remittances carry mandatory **statutory super-priority**. An enterprise cannot escrow maintenance reserves ahead of accrued payroll or taxes. Maintenance-first therefore operates legally as a **hard surplus distribution lock** ahead of equity vesting and investor yield:
 
 - **`DOM-FIN-002` — Conserved Gross-Inflow Waterfall & Maintenance-Arrears Lock:** For every accounting period with **gross operating inflow** $R_{\text{gross}} \ge 0$:
 
@@ -32,19 +32,19 @@ $$R_{\text{gross}} = O_{\text{statutory}} + M_{\text{reserve}} + E_{\text{stewar
 
 ## 3. Worked Scale-1 Parcel Unit-Economics Stress Range *(Illustrative Pro-Forma — `speculation` / `proposal`)*
 
-To test whether Layer-2 Canopy cashflows clear patient investor expectations *without* state land-bank subsidies or speculative land-flip leverage, consider an **illustrative 15-key regenerative hospitality + culinary/agroforestry Scale-1 micro-nucleus** (Layer-1 ground under patient conservation lease; **$1.20M** Layer-2 Canopy capex/working capital; annual figures in USD, pre-local counsel & site-specific audit):
+To test whether Layer-2 Canopy cashflows clear patient investor expectations *without* state land-bank subsidies or speculative land-flip borrowing, consider an **illustrative 15-key regenerative hospitality + culinary/agroforestry Scale-1 micro-nucleus** (Layer-1 ground under patient conservation lease; **`1,200,000 CU`** Layer-2 Canopy capex/working capital; annual figures in standardized **currency-neutral accounting units `CU`**, pre-local counsel & site-specific audit):
 
 | Line Item | Lean / Storm Year (`-33%`) | Base Operating Year | Strong Year (`+28%`) |
 |---|---|---|---|
-| **Gross Revenue ($R_{\text{gross}}$)** | `$480,000` | `$720,000` | `$920,000` |
-| **Priority 1: Statutory Payroll, Taxes & Suppliers ($O_{\text{statutory}}$)** | `$390,000` | `$495,000` | `$590,000` |
-| **Priority 2: Maintenance Reserve ($M_{\text{req}} = \$90,000$)** | `$90,000` *(buffer tapped if < $90k)* | `$90,000` | `$90,000` |
-| **Post-Lock Distributable Surplus** | **`$0`** *(hard lock triggered)* | **`$135,000`** | **`$240,000`** |
-| **Priority 3: Steward/Worker Pool Allocation ($E_{\text{steward}}$, 20%)** | `$0` | `$27,000` | `$48,000` |
-| **Priority 4a: Exit-Redemption Sinking Reserve (15% of surplus)** | `$0` | `$20,250` | `$36,000` |
-| **Priority 4b: Co-Owner Cashflow Yield ($Y_{\text{coowner}}$)** | `$0` (**`0.0%`**) | `$87,750` (**`7.3%`** on `$1.20M`) | `$156,000` (**`13.0%`** on `$1.20M`) |
+| **Gross Revenue ($R_{\text{gross}}$)** | `480,000 CU` | `720,000 CU` | `920,000 CU` |
+| **Priority 1: Statutory Payroll, Taxes & Suppliers ($O_{\text{statutory}}$)** | `390,000 CU` | `495,000 CU` | `590,000 CU` |
+| **Priority 2: Maintenance Reserve ($M_{\text{req}} = 90{,}000\text{ CU}$)** | `90,000 CU` *(buffer tapped if < 90k CU)* | `90,000 CU` | `90,000 CU` |
+| **Post-Lock Distributable Surplus** | **`0 CU`** *(hard lock triggered)* | **`135,000 CU`** | **`240,000 CU`** |
+| **Priority 3: Steward/Worker Pool Allocation ($E_{\text{steward}}$, 20%)** | `0 CU` | `27,000 CU` | `48,000 CU` |
+| **Priority 4a: Exit-Redemption Sinking Reserve (15% of surplus)** | `0 CU` | `20,250 CU` | `36,000 CU` |
+| **Priority 4b: Co-Owner Cashflow Yield ($Y_{\text{coowner}}$)** | `0 CU` (**`0.0%`**) | `87,750 CU` (**`7.3%`** on `1.20M CU`) | `156,000 CU` (**`13.0%`** on `1.20M CU`) |
 
-**Honest Trade-Off:** Lower land-collateral leverage means Scale-1 Canopy ventures **cannot** compete with `18–22%` short-term speculative flip IRRs. They fit **patient equity, cooperative/municipal credit, and stay/yield hybrid holders** who accept disclosed illiquidity and `0%` lean-year distribution locks in exchange for durable, asset-maintained cashflows.
+**Honest Trade-Off:** Lower land-collateral borrowing means Scale-1 Canopy ventures **cannot** compete with `18–22%` short-term speculative flip IRRs. They fit **patient equity, cooperative/municipal credit, and stay/yield hybrid holders** who accept disclosed illiquidity and `0%` lean-year distribution locks in exchange for durable, asset-maintained cashflows.
 
 ## 4. Scale-Matched Custody Graduation (`RS-003`, `SYN-012`, `SYN-024`)
 

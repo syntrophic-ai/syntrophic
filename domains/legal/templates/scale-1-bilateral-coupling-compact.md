@@ -26,7 +26,7 @@ provenance:
 
 ## 2. Transparent Cost / Savings Split & Protective Bypass
 
-1. **Fair Split (Zero Unmeasured Multipliers):** Transport, testing, and buffer maintenance costs (`$[AMOUNT]`) split `[X]% / [Y]%`, settled directly (zero platform escrow) or via cost-covering mutual credit (`DOM-FIN-006`).
+1. **Fair Split (Zero Unmeasured Multipliers):** Transport, testing, and buffer maintenance costs (`[AMOUNT] [CURRENCY_OR_CREDIT_UNIT]`) split `[X]% / [Y]%`, settled directly (zero platform escrow) or via cost-covering mutual credit (`DOM-FIN-006`).
 2. **Immediate Protective Bypass:** Either party may trigger immediate shutoff/diversion if stream quality breaches `[THRESHOLD]` — safety precedes dispute mediation (`SYN-016`).
 
 ## 3. Anti-Hold-Up Notice & Clean Exit (`SYN-028`)

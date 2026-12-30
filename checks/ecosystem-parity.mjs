@@ -181,6 +181,24 @@ if (!fs.existsSync(saiDir)) {
       );
     }
   }
+
+  // Verify country-neutrality across core normative docs and web surfaces
+  const countryNeutralChecks = [
+    path.join(root, '01-NUCLEUS.md'),
+    path.join(root, 'domains', 'legal', '01-four-role-legal-stack.md'),
+    path.join(root, 'papers', 'syntrophic-nucleus-whitepaper.md'),
+    path.join(saiDir, 'src', 'syntrophic-legal', 'data.ts'),
+    path.join(saiDir, 'src', 'whitepaper', 'nucleus-data.ts'),
+  ];
+  for (const nf of countryNeutralChecks) {
+    if (!fs.existsSync(nf)) continue;
+    const nt = fs.readFileSync(nf, 'utf8');
+    if (/\bfideicomisos?\b/i.test(nt) || /Mexican Fideicomiso/i.test(nt)) {
+      errors.push(
+        `[PARITY-COUNTRY-NEUTRAL] ${path.relative(siblingsDir, nf)}: normative surface must remain country-agnostic (found fideicomiso reference)`
+      );
+    }
+  }
 }
 
 if (errors.length > 0) {

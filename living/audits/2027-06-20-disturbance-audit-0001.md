@@ -25,7 +25,7 @@ Living forests require periodic disturbance so canopy dogma never chokes new gro
 ## 2. Six Mandatory Adversarial Disturbance Probes
 
 1. **Field Collision & Algedonic Signal Tally (`living/reality-signals/`):**
-   - Review [`RS-001`](../reality-signals/RS-001-fideicomiso-dual-clock-and-detached-proof.md), [`RS-002`](../reality-signals/RS-002-connector-grounding-and-silence-gate.md), [`RS-003`](../reality-signals/RS-003-baja-hospitality-zero-custody-and-biosphere-locks.md), [`RS-004`](../reality-signals/RS-004-human-development-and-convivial-pedagogy.md), and all signals filed between `2026-12-20` and `2027-06-20`.
+   - Review [`RS-001`](../reality-signals/RS-001-fiduciary-dual-clock-and-detached-proof.md), [`RS-002`](../reality-signals/RS-002-connector-grounding-and-silence-gate.md), [`RS-003`](../reality-signals/RS-003-coastal-hospitality-zero-custody-and-biosphere-locks.md), [`RS-004`](../reality-signals/RS-004-human-development-and-convivial-pedagogy.md), and all signals filed between `2026-12-20` and `2027-06-20`.
    - Have three or more independent friction signals accumulated against any single Concept ID (`SYN-001`..`SYN-028`) or seam without a ratifying ADR in `living/decisions/`?
 2. **Operational Status Drift Check ([`ECOSYSTEM.yaml`](../../ECOSYSTEM.yaml)):**
    - Verify every pillar's `operational_status` against externally checkable reality. Promote pillars that reached live field or user deployment with dated records; demote or archive any pillar whose trials stalled — zero aspirational drift.
