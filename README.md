@@ -11,7 +11,7 @@ provenance:
 
 > **Syntropy** is the pull of a future held in responsibility; **syntrophy** is the pull of relationship that turns orphaned capacity into shared nourishment.
 
-This repository is the **single canonical open research monograph** of the Syntrophic ecosystem — an independent first-principles research lab examining **`Societies × Technology × Business × Ecology`**. It holds both the compact constitutional core (`01`–`05`, strictly under `7,500` words) and the four consolidated domain specification suites ([`domains/`](domains/README.md)) establishing ontological primitives, formal mathematical and statutory invariants, pass/fail counterexample tables, and model legal charter templates.
+This repository is the **single canonical open research monograph** of the Syntrophic ecosystem — an independent first-principles research lab examining **`Societies × Technology × Business × Ecology`**. It holds both the compact constitutional core (`01`–`05`, strictly under `7,500` words) and the six consolidated Ring-2 domain specification suites ([`domains/`](domains/README.md)) establishing ontological primitives, formal mathematical and statutory invariants, pass/fail counterexample tables, and model legal charter templates.
 
 Dedicated production runtime infrastructure is being built separately from these primitives and will graduate into standalone software-licensed repositories once live systems ship ([`living/decisions/0002`](living/decisions/0002-unified-monograph-and-ontological-primitives.md)).
 
@@ -42,12 +42,12 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 
 | Path | Pace Layer | Role |
 |---|---|---|
-| [`domains/`](domains/README.md) | `3-ecosystem` | Consolidated **CC BY-SA 4.0** domain modules (`development`, `legal`, `finance`, `mycelium`): formal equations, statutory invariants, pass/fail counterexample tables, and model legal charter templates. |
+| [`domains/`](domains/README.md) | `3-ecosystem` | Six consolidated **CC BY-SA 4.0** Ring-2 domain modules (`development`, `legal`, `finance`, `mycelium`, `intelligence`, `societies`): formal equations, statutory invariants, pass/fail counterexample tables, and model legal charter templates. |
 | [`VOCABULARY.md`](VOCABULARY.md) | `2-constitutional` | Stable Concept ID definitions (`SYN-001`..`SYN-028`). |
 | [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) | `3-ecosystem` | Single machine-readable registry of active pillars, consolidated domains, and archival lineage. |
 | [`profiles/`](profiles/README.md) | `3-ecosystem` | Thin intersection pointer briefs linking Core Concept IDs to `domains/*` and `Syntrophic-AI`. |
 | [`papers/`](papers/README.md) | `3-ecosystem` | Public-facing flagship syntheses ([Nucleus Whitepaper](papers/syntrophic-nucleus-whitepaper.md) and [Founding Announcement](papers/founding-press-release.md)). |
-| [`living/decisions/`](living/decisions/0002-unified-monograph-and-ontological-primitives.md) | `3-ecosystem` | Numbered constitutional Architecture Decision Records (`0001`, `0002`). |
+| [`living/decisions/`](living/decisions/0002-unified-monograph-and-ontological-primitives.md) | `3-ecosystem` | Numbered constitutional Architecture Decision Records (`0001`–`0005`). |
 | [`living/reality-signals/`](living/reality-signals/TEMPLATE.md) | `4-living-signal` | **Algedonic field channel:** structured signal records (`RS-001`..`RS-004`). |
 | [`living/audits/`](living/audits/2027-06-20-disturbance-audit-0001.md) | `3-ecosystem` | **Scheduled 6-month Disturbance Audits** (`DA-0001` scheduled for `2027-06-20`). |
 | [`living/corrections/`](living/corrections/0001-inherited-overturned-claims.md) | `3-ecosystem` | Permanent Overturned-Claims Ledger. |

@@ -14,7 +14,7 @@ provenance:
 
 Two opposite governance failures sink intentional communities: endless late-night consensus meetings over minor everyday friction (founder and family burnout), and ignoring rising friction until it erupts past the [`SYN-016`](../../01-NUCLEUS.md) Threshold of Harm.
 
-- **`DOM-SOC-004` — Ostrom-Style Graduated Sub-Threshold Conflict Repair:** Everyday disagreements below `SYN-016` (courtyard noise, shared-kitchen cleanup, chore imbalance, scheduling drift) route through a three-tier ladder **before** escalating to whole-community votes:
+- **`DOM-SOC-004` — Ostrom-Style Graduated Sub-Threshold Conflict Repair:** Everyday disagreements below `SYN-016` (routine operational friction, shift handoffs, shared toolshops, common-space upkeep, scheduling drift) route through a three-tier ladder **before** escalating to whole-community votes:
   1. **Tier 1 — Direct Peer Repair:** Time-boxed direct conversation or written boundary adjustment between the involved parties (zero assembly agenda item).
   2. **Tier 2 — Bounded Steward / *Mayordomo* Facilitation:** One compensated rotating steward facilitates a structured repair agreement with clear measurable terms and a short review date.
   3. **Tier 3 — Independent Peer Panel or Non-Punitive Exit:** Only unresolved recurring disputes reach a term-bounded, recallable peer panel (`SYN-028`) — or either party exercises non-punitive exit/distance without shaming.
@@ -30,7 +30,7 @@ Two opposite governance failures sink intentional communities: endless late-nigh
 
 | Case ID | Input Condition | Expected Outcome | Named Invariant |
 |---|---|---|---|
-| `SOC-GOV-01` | Routine shared-kitchen cleanup dispute resolved at Tier 2 via rotating steward facilitation | `valid` | `GRADUATED_REPAIR_APPLIED` |
+| `SOC-GOV-01` | Routine operational friction (shift handoffs, shared toolshop, common-space upkeep) resolved at Tier 2 via rotating steward facilitation | `valid` | `GRADUATED_REPAIR_APPLIED` |
 | `SOC-GOV-02` | Credible bodily-safety threat routed into a 2-week peer mediation circle before protective separation | `invalid` | `SYN016_PROTECTION_BYPASSED` |
 | `SOC-GOV-03` | Single participant flips `cultural_intellectual.living_floor_breached = true` over an aesthetic design disagreement, halting all distributions | `invalid` | `UNCORROBORATED_IDEOLOGICAL_VETO` |
 | `SOC-GOV-04` | Two independent attributable witnesses document missed statutory rest/wage safety floor, triggering protective distribution pause | `blocked_by_floor_breach` | `TWO_WITNESS_FLOOR_VERIFIED` |

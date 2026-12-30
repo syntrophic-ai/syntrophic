@@ -66,7 +66,7 @@ Borrowing Stafford Beer's cybernetic **algedonic channel**, local reality has a 
    - **1 Signal of factual falsification or acute harm:** Turns `living-gate.mjs` red until answered by an immutable ADR (`living/decisions/`), an overturned entry (`living/corrections/`), and **at least one newly spliced `FAIL` counterexample antibody row** in `domains/**/0*.md` (`[LIVING-MISSING-ANTIBODY]`). Counterexample tables grow monotonically—scars are never erased.
    - **1–2 Signals of design trade-off:** Logged openly in [`living/tensions/`](living/tensions/0001-active-polyrhythms.md) so the paradox stays visible across organs.
    - **3+ Independent Friction Signals against one Core seam:** Mandatory Constitutional Review ADR (`[LIVING-3SIGNAL-ESCALATION]`).
-   - **Symmetric `3-Watershed` Promotion:** Adaptations or `validated-refinement` breakthroughs corroborated across `>= 3` independent stewards/watersheds qualify for Ring-2 promotion.
+   - **Symmetric `3-Context` Promotion:** Adaptations or `validated-refinement` breakthroughs corroborated across `>= 3` organizationally and contextually independent deployments/sites qualify for Ring-2 promotion.
 
 ---
 

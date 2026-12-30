@@ -5,7 +5,7 @@ provenance:
   operational-status: specified
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-29
-  falsified-if: calibrated Plane A lower-bound intervals produce >15% empirical miscoverage or Instrumentation Quests fail to unblock >=50% of stalled Day-1 parcel evaluations compared against silent abstention across >=10 pilot teams
+  falsified-if: calibrated Plane A lower-bound intervals produce >15% empirical miscoverage or Instrumentation Quests fail to unblock >=50% of stalled Day-1 small-N sites or enterprises compared against silent abstention across >=10 pilot teams
 -->
 
 # 02 — Calibrated Silence Gates & Minimum Instrumentation Quests
@@ -30,7 +30,7 @@ A raw language model emitting `"confidence: 0.85"` produces fluent tokens, not e
 | `INT-SG-01` | 3 independent primary origins, calibrated Plane A interval `[0.82, 0.91]` (`minConfidenceLow = 0.80`), all required capitals assessed & unbreached | `emitted` | `CALIBRATED_GATE_CLEARED` |
 | `INT-SG-02` | 4 evidence references that all trace back to 1 unverified internal note (`independent_origins = 1 < 3`) | `silenced` | `ANTI_ECHO_SINGLE_ORIGIN` |
 | `INT-SG-03` | LLM self-reports `[0.85, 0.92]` in prose with `estimator_kind: "llm_self_report"` (no Plane A calibration) | `silenced` | `UNCALIBRATED_LLM_CONFIDENCE` |
-| `INT-SG-04` | `ecological` recharge marked `"not_estimated"` on a Day-1 pioneer parcel | `instrumentation_quest` | `MISSING_CAPITAL_TRIAGE` |
+| `INT-SG-04` | `ecological` recharge marked `"not_estimated"` on a Day-1 small-N site or enterprise | `instrumentation_quest` | `MISSING_CAPITAL_TRIAGE` |
 | `INT-SG-05` | Assessed `social` floor breached despite 5 independent primary origins and calibrated `[0.90, 0.96]` | `rejected` | `LIVING_FLOOR_BREACH` |
 
-> **Open R&D Frontier (`SYN-008`):** Day-1 small-$N$ parcels rarely have exchangeable historical samples for conformal calibration. Active R&D tests how conservative prior bounds, structured field checklists, and `instrumentation_quest` triage unblock pioneers without false confidence or nagging paperwork.
+> **Open R&D Frontier (`SYN-008`):** Day-1 small-$N$ sites and enterprises rarely have exchangeable historical samples for conformal calibration. Active R&D tests how conservative prior bounds, structured field checklists, and `instrumentation_quest` triage unblock pioneers without false confidence or nagging paperwork.

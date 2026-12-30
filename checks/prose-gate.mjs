@@ -45,6 +45,7 @@ const HISTORICAL_ADR_FILES = new Set([
   'living/decisions/0002-unified-monograph-and-ontological-primitives.md',
   'living/decisions/0003-three-ring-antifragile-evolutionary-ontology.md',
   'living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md',
+  'living/decisions/0005-scale-matched-language-and-consequence-standing.md',
 ]);
 
 const BANNED_UK_SPELLING =

@@ -41,10 +41,10 @@ Independent Syntrophic implementations may use any technology stack, legal juris
 ### Seam 3 — Multi-Capital Vector & Conservation / Non-Harm Invariants
 - Any cross-repo impact, certification, or bioeconomic interface exchanges **multi-capital vectors** (anchored to the six-capital baseline in `02-GRAMMAR.md` §5) carrying explicit `scale`, `unit` (when absolute), and epistemic `basis` (`measured | estimated | self-reported | modeled`), preserving `absent ≠ 0` and `*not estimated*` dimensions.
 - Financial and fractional-position interfaces enforce **strict conservation invariants** across transfers (distinguishing step-wise transfer conservation from lifecycle-close subscription rules).
-- Land, settlement, and Zone interfaces enforce **non-averageable non-harm floors**: degrading watershed health, resident safety, or basic standing cannot be offset by surplus in another column.
+- Land, settlement, and Zone interfaces enforce **non-averageable non-harm floors**: degrading local ecological floors, resident safety, or basic standing cannot be offset by surplus in another column.
 
 ### Seam 4 — Obligational State & Constituted Authority (The Arbiter Test, `SYN-028`)
-- Whenever two or more parties enter binding shared obligations—fractional real-estate trusts, hospitality revenue-sharing, Community Land Trusts, cooperative credit pools, cross-parcel Return Agreements, or federated governance councils—any shared authority, fiduciary, or coordination body MUST pass the **Arbiter Test**:
+- Whenever two or more parties enter binding shared obligations—fractional asset trusts, enterprise revenue-sharing, Community Land Trusts, cooperative credit pools, cross-boundary Return Agreements, or federated governance councils—any shared authority, fiduciary, or coordination body MUST pass the **Arbiter Test**:
   1. **Constituted:** Openly established or ratified by the participating/affected parties rather than imposed unilaterally by stealth or platform lock-in.
   2. **Scoped:** Restricted to enumerated mandates, dual-layer asset locks (protecting the Stewardship Root from Canopy speculation), and time-bounded offices—separating personal safety boundaries, operational execution, intergenerational memory, and independent dispute appeal.
   3. **Revocable & Exitable:** Subject to recall or exit through a clear, materially non-punitive path that does not require the arbiter's own cooperation to trigger.
@@ -58,11 +58,11 @@ Independent Syntrophic implementations may use any technology stack, legal juris
 
 ---
 
-## 3. Domain Organ Plug-In, `3-Watershed` Promotion & Runtime Graduation
+## 3. Domain Organ Plug-In, `3-Context` Promotion & Runtime Graduation
 
 New external disciplines or bioregional `Ecotypes` plug into Ring 2 horizontally without touching Core `01`–`05` by satisfying the **4-Part Organ Membrane Contract**: *(1) One Irreducible Commitment, (2) explicit `SYN-*` and Seam 1–5 bindings, (3) conserved or statutory boundary equations with `falsified-if`, and (4) `>= 4` pass/fail counterexamples*.
 
-Under the **Symmetric `3-Watershed` Promotion Law**, a Ring-3 Spore (`EXP-*`) or external `Ecotype` corroborated independently across **`>= 3` organizationally and geographically distinct stewards or watersheds** (passing the Anti-Echo Rule) qualifies for canonical promotion into Ring-2 `domains/*` and [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml).
+Under the **Symmetric `3-Context` Promotion Law**, a Ring-3 Spore (`EXP-*`) or external `Ecotype` corroborated independently across **`>= 3` organizationally and contextually distinct deployments** — whether cities, enterprises, clinics, cooperatives, or bioregions (passing the Anti-Echo Rule) — qualifies for canonical promotion into Ring-2 `domains/*` and [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml).
 
 A domain specification graduates into a standalone public runtime repository only when **real production software, operational traffic, or legal execution** earns its own codebase and software license:
 1. Maintain its **One Irreducible Commitment**, operational status, and Concept ID touchpoints in [`profiles/`](profiles/README.md) and [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml).

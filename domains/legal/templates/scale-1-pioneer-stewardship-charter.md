@@ -13,7 +13,7 @@ provenance:
 
 - **Project / Micro-Nucleus Name:** `[PROJECT_NAME]`
 - **Governing Jurisdiction & Wrapper Pair:** `[e.g., Perpetual Purpose / Stewardship Trust + Operating Cooperative / Patrimonial Fiduciary Estate + Dual-Key Lessee / Asset-Locked Foundation + Worker-Resident Cooperative]`
-- **Parcel / Watershed Identifier:** `[PARCEL_AND_WATERSHED_ID]`
+- **Site / Enterprise / Ecological Context Identifier:** `[SITE_AND_ECOLOGICAL_CONTEXT_ID]`
 - **Effective Legal Date (`legal_clock`):** `[YYYY-MM-DD]`
 
 ---
@@ -32,7 +32,7 @@ provenance:
 
 ## Article 3 — Consequence-Based Voice, Cultural Respect & Threshold of Harm (`SYN-016`, `SYN-017`, `SYN-018`)
 
-1. Any amendment to dwelling tenure, shared utility corridors, watershed drawdown, risk-isolation terms, or these four founding articles requires `[MIN_NOTICE_DAYS]` days' written notice on `legal_clock` and affirmative consent of affected resident and worker stewards.
+1. Any amendment to dwelling tenure, shared utility corridors, shared ecological or water drawdown, risk-isolation terms, or these four founding articles requires `[MIN_NOTICE_DAYS]` days' written notice on `legal_clock` and affirmative consent of affected resident and worker stewards.
 2. Living cultures are honored and vigorous disagreement is protected; personal bodily and psychological safety boundaries and statutory rights are non-votable, and protection precedes reconciliation.
 3. Every delegated stewardship role serves a maximum charter-defined term of `[TERM_MONTHS]` months and is recallable by `[RECALL_THRESHOLD]` of affected participants.
 

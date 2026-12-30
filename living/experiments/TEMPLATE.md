@@ -27,6 +27,6 @@ State clearly what new mechanism or adaptation is being tested alongside existin
 - **Zero-Root-Recourse Proof:** Why failure cannot impair land title, statutory wages, safety boundaries (`SYN-016`), or shared basin baseflow.
 - **Rollback / `Compost` Trigger:** What signed Negative-Knowledge Receipt publishes into Open Scientific Memory if `falsified-if` triggers or `expires-on-domain-clock` passes without evidence-backed renewal.
 
-## 3. Promotion Path (`3-Watershed` Law)
+## 3. Promotion Path (`3-Context` Law)
 
-Qualifies for canonical Ring-2 promotion into `domains/` only after independent replication across **`>= 3` organizationally and geographically distinct stewards or watersheds** (Anti-Echo Rule, `04-REALITY-LAW.md` §2.3).
+Qualifies for canonical Ring-2 promotion into `domains/` only after independent replication across **`>= 3` organizationally and contextually distinct deployments or sites** (Anti-Echo Rule, `04-REALITY-LAW.md` §2.3).

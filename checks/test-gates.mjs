@@ -2,7 +2,7 @@
 /**
  * "Watched Red" Self-Test Suite for Syntrophic Central Repository Gates.
  * Principle: "A green you have not seen go red is unproven."
- * Copies the clean repo to an isolated temp workspace and injects 14 distinct
+ * Copies the clean repo to an isolated temp workspace and injects 21 distinct
  * single-defect mutations, verifying that each gate fails specifically on its
  * intended defect class while the unmodified tree passes cleanly.
  */

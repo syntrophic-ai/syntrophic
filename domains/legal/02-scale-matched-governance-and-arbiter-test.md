@@ -5,7 +5,7 @@ provenance:
   operational-status: specified
   pace-layer: 3-ecosystem
   last-reviewed: 2026-12-29
-  falsified-if: >=2 Scale-1 cooperatives using the four DNA rules experience governance paralysis exceeding 4 hours/month per resident or fail to satisfy the Arbiter Test under external counsel review
+  falsified-if: >=2 Scale-1 enterprises or cooperatives using the four DNA rules experience governance paralysis exceeding 4 hours/month per resident or fail to satisfy the Arbiter Test under external counsel review
 -->
 
 # 02 — Scale-Matched Governance, Bonded Variances & The Arbiter Test
@@ -20,7 +20,7 @@ Imposing a 24-clause municipal charter onto a five-person agroforestry or hospit
 Starts with **Four Lightweight DNA Rules** (model template in [`templates/scale-1-pioneer-stewardship-charter.md`](templates/scale-1-pioneer-stewardship-charter.md)):
 1. **Stewardship Root Risk Isolation:** Underlying land and ecological purpose are shielded from speculative displacement liquidation and routine commercial Canopy debt, disclosing financing trade-offs openly.
 2. **Open Six-Capital Books & Non-Harm Floor:** Periodic disclosures track all six canonical capitals (`SYN-025`), marking unmeasured entries `*not estimated*` rather than `0`; financial surplus never averages away material living-floor harm.
-3. **Consequence-Based Voice:** People whose dwelling, livelihood, or immediate watershed is materially affected hold documented voice before rule changes take effect (`SYN-017`).
+3. **Consequence-Based Voice:** People whose dwelling, livelihood, health, or shared local ecology is materially affected hold documented voice before rule changes take effect (`SYN-017`).
 4. **Materially Non-Punitive Exit:** Any participant may dissent or exit without forfeiting personal safety, basic dignity, or vested earned equity — subject to transparent redemption schedules disclosed upfront.
 
 ### Scale 2 & Scale 3 — Federated District & Bioregional Constellations
