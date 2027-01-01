@@ -1,0 +1,57 @@
+# TRT-CAND-001 — Agricultural-Residue Mycelial Packaging & Molded Fiber Loops
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab seed proposal (living/decisions/0008)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-001",
+  "status": "candidate-spore",
+  "cluster": "Economy & Finance",
+  "title": "Agricultural-Residue Mycelial Packaging & Molded Fiber Loops",
+  "capability_summary": "Convert regional crop husks, hemp hurds, and cereal straw into home-compostable protective packaging using fungal mycelium binders or clean wet-pulp molding.",
+  "proposed_by": "Syntrophic Open Lab Seed Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Molded agricultural-residue packaging requires net-imported synthetic binders >5% dry mass or fails 90-day home-compost breakdown across >=2 humid or temperate pilot workshops",
+  "precedent_citation": "Ecovative mycelial agricultural-husk biocomposite research (2007–present) and regional molded straw-pulp packaging cooperatives; honest limits include steam-pasteurization energy demand and moisture sensitivity in unprotected maritime transit.",
+  "conserved_genes": ["SYN-006", "SYN-007", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-002", "DOM-DEV-004"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["peri-urban", "temperate-basin", "humid-forest", "dense-urban"],
+  "excluded_ecotypes": ["visiting-cohort"],
+  "promoters": [
+    {
+      "any_of": ["TRT-FIN-005", "TRT-FIN-001"],
+      "reason": "Agricultural-residue feedstocks and pasteurization energy require closed-loop residual accounting to stay net-beneficial."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand001-mycelium-husk",
+      "name": "Grown Mycelial Crop-Husk Block Molding",
+      "legal_or_ecological_fit": "Small craft workshops adjacent to grain, coffee, or hemp processors producing custom protective forms.",
+      "precedent": "Ecovative open literature & regional farm-scale mushroom-packaging incubators."
+    },
+    {
+      "id": "cand001-wet-pulp-straw",
+      "name": "Wet-Pressed Cereal-Straw & Paper Fiber Molding",
+      "legal_or_ecological_fit": "District packaging cooperatives needing higher throughput and uniform palletized trays.",
+      "precedent": "Agricultural-waste molded-fiber cooperatives using low-temperature drying loops."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "60-day feedstock supply wind-down aligned with local harvest contracts.",
+    "unwind_steps": [
+      "Compost remaining uninoculated and spent biomass safely into local mulch beds.",
+      "Sanitize steel/thermoformed molds and transfer reusable press tools to partner tool library.",
+      "Publish honest energy-per-unit and moisture-failure logs to Open Scientific Memory."
+    ],
+    "receipt_requirement": "Signed Biocomposite Workshop Close & Zero-Plastic-Stockpile Receipt."
+  },
+  "mediabook_chapters": [6, 8]
+}

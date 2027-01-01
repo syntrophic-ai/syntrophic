@@ -1,13 +1,13 @@
-# TRAITS.yaml — Canonical Genetic Expression Toolkit Registry (37 Expressible Trait Loci)
+# TRAITS.yaml — Canonical Genetic Expression Toolkit Registry (54 Expressible Trait Loci)
 # Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers for zero-dependency parsing).
 # provenance:
-#   source: Epigenetic Expression Layer (living/decisions/0007)
+#   source: Epigenetic Expression Layer & Open Horizontal-Growth Protocol (living/decisions/0007, 0008)
 #   claim-status: proposal
 #   operational-status: specified
 #   pace-layer: 3-ecosystem
 #   last-reviewed: 2027-01-01
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "last_reviewed": "2027-01-01",
   "conserved_genome_range": "SYN-001..SYN-028",
   "expression_states": [
@@ -16,6 +16,14 @@
     "bonded-spore",
     "silenced"
   ],
+  "cluster_plates": {
+    "Governance & Coordination": "/plates/plate-leg-01-stewardship-assembly.png",
+    "Economy & Finance": "/plates/plate-fin-01-canopy-market.png",
+    "Land & Ecology": "/plates/plate-tk-01-arid-gabion-grazing.png",
+    "Living Culture": "/plates/plate-mb-ch13-diverse-courtyard-mosaic.png",
+    "Built Environment": "/plates/plate-tk-05-biobased-timber-earth.png",
+    "Human Development": "/plates/plate-tk-09-care-sanctuary-grove.png"
+  },
   "ecotypes": [
     {
       "id": "dense-urban",
@@ -46,6 +54,11 @@
       "id": "visiting-cohort",
       "label": "Visiting Cohort / Pop-Up",
       "summary": "Temporary 14-to-90-day residencies, societal sandboxes, and seasonal gatherings hosted inside existing towns."
+    },
+    {
+      "id": "marine-coastal",
+      "label": "Marine & Coastal Shoreline",
+      "summary": "Estuaries, tidal wetlands, mangrove margins, rocky coves, kelp bays, and harbor settlements."
     }
   ],
   "scales": [
@@ -90,7 +103,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -125,7 +139,10 @@
         1,
         8,
         21
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch08-six-capital-oikos.png",
+      "plate_alt": "30-degree isometric cutaway of a Six-Capital neighborhood oikos balancing ecology, craft, and financial books",
+      "plate_caption": "PLATE GOV-01 · SIX-CAPITAL OIKOS BALANCE"
     },
     {
       "id": "TRT-GOV-002",
@@ -152,7 +169,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -193,7 +211,10 @@
         10,
         11,
         17
-      ]
+      ],
+      "plate_src": "/plates/plate-leg-01-stewardship-assembly.png",
+      "plate_alt": "30-degree isometric stewardship assembly courtyard seated around shared charter books",
+      "plate_caption": "PLATE GOV-02 · CONSEQUENCE-BEARING ASSEMBLY"
     },
     {
       "id": "TRT-GOV-003",
@@ -220,7 +241,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -255,7 +277,10 @@
         13,
         17,
         22
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch17-acequia-council-hall.png",
+      "plate_alt": "30-degree isometric civic council hall for graduated conflict repair and mediation",
+      "plate_caption": "PLATE GOV-03 · GRADUATED REPAIR COUNCIL"
     },
     {
       "id": "TRT-GOV-004",
@@ -323,7 +348,10 @@
         14,
         17,
         20
-      ]
+      ],
+      "plate_src": "/plates/plate-hom-03-iso-hydraulic-cascade.png",
+      "plate_alt": "Unboxed isometric cross-section of stepped water-retention basins and rotational canals",
+      "plate_caption": "PLATE GOV-04 · SHARED BASIN HYDRAULICS"
     },
     {
       "id": "TRT-GOV-005",
@@ -350,7 +378,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -391,7 +420,10 @@
         7,
         16,
         17
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch07-deep-time-succession.png",
+      "plate_alt": "30-degree isometric multi-generational stewardship estate insulated across deep time",
+      "plate_caption": "PLATE GOV-05 · STEWARDSHIP ROOT TRUST"
     },
     {
       "id": "TRT-GOV-006",
@@ -416,7 +448,8 @@
       "ecotype_receptors": [
         "visiting-cohort",
         "peri-urban",
-        "dense-urban"
+        "dense-urban",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -459,7 +492,10 @@
         5,
         13,
         17
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch05-planetary-hardware.png",
+      "plate_alt": "30-degree isometric seasonal town campus balancing visiting cohorts and local infrastructure",
+      "plate_caption": "PLATE GOV-06 · HOST-TOWN RECIPROCITY"
     },
     {
       "id": "TRT-FIN-001",
@@ -486,7 +522,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -520,7 +557,10 @@
         1,
         6,
         8
-      ]
+      ],
+      "plate_src": "/plates/plate-hom-02b-iso-syntrophic-coupling.png",
+      "plate_alt": "30-degree isometric coupled enterprise and ecology flow diagram showing closed-loop residuals",
+      "plate_caption": "PLATE FIN-01 · BIOPHYSICAL METABOLIC COUPLING"
     },
     {
       "id": "TRT-FIN-002",
@@ -547,7 +587,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -581,7 +622,10 @@
       "mediabook_chapters": [
         11,
         12
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch11-daylight-guild-court.png",
+      "plate_alt": "30-degree isometric daylight worker-cooperative guild courtyard and shared studio bays",
+      "plate_caption": "PLATE FIN-02 · DAYLIGHT GUILD COOPERATIVE"
     },
     {
       "id": "TRT-FIN-003",
@@ -606,7 +650,8 @@
         "dense-urban",
         "peri-urban",
         "temperate-basin",
-        "brittle-dryland"
+        "brittle-dryland",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -651,7 +696,10 @@
       "mediabook_chapters": [
         16,
         20
-      ]
+      ],
+      "plate_src": "/plates/plate-fin-01-canopy-market.png",
+      "plate_alt": "30-degree isometric neighborhood market canopy clearing local cooperative trade",
+      "plate_caption": "PLATE FIN-03 · MUTUAL-CREDIT CLEARING COURT"
     },
     {
       "id": "TRT-FIN-004",
@@ -678,7 +726,8 @@
         "peri-urban",
         "temperate-basin",
         "brittle-dryland",
-        "humid-forest"
+        "humid-forest",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -720,7 +769,10 @@
       "mediabook_chapters": [
         16,
         19
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch03-civic-circuitry.png",
+      "plate_alt": "30-degree isometric verifiable ledger circuitry embedded beneath human-scale civic roofs",
+      "plate_caption": "PLATE FIN-04 · VERIFIABLE DETACHED LEDGER"
     },
     {
       "id": "TRT-FIN-005",
@@ -747,7 +799,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -783,7 +836,10 @@
         6,
         8,
         15
-      ]
+      ],
+      "plate_src": "/plates/plate-hom-02b-iso-syntrophic-coupling.png",
+      "plate_alt": "30-degree isometric cross-feeding workshops turning byproducts into neighboring inputs",
+      "plate_caption": "PLATE FIN-05 · INDUSTRIAL SYMBIOSIS LOOP"
     },
     {
       "id": "TRT-FIN-006",
@@ -809,7 +865,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -851,7 +908,10 @@
       "mediabook_chapters": [
         5,
         16
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch05-planetary-hardware.png",
+      "plate_alt": "30-degree isometric solar and micro-utility cooperative array powering local blocks",
+      "plate_caption": "PLATE FIN-06 · MEMBER ENERGY COOPERATIVE"
     },
     {
       "id": "TRT-FIN-007",
@@ -926,7 +986,10 @@
         9,
         12,
         20
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch20-bioregional-basin-mesh.png",
+      "plate_alt": "30-degree isometric federated district constellation linking autonomous workshops across a basin",
+      "plate_caption": "PLATE FIN-07 · FEDERATED COOPERATIVE MESH"
     },
     {
       "id": "TRT-FIN-008",
@@ -954,7 +1017,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -996,7 +1060,10 @@
       },
       "mediabook_chapters": [
         16
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch16-root-and-canopy-market.png",
+      "plate_alt": "30-degree isometric protected Stewardship Root beneath a productive Market Canopy courtyard",
+      "plate_caption": "PLATE FIN-08 · ROOT & CANOPY COUPLED CAPITAL"
     },
     {
       "id": "TRT-ECO-001",
@@ -1058,7 +1125,10 @@
         1,
         6,
         15
-      ]
+      ],
+      "plate_src": "/plates/plate-hom-02a-iso-syntropic-agriculture.png",
+      "plate_alt": "30-degree isometric multi-strata syntropic agroforestry orchard turning rows into living shade",
+      "plate_caption": "PLATE ECO-01 · SYNTROPIC AGROFORESTRY"
     },
     {
       "id": "TRT-ECO-002",
@@ -1083,7 +1153,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1117,7 +1188,10 @@
       "mediabook_chapters": [
         4,
         14
-      ]
+      ],
+      "plate_src": "/plates/plate-hom-01-iso-coupled-valley.png",
+      "plate_alt": "30-degree isometric terraced valley capturing contour rainfall across nested human and farm rings",
+      "plate_caption": "PLATE ECO-02 · CONTOUR HYDROLOGY VALLEY"
     },
     {
       "id": "TRT-ECO-003",
@@ -1187,7 +1261,10 @@
       "mediabook_chapters": [
         5,
         6
-      ]
+      ],
+      "plate_src": "/plates/plate-tk-01-arid-gabion-grazing.png",
+      "plate_alt": "30-degree isometric dryland watershed restoration showing gabion check-dams and rotational grazing paddocks",
+      "plate_caption": "PLATE TK-01 · DRYLAND PLANNED GRAZING & GABIONS"
     },
     {
       "id": "TRT-ECO-004",
@@ -1212,7 +1289,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "peri-urban"
+        "peri-urban",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -1256,7 +1334,10 @@
         14,
         20,
         21
-      ]
+      ],
+      "plate_src": "/plates/plate-prc-01-jungle-watershed.png",
+      "plate_alt": "Ordered-dither Bone and Cobalt river basin restoration canopy and stepped channel hydrology",
+      "plate_caption": "PLATE ECO-04 · RIPARIAN BASIN RESTORATION"
     },
     {
       "id": "TRT-ECO-005",
@@ -1318,7 +1399,10 @@
         5,
         14,
         20
-      ]
+      ],
+      "plate_src": "/plates/plate-tk-01-arid-gabion-grazing.png",
+      "plate_alt": "30-degree isometric stone bunds, zai pits, and sand-dam aquifer recharge across seasonal dryland",
+      "plate_caption": "PLATE TK-01 · ARID WATER-CAPTURE & SUCCESSION"
     },
     {
       "id": "TRT-ECO-006",
@@ -1344,7 +1428,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "peri-urban"
+        "peri-urban",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [
         "dense-urban",
@@ -1389,7 +1474,10 @@
         14,
         20,
         22
-      ]
+      ],
+      "plate_src": "/plates/plate-sdg-01-coupled-yardstick.png",
+      "plate_alt": "Panoramic 30-degree isometric expanding forest reserve cradling compact connected village pockets",
+      "plate_caption": "PLATE ECO-06 · EXPANDING RESERVE CORRIDORS"
     },
     {
       "id": "TRT-CUL-001",
@@ -1416,7 +1504,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "dense-urban"
+        "dense-urban",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1459,7 +1548,10 @@
       "mediabook_chapters": [
         5,
         16
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch01b-living-perception.png",
+      "plate_alt": "30-degree isometric sunlit courtyard settlement framed inside native canopy carrying capacity",
+      "plate_caption": "PLATE CUL-01 · CARRYING-CAPACITY HOSPITALITY"
     },
     {
       "id": "TRT-CUL-002",
@@ -1483,7 +1575,8 @@
         "dense-urban",
         "peri-urban",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1526,7 +1619,10 @@
         11,
         12,
         14
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch12-postwork-vocation-terrace.png",
+      "plate_alt": "30-degree isometric vocation terrace and civic maker atelier bathed in daylight",
+      "plate_caption": "PLATE CUL-02 · CIVIC ATELIER & PATRONAGE"
     },
     {
       "id": "TRT-CUL-003",
@@ -1553,7 +1649,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1588,7 +1685,10 @@
         2,
         13,
         21
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch02-language-pavilion.png",
+      "plate_alt": "30-degree isometric pavilion housing living oral memory, language nests, and craft archives",
+      "plate_caption": "PLATE CUL-03 · LIVING HERITAGE PAVILION"
     },
     {
       "id": "TRT-CUL-004",
@@ -1615,7 +1715,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1650,7 +1751,10 @@
         13,
         21,
         22
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch13-diverse-courtyard-mosaic.png",
+      "plate_alt": "30-degree isometric shared courtyard mosaic hosting seasonal gatherings and convivial meals",
+      "plate_caption": "PLATE CUL-04 · SEASONAL CONVIVIAL COURTYARD"
     },
     {
       "id": "TRT-BLT-001",
@@ -1678,7 +1782,8 @@
         "peri-urban",
         "temperate-basin",
         "brittle-dryland",
-        "humid-forest"
+        "humid-forest",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1726,7 +1831,10 @@
         4,
         15,
         16
-      ]
+      ],
+      "plate_src": "/plates/plate-hom-02-iso-courtyard-cluster.png",
+      "plate_alt": "30-degree isometric six-home cooperative courtyard cluster coupled to gardens and cistern",
+      "plate_caption": "PLATE BLT-01 · NON-MARKET COURTYARD HOUSING"
     },
     {
       "id": "TRT-BLT-002",
@@ -1751,7 +1859,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1795,7 +1904,10 @@
         3,
         14,
         15
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch14-neuroarchitecture-sanctuary.png",
+      "plate_alt": "30-degree isometric shaded fractal courtyard and quiet third-space library plaza",
+      "plate_caption": "PLATE BLT-02 · NEUROARCHITECTURAL THIRD SPACE"
     },
     {
       "id": "TRT-BLT-003",
@@ -1862,7 +1974,10 @@
       },
       "mediabook_chapters": [
         15
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch15-shielded-rainwater-street.png",
+      "plate_alt": "30-degree isometric shielded street reclaiming asphalt into bioswales and clear emergency access",
+      "plate_caption": "PLATE BLT-03 · SHIELDED RAINWATER STREET"
     },
     {
       "id": "TRT-BLT-004",
@@ -1931,7 +2046,10 @@
         8,
         15,
         16
-      ]
+      ],
+      "plate_src": "/plates/plate-dev-01-shielded-street.png",
+      "plate_alt": "Ordered-dither 30-degree isometric street linking local workshops and neighborhood procurement",
+      "plate_caption": "PLATE BLT-04 · ANCHOR PROCUREMENT CORRIDOR"
     },
     {
       "id": "TRT-BLT-005",
@@ -1958,7 +2076,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1991,7 +2110,10 @@
       "mediabook_chapters": [
         4,
         5
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch04-porous-biosphere-home.png",
+      "plate_alt": "30-degree isometric passive-solar home with thermal mass, shaded veranda, and battery room",
+      "plate_caption": "PLATE BLT-05 · PASSIVE-SOLAR MICROGRID HOME"
     },
     {
       "id": "TRT-BLT-006",
@@ -2017,7 +2139,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2052,7 +2175,10 @@
         4,
         14,
         15
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch15-shielded-rainwater-street.png",
+      "plate_alt": "30-degree isometric permeable street bioswales and subsurface rainwater retention cisterns",
+      "plate_caption": "PLATE BLT-06 · SPONGE STREET INFRASTRUCTURE"
     },
     {
       "id": "TRT-BLT-007",
@@ -2079,7 +2205,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2112,7 +2239,10 @@
       "mediabook_chapters": [
         19,
         20
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch19-collective-memory-commons.png",
+      "plate_alt": "30-degree isometric local-first community server vault and rooftop mesh commons",
+      "plate_caption": "PLATE BLT-07 · LOCAL-FIRST MESH & VAULT"
     },
     {
       "id": "TRT-BLT-008",
@@ -2143,7 +2273,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -2191,7 +2322,10 @@
       "mediabook_chapters": [
         18,
         19
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch18-neural-watershed-symmetry.png",
+      "plate_alt": "30-degree isometric living-systems research studio balancing sensing loops and human councils",
+      "plate_caption": "PLATE BLT-08 · VIABILITY MACHINE INTELLIGENCE"
     },
     {
       "id": "TRT-HUM-001",
@@ -2219,7 +2353,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2254,7 +2389,10 @@
         9,
         10,
         18
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch09-polytechnic-atelier.png",
+      "plate_alt": "30-degree isometric daylight polytechnic school and apprenticeship craft atelier",
+      "plate_caption": "PLATE HUM-01 · SCHOOL-FIRST POLYTECHNIC"
     },
     {
       "id": "TRT-HUM-002",
@@ -2280,7 +2418,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -2323,7 +2462,10 @@
       "mediabook_chapters": [
         12,
         18
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch10-sovereign-study.png",
+      "plate_alt": "30-degree isometric neighborhood primary-care study pavilion bathed in natural light",
+      "plate_caption": "PLATE HUM-02 · PREVENTIVE CARE COMMONS"
     },
     {
       "id": "TRT-HUM-003",
@@ -2350,7 +2492,8 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "visiting-cohort"
+        "visiting-cohort",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2385,7 +2528,10 @@
         4,
         6,
         8
-      ]
+      ],
+      "plate_src": "/plates/plate-tk-03-seed-bank-fermentation.png",
+      "plate_alt": "30-degree isometric terraced food beds, stone grain mill, and shared courtyard kitchen hearth",
+      "plate_caption": "PLATE HUM-03 · BIOREGIONAL FOOD WEB"
     },
     {
       "id": "TRT-HUM-004",
@@ -2411,7 +2557,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -2454,7 +2601,10 @@
         9,
         12,
         21
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch21-generational-archive-grove.png",
+      "plate_alt": "30-degree isometric courtyard garden grove shared between early-childhood ateliers and elders",
+      "plate_caption": "PLATE HUM-04 · EARLY-CHILDHOOD ATELIER"
     },
     {
       "id": "TRT-HUM-005",
@@ -2479,7 +2629,8 @@
         "peri-urban",
         "brittle-dryland",
         "humid-forest",
-        "temperate-basin"
+        "temperate-basin",
+        "marine-coastal"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -2521,7 +2672,1192 @@
         12,
         21,
         22
-      ]
+      ],
+      "plate_src": "/plates/plate-mb-ch22-cathedral-canopy-commons.png",
+      "plate_alt": "30-degree isometric multigenerational commons linking workshops, gardens, and elder verandas",
+      "plate_caption": "PLATE HUM-05 · MULTIGENERATIONAL COMMONS"
+    },
+    {
+      "id": "TRT-GOV-007",
+      "library_slug": "ecological-guardianship",
+      "title": "Ecological Guardianship & Rights-of-Place Covenants",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Grant rivers, forests, reefs, and aquifers formal legal representation held by accountable co-stewards rather than treating living places solely as disposable property.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in New Zealand Te Awa Tupua (Whanganui River Claims Settlement Act, 2017) and Te Urewera statutory guardianship frameworks alongside municipal ecological-rights charters; requires local statutory alignment and funded guardian mandates.",
+      "conserved_genes": [
+        "SYN-003",
+        "SYN-016",
+        "SYN-017",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-LEG-003"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "peri-urban"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-GOV-002"
+          ],
+          "reason": "Legal guardianship requires a constituted purpose trust or consequence-bearing civic assembly to appoint and audit guardians."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-GOV-004",
+        "TRT-ECO-006",
+        "TRT-ECO-007"
+      ],
+      "alleles": [
+        {
+          "id": "gov007-statutory-person",
+          "name": "Statutory River or Forest Guardianship Board",
+          "legal_or_ecological_fit": "Basins and public lands where legislation or settlement acts recognize legal standing for ecosystems.",
+          "precedent": "Te Awa Tupua Act (Whanganui River, 2017) & dual Indigenous-public guardian offices."
+        },
+        {
+          "id": "gov007-private-enforcer",
+          "name": "Contractual Habitat-Enforcer Covenant",
+          "legal_or_ecological_fit": "Jurisdictions without rights-of-nature statutes protecting parcels via enforceable easement enforcers.",
+          "precedent": "Independent ecological covenant enforcers attached to perpetual conservation trusts."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day statutory notice and public basin review.",
+        "unwind_steps": [
+          "Transfer active ecological standing and monitoring records only to a qualified successor guardian.",
+          "Confirm zero lapse in protective injunctions against harmful extraction."
+        ],
+        "receipt_requirement": "Signed Dual-Clock Guardianship Transfer Deed."
+      },
+      "mediabook_chapters": [
+        17,
+        20,
+        22
+      ],
+      "plate_src": "/plates/plate-tk-08-river-guardian-darksky.png",
+      "plate_alt": "30-degree isometric braided mountain river beside a semicircular guardian council ring and dark-sky sensors",
+      "plate_caption": "PLATE TK-08 · RIVER GUARDIANSHIP & BIOSENSING"
+    },
+    {
+      "id": "TRT-GOV-008",
+      "library_slug": "disaster-resilience-hubs",
+      "title": "Neighborhood Resilience Hubs & Shock-Response Mutual Aid",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Anchor every neighborhood in a solar-backed civic hub storing clean water, medical cold-chain power, local mesh radio, and horizontal mutual-aid rosters.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Casa Pueblo (Adjuntas, Puerto Rico — community solar hubs keeping clinics and refrigeration powered through hurricanes), Japanese bosai neighborhood drills, and urban resilience hubs.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-023"
+      ],
+      "domain_organs": [
+        "DOM-DEV-003",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-BLT-005",
+        "TRT-BLT-007",
+        "TRT-FIN-009"
+      ],
+      "alleles": [
+        {
+          "id": "gov008-solar-hub",
+          "name": "Solar-Battery Civic Shelter & Medical Cold-Chain Hub",
+          "legal_or_ecological_fit": "Neighborhood halls, schools, or clinics staying energized during multi-day grid failures.",
+          "precedent": "Casa Pueblo community solar resilience installations (Adjuntas, Puerto Rico)."
+        },
+        {
+          "id": "gov008-bosai-roster",
+          "name": "Block-Level Check-In & Supply Mutual-Aid Network",
+          "legal_or_ecological_fit": "Apartment blocks and rural valleys pairing physical tools with elder and disabled neighbor rosters.",
+          "precedent": "Japanese bosai neighborhood preparedness associations & mutual-aid dispatch nodes."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 90-day transition outside peak storm/fire season.",
+        "unwind_steps": [
+          "Transfer battery maintenance, medical refrigeration duties, and vulnerable-neighbor rosters to successor hub.",
+          "Coordinate explicitly with municipal fire and emergency services before deactivating radio relays."
+        ],
+        "receipt_requirement": "Signed Emergency-Continuity Handover Receipt."
+      },
+      "mediabook_chapters": [
+        5,
+        13,
+        17
+      ],
+      "plate_src": "/plates/plate-tk-06-resilience-microgrid-hub.png",
+      "plate_alt": "30-degree isometric solar neighborhood disaster resilience pavilion with battery vault and rainwater cistern",
+      "plate_caption": "PLATE TK-06 · RESILIENCE MICROGRID HUB"
+    },
+    {
+      "id": "TRT-GOV-009",
+      "library_slug": "epistemic-media-commons",
+      "title": "Civic Media, Public Libraries & Deliberative Sensemaking",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Fund ad-free public libraries, local journalism cooperatives, and open verification desks that keep shared civic memory readable and accountable.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in open public library charters, member-owned journalism cooperatives (such as De Correspondent and local civic newsrooms), and Taiwan vTaiwan deliberative sensemaking records; editorial independence requires strict funding firewalls.",
+      "conserved_genes": [
+        "SYN-003",
+        "SYN-015",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-INT-004",
+        "DOM-SOC-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-002",
+        "TRT-CUL-003",
+        "TRT-BLT-007"
+      ],
+      "alleles": [
+        {
+          "id": "gov009-news-coop",
+          "name": "Member-Funded Local Journalism & Archive Co-op",
+          "legal_or_ecological_fit": "Towns and districts replacing click-ad news with reader-stewarded civic reporting.",
+          "precedent": "Independent member-supported news cooperatives & municipal archive trusts."
+        },
+        {
+          "id": "gov009-deliberation-desk",
+          "name": "Open Deliberative Sensemaking & Evidence Forum",
+          "legal_or_ecological_fit": "Civic councils and pop-up cohorts mapping rough consensus across dissenting voices.",
+          "precedent": "vTaiwan Polis-assisted public consultation & citizens-assembly evidence handbooks."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day archival preservation and reader notice window.",
+        "unwind_steps": [
+          "Export full public reporting and civic minutes into durable read-only static archives (CC BY-SA).",
+          "Honor source-confidentiality obligations before dissolving newsroom servers."
+        ],
+        "receipt_requirement": "Signed Public-Archive Continuity Receipt."
+      },
+      "mediabook_chapters": [
+        2,
+        19,
+        21
+      ],
+      "plate_src": "/plates/plate-mb-ch19-collective-memory-commons.png",
+      "plate_alt": "30-degree isometric open civic library and deliberative sensemaking commons",
+      "plate_caption": "PLATE GOV-09 · CIVIC MEDIA & MEMORY COMMONS"
+    },
+    {
+      "id": "TRT-FIN-009",
+      "library_slug": "mutual-insurance-pools",
+      "title": "Cooperative Risk-Pooling & Peer Mutual Aid Funds",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Pool household illness, crop-loss, and livelihood shocks horizontally among trusted member groups using transparent loss caps and shared reserves.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Dutch Broodfonds peer income-protection circles (2006–present, 20–50 freelancers per pool) and historic friendly societies / cooperative crop mutuals; statutory insurance regulation boundaries require local legal review.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-018",
+        "SYN-024"
+      ],
+      "domain_organs": [
+        "DOM-FIN-002",
+        "DOM-FIN-006"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-003",
+            "TRT-GOV-002"
+          ],
+          "reason": "Shared peer risk pools require transparent eligibility review and low-cost dispute mediation."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-GOV-008",
+        "TRT-FIN-002",
+        "TRT-FIN-003"
+      ],
+      "alleles": [
+        {
+          "id": "fin009-broodfonds",
+          "name": "Small-Circle Peer Illness Fund (Broodfonds Model)",
+          "legal_or_ecological_fit": "Self-employed artisans, builders, and cooperative workers in groups of 20–50.",
+          "precedent": "Dutch Broodfonds mutual gift-based income protection (est. 2006)."
+        },
+        {
+          "id": "fin009-crop-mutual",
+          "name": "Parametric Bioregional Crop & Storm Mutual",
+          "legal_or_ecological_fit": "Farming and fishing cooperatives pooling verified drought or storm-damage risk.",
+          "precedent": "Agricultural mutual-insurance federations paired with independent weather stations."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day coverage tail matching open illness/claim commitments.",
+        "unwind_steps": [
+          "Honor all active approved payouts through their full stated coverage period.",
+          "Refund remaining unallocated member reserve balances strictly pro-rata."
+        ],
+        "receipt_requirement": "Signed Member-Reserve Reconciliation Ledger."
+      },
+      "mediabook_chapters": [
+        11,
+        16
+      ],
+      "plate_src": "/plates/plate-tk-06-resilience-microgrid-hub.png",
+      "plate_alt": "30-degree isometric mutual-aid resilience pavilion supporting horizontal peer risk pooling",
+      "plate_caption": "PLATE TK-06 · MUTUAL-AID RISK POOLING"
+    },
+    {
+      "id": "TRT-FIN-010",
+      "library_slug": "cosmolocal-microfactories",
+      "title": "Cosmolocal Open-Hardware & Neighborhood Microfactories",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Share digital blueprints globally while fabricating farm implements, modular furniture, solar mounts, and repair parts locally in flexible workshops.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in L’Atelier Paysan (France, open-source small-farm machinery cooperative), Open Source Ecology, and community Fab Lab networks; precision supply-chain limits still apply to semiconductors and heavy alloys.",
+      "conserved_genes": [
+        "SYN-007",
+        "SYN-008",
+        "SYN-013",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-MYC-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-011",
+        "TRT-BLT-009",
+        "TRT-HUM-001"
+      ],
+      "alleles": [
+        {
+          "id": "fin010-farm-coop",
+          "name": "Open-Source Agricultural Tool Fabrication Co-op",
+          "legal_or_ecological_fit": "Rural valleys adapting low-cost implements directly to local soil and slope.",
+          "precedent": "L’Atelier Paysan farmer-designed open-source machinery cooperative."
+        },
+        {
+          "id": "fin010-urban-fab",
+          "name": "Neighborhood CNC, Timber & Solar-Part Microfactory",
+          "legal_or_ecological_fit": "Cities and craft districts producing repair components and custom fixtures on demand.",
+          "precedent": "Open-source Fab City workshops pairing global CAD commons with local timber."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day client order and machine-safety transition.",
+        "unwind_steps": [
+          "Publish all updated hardware drawings, bills of material, and errata openly.",
+          "Transfer CNC/welding equipment to partner schools or successor cooperative workshops."
+        ],
+        "receipt_requirement": "Signed Open-Hardware Release & Equipment Handover Receipt."
+      },
+      "mediabook_chapters": [
+        9,
+        15,
+        20
+      ],
+      "plate_src": "/plates/plate-tk-04-cosmolocal-microfactory.png",
+      "plate_alt": "30-degree isometric daylight timber microfactory with open-hardware assembly bays and gantry hoist",
+      "plate_caption": "PLATE TK-04 · COSMOLOCAL MICROFACTORY"
+    },
+    {
+      "id": "TRT-FIN-011",
+      "library_slug": "tool-libraries-repair-commons",
+      "title": "Tool Libraries, Repair Cafés & Right-to-Repair Commons",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Multiply household access to quality tools while cutting landfill waste through neighborhood lending libraries and regular community repair evenings.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Backed by over 2,500 Repair Cafés globally (founded Amsterdam, 2009) and municipal tool libraries such as Toronto Tool Library; requires funded maintenance hours for tool calibration and blade sharpening.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-018"
+      ],
+      "domain_organs": [
+        "DOM-DEV-003",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-010",
+        "TRT-FIN-005",
+        "TRT-HUM-001"
+      ],
+      "alleles": [
+        {
+          "id": "fin011-tool-library",
+          "name": "Member-Supported Lending Library & Calibration Bench",
+          "legal_or_ecological_fit": "Neighborhood centers stocking saws, sewing machines, soil augers, and ladders.",
+          "precedent": "Toronto Tool Library & public library \"library of things\" programs."
+        },
+        {
+          "id": "fin011-repair-cafe",
+          "name": "Monthly Intergenerational Repair Café",
+          "legal_or_ecological_fit": "Town halls, schools, and pop-up cohorts pairing elders and learners over broken goods.",
+          "precedent": "Repair Café Foundation (Amsterdam, 2009–present) open organizing kit."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "60-day member return and safety recall notice.",
+        "unwind_steps": [
+          "Collect outstanding loaned tools and verify electrical safety before reassignment.",
+          "Transfer cataloged inventory to neighboring public libraries or schools."
+        ],
+        "receipt_requirement": "Signed Tool-Inventory Transfer Receipt."
+      },
+      "mediabook_chapters": [
+        8,
+        9,
+        11
+      ],
+      "plate_src": "/plates/plate-tk-04-cosmolocal-microfactory.png",
+      "plate_alt": "30-degree isometric neighborhood tool library wall and shaded veranda Repair Cafe",
+      "plate_caption": "PLATE TK-04 · TOOL LIBRARY & REPAIR CAFE"
+    },
+    {
+      "id": "TRT-ECO-007",
+      "library_slug": "marine-coastal-commons",
+      "title": "Marine Commons, Kelp Mariculture & Mangrove Nurseries",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Couple locally managed marine areas with zero-input vertical kelp/shellfish farming and mangrove shoreline restoration to rebuild fish nurseries and storm buffers.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Pacific Locally Managed Marine Areas (LMMAs, documented fishery rebounds), GreenWave vertical 3D ocean farming, and community mangrove replanting across Southeast Asia and the Americas; honest limits include water-temperature shifts and permit coordination.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-013",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-002",
+            "TRT-GOV-007"
+          ],
+          "reason": "Shared intertidal and coastal waters require local fisher consent and ecological stewardship rules to avoid overharvest."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-006",
+        "TRT-HUM-003",
+        "TRT-GOV-007"
+      ],
+      "alleles": [
+        {
+          "id": "eco007-lmma",
+          "name": "Locally Managed Marine Area (LMMA) Rotation",
+          "legal_or_ecological_fit": "Coastal villages enforcing seasonal no-take zones and local reef monitoring.",
+          "precedent": "Fiji & Pacific LMMA Network fishery-recovery compacts."
+        },
+        {
+          "id": "eco007-kelp-mangrove",
+          "name": "3D Kelp-Shellfish Lines & Mangrove Shoreline Nursery",
+          "legal_or_ecological_fit": "Sheltered bays, temperate estuaries, and tropical coasts restoring water clarity and biomass.",
+          "precedent": "GreenWave restorative ocean-farming specs & community mangrove nurseries."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full marine harvest and spawning season (180–365 days).",
+        "unwind_steps": [
+          "Remove all suspended ropes, buoys, and moorings cleanly to prevent ghost-gear hazards.",
+          "Maintain protected mangrove and reef-nursery buffers under successor coastal authority."
+        ],
+        "receipt_requirement": "Signed Zero-Ghost-Gear & Habitat-Continuity Inspection Receipt."
+      },
+      "mediabook_chapters": [
+        5,
+        14,
+        20
+      ],
+      "plate_src": "/plates/plate-tk-02-marine-kelp-mangrove.png",
+      "plate_alt": "30-degree isometric coastal mangrove nursery, vertical kelp mariculture lines, and reef restoration domes",
+      "plate_caption": "PLATE TK-02 · MARINE & MANGROVE COMMONS"
+    },
+    {
+      "id": "TRT-ECO-008",
+      "library_slug": "seed-commons-agrobiodiversity",
+      "title": "Living Seed Banks & Agrobiodiversity Commons",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Conserve locally adapted heirloom crops, wild relatives, and farmer-bred lines in open-pollinated seed libraries shielded from patent enclosure.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Parque de la Papa (Pisac, Peru — Quechua communities stewarding 1,300+ native potato varieties), Navdanya community seed banks, and open-source seed pledge networks; requires annual grow-out rotation to preserve germination viability.",
+      "conserved_genes": [
+        "SYN-002",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-DEV-004",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "dense-urban"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-001",
+        "TRT-CUL-005",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "eco008-community-vault",
+          "name": "In-Situ Farmer Field Reserve & Seed Vault",
+          "legal_or_ecological_fit": "Agricultural basins stewarding climate-hardy landraces across elevation zones.",
+          "precedent": "Parque de la Papa (Pisac, Peru) Indigenous biocultural potato commons."
+        },
+        {
+          "id": "eco008-library-swap",
+          "name": "Neighborhood Public Seed Library & Grow-Out Guild",
+          "legal_or_ecological_fit": "Urban gardens and towns cycling open-pollinated seeds each season.",
+          "precedent": "Open-Source Seed Initiative (OSSI) pledges & municipal seed-lending cabinets."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full grow-out and harvest cycle (180–365 days).",
+        "unwind_steps": [
+          "Transfer viable, germination-tested seed lots to partner regional seed banks before expiry.",
+          "Respect Indigenous and lineage-holder custody over traditional landrace varieties."
+        ],
+        "receipt_requirement": "Signed Seed-Lot Germination & Custody Transfer Receipt."
+      },
+      "mediabook_chapters": [
+        6,
+        21
+      ],
+      "plate_src": "/plates/plate-tk-03-seed-bank-fermentation.png",
+      "plate_alt": "30-degree isometric heirloom crop beds above a vaulted ceramic seed-storage library and mill",
+      "plate_caption": "PLATE TK-03 · LIVING SEED BANK COMMONS"
+    },
+    {
+      "id": "TRT-ECO-009",
+      "library_slug": "bioremediation-soil-microbiome",
+      "title": "Mycoremediation, Phytoremediation & Brownfield Soil Healing",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Deploy fungal mycelium beds, hyper-accumulating plants, and compost biology to degrade hydrocarbons and stabilize contaminated industrial lots and runoff.",
+      "claim_status": "contested",
+      "operational_status": "specified",
+      "evidence_note": "Contested-boundary evidence: strong lab and small-field results exist for hydrocarbon breakdown via saprophytic fungi, whereas heavy-metal removal requires strict lab soil assays, biomass containment, and licensed disposal — never edible harvesting off remediating beds.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-INT-003"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "humid-forest",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-001",
+            "TRT-HUM-006"
+          ],
+          "reason": "Contaminated-site healing requires verified lab soil testing before declaring land safe for civic or agricultural use."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-010",
+        "TRT-ECO-004",
+        "TRT-HUM-006"
+      ],
+      "alleles": [
+        {
+          "id": "eco009-mycofiltration",
+          "name": "Fungal Woodchip Stormwater Filtration Trench",
+          "legal_or_ecological_fit": "Parking edges, docks, and road margins capturing oils and sediment before streams.",
+          "precedent": "Applied saprophytic mycofiltration field trials on hydrocarbon runoff."
+        },
+        {
+          "id": "eco009-phyto-park",
+          "name": "Phytoremediation Cover-Crop & Containment Park",
+          "legal_or_ecological_fit": "Post-industrial parcels stabilized with willow, mustard, or poplar under strict non-food fencing.",
+          "precedent": "Licensed brownfield phytoremediation with lab-certified biomass handling."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180 days pending certified soil-chemistry clearance.",
+        "unwind_steps": [
+          "Test soil and plant tissue for residual heavy metals or solvents via accredited lab.",
+          "Dispose of metal-laden biomass strictly at licensed hazardous-waste facilities."
+        ],
+        "receipt_requirement": "Accredited Laboratory Soil-Assay & Containment Closure Receipt."
+      },
+      "mediabook_chapters": [
+        6,
+        15
+      ],
+      "plate_src": "/plates/plate-tk-07-biogas-mycoremediation.png",
+      "plate_alt": "30-degree isometric fungal mycelium filtration trenches and reedbeds healing brownfield soil beneath orchard trees",
+      "plate_caption": "PLATE TK-07 · MYCOREMEDIATION & SOIL HEALING"
+    },
+    {
+      "id": "TRT-ECO-010",
+      "library_slug": "darksky-acoustic-pollinators",
+      "title": "Dark-Sky Sanctuaries, Acoustic Ecology & Pollinator Webs",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Protect circadian night skies, low-noise natural soundscapes, and continuous native pollinator strips across towns and rural edges.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in DarkSky International lighting ordinances (Flagstaff, Arizona, 1958–present), European quiet-area soundscape mapping, and urban pollinator corridor studies; lighting changes must preserve pedestrian visibility and safety.",
+      "conserved_genes": [
+        "SYN-004",
+        "SYN-016",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-006",
+        "TRT-BLT-002",
+        "TRT-HUM-007"
+      ],
+      "alleles": [
+        {
+          "id": "eco010-shielded-lights",
+          "name": "Warm Downward-Shielded Night-Sky Ordinance",
+          "legal_or_ecological_fit": "Towns, coastal turtle beaches, and neighborhoods reducing glare and sleep disturbance.",
+          "precedent": "Flagstaff dark-sky lighting code (<= 2700K shielded fixtures) & sea-turtle coastal codes."
+        },
+        {
+          "id": "eco010-pollinator-ribbon",
+          "name": "Native Pollinator Verge & Acoustic Buffer Strip",
+          "legal_or_ecological_fit": "Street medians, rooftops, and farm margins linking native forage year-round.",
+          "precedent": "Oslo Pollinator Highway & municipal meadow-verge maintenance standards."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One seasonal nesting and flowering cycle (180 days).",
+        "unwind_steps": [
+          "Keep crosswalk and emergency pathway visibility fully compliant during fixture swaps.",
+          "Notify neighbors before clearing established perennial pollinator beds."
+        ],
+        "receipt_requirement": "Signed Lighting-Safety & Pollinator-Transition Note."
+      },
+      "mediabook_chapters": [
+        14,
+        15,
+        22
+      ],
+      "plate_src": "/plates/plate-tk-08-river-guardian-darksky.png",
+      "plate_alt": "30-degree isometric downward-shielded warm lamps, pollinator meadows, and dark-sky astronomical arc",
+      "plate_caption": "PLATE TK-08 · DARK-SKY & POLLINATOR SANCTUARY"
+    },
+    {
+      "id": "TRT-CUL-005",
+      "library_slug": "culinary-fermentation-commons",
+      "title": "Bioregional Culinary Heritage, Fermentation & Grain Guilds",
+      "cluster": "Living Culture",
+      "capability_summary": "Preserve seasonal abundance without energy-heavy refrigeration through shared stone mills, wood-fired bakeries, fermentation cellars, and recipe lineages.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Draws on centuries of communal bread ovens, regional grain mills, miso/sourdough/kimchi fermentation traditions, and community-supported bakeries; requires standard food-safety hygiene protocols.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-DEV-004",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-008",
+        "TRT-HUM-003",
+        "TRT-CUL-004"
+      ],
+      "alleles": [
+        {
+          "id": "cul005-grain-bakery",
+          "name": "Community Stone Mill & Shared Sourdough Oven",
+          "legal_or_ecological_fit": "Neighborhood hubs linking regional grain growers directly to weekly hearth bread.",
+          "precedent": "European communal village ovens & bioregional grain-guild bakeries."
+        },
+        {
+          "id": "cul005-ferment-cellar",
+          "name": "Cooperative Preservation & Fermentation Larder",
+          "legal_or_ecological_fit": "Cool-climate towns and farms banking peak-season vegetables and cultures.",
+          "precedent": "Neighborhood preservation pantries & culinary-culture guilds."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "60-day larder clearance and public-health inspection.",
+        "unwind_steps": [
+          "Distribute remaining safe food stocks and preserve living starter cultures with member households.",
+          "Sanitize shared ovens, mills, and brining vessels cleanly."
+        ],
+        "receipt_requirement": "Signed Food-Safety & Starter-Culture Handover Log."
+      },
+      "mediabook_chapters": [
+        6,
+        13
+      ],
+      "plate_src": "/plates/plate-tk-03-seed-bank-fermentation.png",
+      "plate_alt": "30-degree isometric wood-fired communal bread oven, water mill, and subterranean fermentation cellar",
+      "plate_caption": "PLATE TK-03 · FERMENTATION & GRAIN GUILD"
+    },
+    {
+      "id": "TRT-CUL-006",
+      "library_slug": "natural-burial-memorial-groves",
+      "title": "Natural Burial Forests & Lifecycle Memorial Commons",
+      "cluster": "Living Culture",
+      "capability_summary": "Return end-of-life care from chemical vaults to permanently conserved woodland and meadow burial grounds stewarded for mourning dignity and habitat.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by UK Woodland Burial Trusts, Conservation Burial Alliance groves (such as Ramsey Creek Preserve, 1998), and European forest cemeteries; requires full compliance with local public-health, groundwater, and probate law.",
+      "conserved_genes": [
+        "SYN-018",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-DEV-002"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban",
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005"
+          ],
+          "reason": "Memorial land carries multi-century emotional and legal duties requiring a perpetual asset-locked Stewardship Trust."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-006",
+        "TRT-CUL-004",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "cul006-conservation-grove",
+          "name": "Conservation Woodland Burial Trust",
+          "legal_or_ecological_fit": "Rural and town-edge forests funding perpetual habitat protection from modest plot fees.",
+          "precedent": "Ramsey Creek Preserve & Green Burial Council conservation standards."
+        },
+        {
+          "id": "cul006-meadow-commons",
+          "name": "Native Meadow & Stone-Marker Commons",
+          "legal_or_ecological_fit": "Open dryland and temperate regions replacing concrete vaults with biodegradable shrouds.",
+          "precedent": "UK Natural Death Centre woodland and meadow burial grounds."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Perpetual closure to new burials only; existing memorial covenants never unwind.",
+        "unwind_steps": [
+          "Close new plots gently while keeping perpetual access and ecological protection intact.",
+          "Transfer endowment funds and burial-location maps exclusively to a permanent fiduciary trustee."
+        ],
+        "receipt_requirement": "Notarized Perpetual Memorial-Custody Deed."
+      },
+      "mediabook_chapters": [
+        21,
+        22
+      ],
+      "plate_src": "/plates/plate-tk-09-care-sanctuary-grove.png",
+      "plate_alt": "30-degree isometric quiet old-growth woodland conservation grove with natural stone markers",
+      "plate_caption": "PLATE TK-09 · CONSERVATION MEMORIAL GROVE"
+    },
+    {
+      "id": "TRT-BLT-009",
+      "library_slug": "biobased-vernacular-construction",
+      "title": "Biobased Materials, Mass Timber, Earth Building & Material Passports",
+      "cluster": "Built Environment",
+      "capability_summary": "Replace disposable high-carbon shells with local mass timber, rammed earth, hemp-lime, and reversible joinery cataloged inside reusable material passports.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in European Madaster material-passport registries, certified cross-laminated timber (CLT) engineering, and modern rammed-earth/adobe codes; requires stamped structural, seismic, fire, and moisture engineering locally.",
+      "conserved_genes": [
+        "SYN-007",
+        "SYN-008",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-BLT-001",
+        "TRT-FIN-010",
+        "TRT-FIN-005"
+      ],
+      "alleles": [
+        {
+          "id": "blt009-timber-passport",
+          "name": "Reversible Mass-Timber Frame & Material Passport",
+          "legal_or_ecological_fit": "Multi-story urban housing and civic halls designed for clean disassembly and reuse.",
+          "precedent": "Madaster building material-passport banking & reversible CLT joinery."
+        },
+        {
+          "id": "blt009-earth-biobased",
+          "name": "Vernacular Rammed-Earth, Bamboo & Hemp-Lime Shell",
+          "legal_or_ecological_fit": "Arid, temperate, and tropical sites drawing thermal mass and fiber from local soils.",
+          "precedent": "Engineered compressed-earth block (CEB) & lime-stabilized hempcrete standards."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "End-of-lease deconstruction audit (minimum 180 days).",
+        "unwind_steps": [
+          "Catalog reusable structural beams, stone, and fixtures via existing Material Passport.",
+          "Return untreated earthen walls safely to local soil backfill after hazardous-finish checks."
+        ],
+        "receipt_requirement": "Signed Deconstruction & Material-Recovery Manifest."
+      },
+      "mediabook_chapters": [
+        4,
+        14,
+        15
+      ],
+      "plate_src": "/plates/plate-tk-05-biobased-timber-earth.png",
+      "plate_alt": "30-degree isometric mass-timber and rammed-earth building with cataloged reusable material yard",
+      "plate_caption": "PLATE TK-05 · MASS TIMBER & MATERIAL PASSPORTS"
+    },
+    {
+      "id": "TRT-BLT-010",
+      "library_slug": "ecological-sanitation-biogas",
+      "title": "Ecological Sanitation, Biogas Digesters & Nutrient Recovery",
+      "cluster": "Built Environment",
+      "capability_summary": "Separate greywater, urine, and blackwater at the source to recover clean irrigation water, cooking/heating biogas, and pathogen-tested soil nutrients.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Demonstrated at district urban scale by Jenfelder Au (Hamburg Water Cycle, vacuum blackwater to anaerobic biogas) and rural household biogas digesters across Asia and East Africa; requires certified public-health sanitation testing.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-023",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-006",
+            "TRT-GOV-005"
+          ],
+          "reason": "Source-separated sanitation networks require durable water infrastructure and professional maintenance oversight."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-009",
+        "TRT-BLT-005",
+        "TRT-FIN-005"
+      ],
+      "alleles": [
+        {
+          "id": "blt010-vacuum-biogas",
+          "name": "District Source-Separation & Biogas Plant",
+          "legal_or_ecological_fit": "New or retrofitted neighborhoods of 200+ homes capturing energy from organic waste.",
+          "precedent": "Hamburg Jenfelder Au vacuum-sewer biogas & nutrient recovery district."
+        },
+        {
+          "id": "blt010-digester-reedbed",
+          "name": "Modular Anaerobic Digester & Subsurface Reedbed",
+          "legal_or_ecological_fit": "Small farms, campuses, and eco-hospitality clusters treating wastes safely on site.",
+          "precedent": "Small-scale biodigesters paired with closed subsurface biological wetlands."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day licensed utility transition.",
+        "unwind_steps": [
+          "Keep continuous safe sanitation service active before disconnecting any vacuum or digester line.",
+          "Vent and decommission gas storage safely; clear pathogen-tested sludge per health code."
+        ],
+        "receipt_requirement": "Licensed Sanitation & Gas-Safety Decommission Certificate."
+      },
+      "mediabook_chapters": [
+        4,
+        6,
+        15
+      ],
+      "plate_src": "/plates/plate-tk-07-biogas-mycoremediation.png",
+      "plate_alt": "30-degree isometric vacuum source-separation pipes feeding an anaerobic biogas dome and nutrient tanks",
+      "plate_caption": "PLATE TK-07 · BIOGAS & NUTRIENT RECOVERY"
+    },
+    {
+      "id": "TRT-BLT-011",
+      "library_slug": "commercial-commons-markets",
+      "title": "Non-Speculative Ground-Floor Markets & Commercial Land Trusts",
+      "cluster": "Built Environment",
+      "capability_summary": "Anchor independent bakers, grocers, repair shops, clinics, and studios inside ground-floor spaces held permanently at affordable cost-covering rents.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by municipal commercial rent stabilization, community commercial land trusts (such as Rondo and East Bay Permanent Real Estate Cooperative), and cooperative market halls; protects neighborhood economic diversity from chain displacement.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-011",
+        "SYN-018"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-FIN-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "marine-coastal",
+        "brittle-dryland",
+        "humid-forest"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-BLT-001"
+          ],
+          "reason": "Affordable ground-floor storefronts endure only when underlying building equity sits inside a stewardship lock."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-002",
+        "TRT-CUL-002",
+        "TRT-BLT-002"
+      ],
+      "alleles": [
+        {
+          "id": "blt011-commercial-clt",
+          "name": "Community Commercial Land Trust / Real Estate Co-op",
+          "legal_or_ecological_fit": "Main streets and transit corridors keeping local small businesses permanently rooted.",
+          "precedent": "East Bay Permanent Real Estate Cooperative & mixed-use CLT storefronts."
+        },
+        {
+          "id": "blt011-market-hall",
+          "name": "Cooperative Covered Market Hall & Micro-Stalls",
+          "legal_or_ecological_fit": "Small towns and urban plazas offering low-barrier entry for emerging food and craft makers.",
+          "precedent": "Municipal historic market halls leasing stalls strictly to local independent operators."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day tenant lease notice and relocation aid.",
+        "unwind_steps": [
+          "Honor existing small-business leases and security deposits in full.",
+          "Transfer underlying commercial space only to a mission-aligned stewardship buyer where possible."
+        ],
+        "receipt_requirement": "Signed Commercial-Tenant Continuity & Deposit Return Receipt."
+      },
+      "mediabook_chapters": [
+        15,
+        16
+      ],
+      "plate_src": "/plates/plate-mb-ch16-root-and-canopy-market.png",
+      "plate_alt": "30-degree isometric ground-floor independent market colonnade beneath stewardship-locked housing",
+      "plate_caption": "PLATE BLT-11 · COMMERCIAL LAND TRUST MARKET"
+    },
+    {
+      "id": "TRT-HUM-006",
+      "library_slug": "citizen-science-biosensing",
+      "title": "Community Environmental Sensing & Open Field Labs",
+      "cluster": "Human Development",
+      "capability_summary": "Equip neighbors with open-hardware air, water, radiation, noise, and biodiversity sensors publishing verifiable CC0/open datasets.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Safecast (founded 2011 after Fukushima, CC0 open radiation dataset), Public Lab open DIY environmental tools, and Sensor.Community civic air networks; raw sensor readings require calibration logs and explicit error bars.",
+      "conserved_genes": [
+        "SYN-024",
+        "SYN-025",
+        "SYN-026"
+      ],
+      "domain_organs": [
+        "DOM-INT-003",
+        "DOM-INT-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-009",
+        "TRT-GOV-007",
+        "TRT-BLT-007"
+      ],
+      "alleles": [
+        {
+          "id": "hum006-open-sensor-grid",
+          "name": "Calibrated Open-Hardware Air, Water & Noise Mesh",
+          "legal_or_ecological_fit": "Neighborhoods, harbors, and industrial buffers tracking real-time environmental baselines.",
+          "precedent": "Safecast open radiation/air hardware (CC0) & Sensor.Community."
+        },
+        {
+          "id": "hum006-field-kit",
+          "name": "Community Watershed & Soil-Core Test Lab",
+          "legal_or_ecological_fit": "Schools, farms, and citizen stewards checking turbidity, microbes, and soil organic matter.",
+          "precedent": "Public Lab community kits & volunteer stream-monitoring networks."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "60-day dataset archival freeze.",
+        "unwind_steps": [
+          "Archive full raw time-series, calibration dates, and sensor drift logs openly.",
+          "Remove outdoor weather-exposed mounts and recycle batteries safely."
+        ],
+        "receipt_requirement": "Signed Open-Data Archive & Hardware Recycling Receipt."
+      },
+      "mediabook_chapters": [
+        18,
+        19,
+        20
+      ],
+      "plate_src": "/plates/plate-tk-08-river-guardian-darksky.png",
+      "plate_alt": "30-degree isometric solar open-hardware water, air, and biodiversity sensors beside a braided stream",
+      "plate_caption": "PLATE TK-08 · CITIZEN BIOSENSING LAB"
+    },
+    {
+      "id": "TRT-HUM-007",
+      "library_slug": "peer-mental-health-sanctuaries",
+      "title": "Peer Mental-Health Respite, Somatic Care & Burnout Recovery",
+      "cluster": "Human Development",
+      "capability_summary": "Provide calm, voluntary, non-coercive neighborhood respite houses and peer listening sanctuaries alongside licensed clinical care.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Soteria Berne (Switzerland, est. 1984 — small domestic crisis house showing comparable outcomes with lower medication loads for selected voluntary patients) and peer-run respite centers; requires clear voluntary-entry bounds and rapid clinical referral paths for acute risk.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-028"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-SOC-004"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "marine-coastal",
+        "brittle-dryland",
+        "humid-forest"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-HUM-002",
+            "TRT-GOV-003"
+          ],
+          "reason": "Non-coercive peer respite must stay linked to licensed clinical referral pathways and clear safety-threshold escalation."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-CUL-004",
+        "TRT-ECO-010",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "hum007-soteria-house",
+          "name": "Small Domestic Therapeutic Community (Soteria Model)",
+          "legal_or_ecological_fit": "Districts offering quiet, home-scale residential accompaniment with clinical backup.",
+          "precedent": "Soteria Berne (1984–present) peer-and-clinician crisis home."
+        },
+        {
+          "id": "hum007-dropin-respite",
+          "name": "Neighborhood Peer Respite & Rest Sanctuary",
+          "legal_or_ecological_fit": "Local communities countering burnout and isolation via voluntary drop-in listening.",
+          "precedent": "Peer-run respite houses & Open Dialogue community care teams."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 120-day transition ensuring continuity for current guests.",
+        "unwind_steps": [
+          "Arrange trusted clinical or peer-support referrals for every active resident/guest.",
+          "Destroy or return confidential personal notes per guest consent."
+        ],
+        "receipt_requirement": "Signed Care-Continuity & Privacy-Destruction Receipt."
+      },
+      "mediabook_chapters": [
+        10,
+        12,
+        14
+      ],
+      "plate_src": "/plates/plate-tk-09-care-sanctuary-grove.png",
+      "plate_alt": "30-degree isometric quiet timber peer-respite courtyard tea pavilion and acoustic garden walls",
+      "plate_caption": "PLATE TK-09 · PEER RESPITE SANCTUARY"
     }
   ],
   "phenotype_seeds": [
@@ -2550,7 +3886,11 @@
         "TRT-HUM-001": "hum001-study-circle",
         "TRT-HUM-003": "hum003-commons-kitchen",
         "TRT-HUM-004": "hum004-reggio-atelier",
-        "TRT-HUM-005": "hum005-courtyard-mix"
+        "TRT-HUM-005": "hum005-courtyard-mix",
+        "TRT-BLT-009": "blt009-timber-passport",
+        "TRT-BLT-011": "blt011-commercial-clt",
+        "TRT-FIN-011": "fin011-tool-library",
+        "TRT-GOV-008": "gov008-solar-hub"
       },
       "spores": [
         "TRT-BLT-007"
@@ -2581,7 +3921,10 @@
         "TRT-BLT-005": "blt005-parcel-solar",
         "TRT-BLT-006": "blt006-cistern-reedbed",
         "TRT-HUM-001": "hum001-polytechnic",
-        "TRT-HUM-003": "hum003-bioregional-hub"
+        "TRT-HUM-003": "hum003-bioregional-hub",
+        "TRT-ECO-008": "eco008-community-vault",
+        "TRT-ECO-010": "eco010-shielded-lights",
+        "TRT-HUM-006": "hum006-field-kit"
       },
       "spores": [
         "TRT-FIN-003"
@@ -2616,7 +3959,10 @@
         "TRT-BLT-006": "blt006-cistern-reedbed",
         "TRT-HUM-001": "hum001-polytechnic",
         "TRT-HUM-003": "hum003-bioregional-hub",
-        "TRT-HUM-004": "hum004-forest-kindergarten"
+        "TRT-HUM-004": "hum004-forest-kindergarten",
+        "TRT-ECO-008": "eco008-community-vault",
+        "TRT-CUL-005": "cul005-ferment-cellar",
+        "TRT-GOV-007": "gov007-private-enforcer"
       },
       "spores": [
         "TRT-BLT-007"
@@ -2661,7 +4007,10 @@
         "TRT-BLT-005": "blt005-parcel-solar",
         "TRT-BLT-007": "blt007-local-vault",
         "TRT-HUM-001": "hum001-study-circle",
-        "TRT-HUM-003": "hum003-commons-kitchen"
+        "TRT-HUM-003": "hum003-commons-kitchen",
+        "TRT-HUM-006": "hum006-open-sensor-grid",
+        "TRT-FIN-010": "fin010-urban-fab",
+        "TRT-GOV-009": "gov009-deliberation-desk"
       },
       "spores": [
         "TRT-BLT-008"
@@ -2681,6 +4030,39 @@
         "TRT-HUM-001": "hum001-study-circle"
       },
       "spores": []
+    },
+    {
+      "id": "coastal-marine-mangrove-commons",
+      "title": "Coastal Marine Commons & Mangrove Mariculture Harbor",
+      "ecotype": "marine-coastal",
+      "scale": "scale-2",
+      "summary": "Estuarine harbor federation pairing Locally Managed Marine Areas, 3D kelp-shellfish lines, mangrove nurseries, solar resilience hubs, ecological guardianship, and stewardship-anchored housing.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-GOV-007": "gov007-statutory-person",
+        "TRT-GOV-008": "gov008-solar-hub",
+        "TRT-FIN-001": "fin001-parcel-budget",
+        "TRT-FIN-002": "fin002-multistakeholder",
+        "TRT-FIN-008": "fin008-pool-waterfall",
+        "TRT-FIN-009": "fin009-crop-mutual",
+        "TRT-ECO-007": "eco007-kelp-mangrove",
+        "TRT-ECO-010": "eco010-shielded-lights",
+        "TRT-CUL-001": "cul001-direct-cap",
+        "TRT-CUL-003": "cul003-language-nest",
+        "TRT-BLT-001": "blt001-clt-resale",
+        "TRT-BLT-005": "blt005-parcel-solar",
+        "TRT-BLT-006": "blt006-cistern-reedbed",
+        "TRT-BLT-011": "blt011-market-hall",
+        "TRT-HUM-001": "hum001-polytechnic",
+        "TRT-HUM-003": "hum003-bioregional-hub",
+        "TRT-HUM-006": "hum006-open-sensor-grid"
+      },
+      "spores": [
+        "TRT-ECO-009"
+      ]
     }
   ]
 }

@@ -62,6 +62,21 @@ for (const file of allFiles) {
     }
   }
 
+  if (rel.startsWith('expression/proposals/TRT-CAND-') && file.endsWith('.yaml')) {
+    const body = text.split(/\r?\n/).filter((l) => !l.trimStart().startsWith('#')).join('\n').trim();
+    try {
+      const cand = JSON.parse(body);
+      if (cand.id) {
+        if (definedScoped.has(cand.id)) {
+          errors.push(`[REGISTRY-SCOPED-DUP] ${rel}: duplicate candidate ID definition ${cand.id}`);
+        }
+        definedScoped.add(cand.id);
+      }
+    } catch {
+      // Parsed strictly by expression-gate.mjs
+    }
+  }
+
   if (rel.startsWith('expression/') && file.endsWith('.md')) {
     const trtRe = /^-\s+\*\*`(TRT-[A-Z]{2,8}-\d{3})`\s+—/gm;
     let tm;
@@ -100,8 +115,12 @@ for (const file of allFiles) {
   }
 
   // Scoped Ring-2 / Expression / Ring-3 ID check (skip TEMPLATE.md placeholders)
-  if (path.basename(file) !== 'TEMPLATE.md' && !rel.startsWith('expression/templates/')) {
-    const scopedMatches = text.match(/\b(?:DOM|EXP|TRT)-[A-Z]{2,8}-\d{3}\b/g) || [];
+  if (
+    path.basename(file) !== 'TEMPLATE.md' &&
+    path.basename(file) !== 'TEMPLATE-trait-proposal.yaml' &&
+    !rel.startsWith('expression/templates/')
+  ) {
+    const scopedMatches = text.match(/\b(?:DOM|EXP|TRT)-(?:CAND|[A-Z]{2,8})-\d{3}\b/g) || [];
     for (const sid of scopedMatches) {
       if (!definedScoped.has(sid)) {
         errors.push(`[REGISTRY-SCOPED-REF] ${rel}: references undefined scoped ID ${sid}`);

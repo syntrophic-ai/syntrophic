@@ -2,20 +2,36 @@
 /**
  * expression-gate.mjs — Mechanical Validator for the Genetic Expression Toolkit
  *
- * Verifies expression/TRAITS.yaml (valid YAML 1.2 JSON-superset with leading # comments):
- * 1. Exactly >= 37 unique TRT-* loci and unique library_slug values
+ * Verifies expression/TRAITS.yaml (valid YAML 1.2 JSON-superset with leading # comments)
+ * and expression/proposals/TRT-CAND-*.yaml (Open Horizontal-Growth Protocol):
+ * 1. >= 54 unique TRT-* loci and unique library_slug values (grows cleanly!)
  * 2. Every locus documented in expression/02-canonical-trait-catalog.md
  * 3. Valid SYN-* (VOCABULARY.md) & DOM-* (domains/) bindings
  * 4. >= 2 country-agnostic alleles per locus
- * 5. Valid promoter references with zero circular dependency cycles
- * 6. Valid ecotype_receptors, excluded_ecotypes, and mediabook_chapters (1..22)
- * 7. Non-empty silencing_protocol (cooling_clock, unwind_steps, receipt_requirement)
- * 8. All 6 Reference Societal Phenotype Seeds satisfy promoter, ecotype, scale & allele rules
+ * 5. Valid plate_src (/plates/plate-*.png), plate_alt, and plate_caption per locus
+ * 6. Valid promoter references with zero circular dependency cycles
+ * 7. Valid ecotype_receptors, excluded_ecotypes, and mediabook_chapters (1..22)
+ * 8. Non-empty silencing_protocol (cooling_clock, unwind_steps, receipt_requirement)
+ * 9. All >= 7 Reference Societal Phenotype Seeds satisfy promoter, ecotype, scale & allele rules
+ * 10. All active Candidate Trait Spores (expression/proposals/TRT-CAND-*.yaml) valid & unexpired
  */
 import fs from 'node:fs';
 import path from 'node:path';
 
-const root = process.argv[2] ? path.resolve(process.argv[2]) : process.cwd();
+const args = process.argv.slice(2);
+let root = process.cwd();
+let asOfStr = process.env.SYNTROPHIC_AS_OF_DATE || new Date().toISOString().slice(0, 10);
+
+for (let i = 0; i < args.length; i++) {
+  if (args[i] === '--as-of' && args[i + 1]) {
+    asOfStr = args[i + 1];
+    i++;
+  } else if (!args[i].startsWith('--')) {
+    root = path.resolve(args[i]);
+  }
+}
+
+const asOfMs = Date.parse(`${asOfStr}T00:00:00Z`);
 const errors = [];
 
 const traitsPath = path.join(root, 'expression', 'TRAITS.yaml');
@@ -24,15 +40,19 @@ if (!fs.existsSync(traitsPath)) {
   process.exit(1);
 }
 
-let data;
-try {
-  const raw = fs.readFileSync(traitsPath, 'utf8');
+function parseYamlJson(filePath) {
+  const raw = fs.readFileSync(filePath, 'utf8');
   const body = raw
     .split(/\r?\n/)
     .filter((l) => !l.trimStart().startsWith('#'))
     .join('\n')
     .trim();
-  data = JSON.parse(body);
+  return JSON.parse(body);
+}
+
+let data;
+try {
+  data = parseYamlJson(traitsPath);
 } catch (err) {
   console.error(`[EXPRESSION-PARSE] expression/TRAITS.yaml failed to parse: ${err.message}`);
   process.exit(1);
@@ -69,8 +89,8 @@ const scaleIds = new Set((data.scales || []).map((s) => s.id));
 const traits = Array.isArray(data.traits) ? data.traits : [];
 const seeds = Array.isArray(data.phenotype_seeds) ? data.phenotype_seeds : [];
 
-if (traits.length < 37) {
-  errors.push(`[EXPRESSION-COUNT] Expected >= 37 trait loci, found ${traits.length}`);
+if (traits.length < 54) {
+  errors.push(`[EXPRESSION-COUNT] Expected >= 54 trait loci, found ${traits.length}`);
 }
 
 const byId = new Map();
@@ -105,6 +125,9 @@ for (const t of traits) {
   }
   if (!Array.isArray(t.alleles) || t.alleles.length < 2) {
     errors.push(`[EXPRESSION-ALLELES] ${t.id} must declare >= 2 country-agnostic alleles`);
+  }
+  if (!/^\/plates\/plate-[a-z0-9-]+\.png$/.test(t.plate_src || '') || !t.plate_alt || !t.plate_caption) {
+    errors.push(`[EXPRESSION-PLATE-MISSING] ${t.id} must declare valid plate_src, plate_alt, and plate_caption`);
   }
   if (!Array.isArray(t.ecotype_receptors) || t.ecotype_receptors.length === 0) {
     errors.push(`[EXPRESSION-ECOTYPE] ${t.id} must declare >= 1 ecotype_receptors`);
@@ -148,7 +171,7 @@ for (let ch = 1; ch <= 22; ch++) {
   }
 }
 
-// Validate promoter references and cycle detection
+// Validate promoter references and strict cycle detection
 for (const t of traits) {
   for (const p of t.promoters || []) {
     if (!Array.isArray(p.any_of) || p.any_of.length === 0) {
@@ -156,17 +179,12 @@ for (const t of traits) {
       continue;
     }
     for (const req of p.any_of) {
-      if (!byId.has(req)) {
-        errors.push(`[EXPRESSION-PROMOTER-INVALID] ${t.id} promoter references undefined trait ${req}`);
-      }
-      if (req === t.id) {
-        errors.push(`[EXPRESSION-PROMOTER-INVALID] ${t.id} cannot promote itself`);
-      }
+      if (!byId.has(req)) errors.push(`[EXPRESSION-PROMOTER-INVALID] ${t.id} promoter references undefined trait ${req}`);
+      if (req === t.id) errors.push(`[EXPRESSION-PROMOTER-INVALID] ${t.id} cannot promote itself`);
     }
   }
 }
 
-// Detect strict promoter cycles where every alternative path leads back to a node already in stack
 const visiting = new Set();
 const visited = new Set();
 function hasCycle(id) {
@@ -177,9 +195,7 @@ function hasCycle(id) {
   if (t) {
     for (const p of t.promoters || []) {
       const validAlts = (p.any_of || []).filter((alt) => byId.has(alt));
-      if (validAlts.length > 0 && validAlts.every((alt) => hasCycle(alt))) {
-        return true;
-      }
+      if (validAlts.length > 0 && validAlts.every((alt) => hasCycle(alt))) return true;
     }
   }
   visiting.delete(id);
@@ -193,8 +209,8 @@ for (const t of traits) {
 }
 
 // Validate Reference Societal Phenotype Seeds
-if (seeds.length < 6) {
-  errors.push(`[EXPRESSION-SEED-INVALID] Expected >= 6 phenotype_seeds, found ${seeds.length}`);
+if (seeds.length < 7) {
+  errors.push(`[EXPRESSION-SEED-INVALID] Expected >= 7 phenotype_seeds, found ${seeds.length}`);
 }
 for (const seed of seeds) {
   if (!ecotypeIds.has(seed.ecotype) || !scaleIds.has(seed.scale)) {
@@ -228,11 +244,58 @@ for (const seed of seeds) {
   }
 }
 
+// Validate Candidate Trait Spores (expression/proposals/TRT-CAND-*.yaml)
+const proposalsDir = path.join(root, 'expression', 'proposals');
+let candidateCount = 0;
+if (fs.existsSync(proposalsDir)) {
+  const cFiles = fs.readdirSync(proposalsDir).filter((f) => /^TRT-CAND-.*\.yaml$/.test(f)).sort();
+  for (const cf of cFiles) {
+    candidateCount++;
+    const full = path.join(proposalsDir, cf);
+    let cand;
+    try {
+      cand = parseYamlJson(full);
+    } catch (err) {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: parse error (${err.message})`);
+      continue;
+    }
+    if (!/^TRT-CAND-\d{3}$/.test(cand.id || '') || cand.status !== 'candidate-spore') {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: invalid id or status (must be TRT-CAND-NNN / candidate-spore)`);
+    }
+    if (!cand.falsified_if || typeof cand.falsified_if !== 'string' || !cand.falsified_if.trim()) {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: missing non-empty falsified_if`);
+    }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(cand.expires_on_domain_clock || '')) {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: invalid expires_on_domain_clock`);
+    } else if (Date.parse(`${cand.expires_on_domain_clock}T00:00:00Z`) < asOfMs) {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: candidate spore expired (${cand.expires_on_domain_clock})`);
+    }
+    if (!Array.isArray(cand.alleles) || cand.alleles.length < 2) {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: must declare >= 2 alleles`);
+    }
+    const csp = cand.silencing_protocol;
+    if (!csp || !csp.cooling_clock || !Array.isArray(csp.unwind_steps) || csp.unwind_steps.length === 0 || !csp.receipt_requirement) {
+      errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: incomplete silencing_protocol`);
+    }
+    for (const g of cand.conserved_genes || []) {
+      if (!validSyn.has(g)) errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: undefined ${g}`);
+    }
+    for (const d of cand.domain_organs || []) {
+      if (!validDom.has(d)) errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: undefined ${d}`);
+    }
+    for (const p of cand.promoters || []) {
+      for (const req of p.any_of || []) {
+        if (!byId.has(req)) errors.push(`[EXPRESSION-CANDIDATE-INVALID] ${cf}: undefined promoter ${req}`);
+      }
+    }
+  }
+}
+
 if (errors.length > 0) {
   for (const err of errors) console.error(err);
   process.exit(1);
 }
 
 console.log(
-  `expression-gate PASS: ${traits.length} Expressible Trait Loci, 22/22 Mediabook chapters, and ${seeds.length} Phenotype Seeds verified.`
+  `expression-gate PASS: ${traits.length} Expressible Trait Loci, ${candidateCount} Candidate Spore(s), 22/22 Mediabook chapters, and ${seeds.length} Phenotype Seeds verified.`
 );

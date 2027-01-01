@@ -1,0 +1,46 @@
+# TEMPLATE-trait-proposal.yaml — Copy to TRT-CAND-NNN-<slug>.yaml
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers for zero-dependency parsing).
+# Do NOT submit this template file with placeholder values; copy and rename to TRT-CAND-NNN-<slug>.yaml.
+{
+  "id": "TRT-CAND-999",
+  "status": "candidate-spore",
+  "cluster": "Economy & Finance",
+  "title": "Replace With Capability Title",
+  "capability_summary": "One plain sentence stating the durable capability this trait provides.",
+  "proposed_by": "Organization, cooperative, or research team",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Specific measurable condition that disproves viability or causes harm.",
+  "precedent_citation": "Named place, named organization, dated primary source, and honest limits.",
+  "conserved_genes": ["SYN-006", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-002"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["peri-urban", "temperate-basin"],
+  "excluded_ecotypes": [],
+  "promoters": [],
+  "alleles": [
+    {
+      "id": "cand999-allele-a",
+      "name": "First Country-Agnostic Mechanism",
+      "legal_or_ecological_fit": "Context where Mechanism A fits.",
+      "precedent": "Primary precedent."
+    },
+    {
+      "id": "cand999-allele-b",
+      "name": "Second Country-Agnostic Mechanism",
+      "legal_or_ecological_fit": "Context where Mechanism B fits.",
+      "precedent": "Primary precedent."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "90-day transition window.",
+    "unwind_steps": [
+      "Settle active supplier or resident commitments cleanly.",
+      "Archive lessons learned in Open Scientific Memory."
+    ],
+    "receipt_requirement": "Signed Silencing / Compost Receipt."
+  },
+  "mediabook_chapters": [6, 8]
+}

@@ -324,6 +324,20 @@ provenance:
       fs.writeFileSync(p, hdr + '\n' + JSON.stringify(body, null, 2) + '\n');
     },
   },
+  {
+    name: 'candidate trait spore missing falsified_if in expression/proposals/',
+    gate: 'expression-gate.mjs',
+    expectedTag: '[EXPRESSION-CANDIDATE-INVALID]',
+    mutate(dir) {
+      const p = path.join(dir, 'expression/proposals/TRT-CAND-001-mycelial-biopackaging-loop.yaml');
+      const raw = fs.readFileSync(p, 'utf8');
+      const lines = raw.split(/\r?\n/);
+      const hdr = lines.filter((l) => l.trimStart().startsWith('#')).join('\n');
+      const body = JSON.parse(lines.filter((l) => !l.trimStart().startsWith('#')).join('\n'));
+      delete body.falsified_if;
+      fs.writeFileSync(p, hdr + '\n' + JSON.stringify(body, null, 2) + '\n');
+    },
+  },
 ];
 
 let failures = 0;
