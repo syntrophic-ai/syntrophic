@@ -1,0 +1,56 @@
+# TRT-CAND-005 — Microalgae Photobioreactor & Nutrient-Polishing Loops
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-005",
+  "status": "candidate-spore",
+  "cluster": "Economy & Finance",
+  "title": "Microalgae Photobioreactor & Nutrient-Polishing Loops",
+  "capability_summary": "Pair transparent solar photobioreactor loops with brewery or anaerobic-digester effluent to polish nutrients, capture biogenic carbon dioxide, and grow local protein-rich spirulina or agricultural biofertilizer.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Net electricity demand for pumping, cooling, and drying exceeds solar output across >=2 seasonal cycles or food-grade cultures fail routine toxin and heavy-metal assays",
+  "precedent_citation": "French peasant spirulina farms (Federation des Spiruliniers de France) and experimental urban photobioreactor facades; honest limits include strict food-safety separation from wastewater feedstocks and pump-power overhead.",
+  "conserved_genes": ["SYN-006", "SYN-007", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-002", "DOM-INT-003"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["dense-urban", "peri-urban", "brittle-dryland", "harsh-frontier-sanctuary", "island-archipelago"],
+  "excluded_ecotypes": ["visiting-cohort"],
+  "promoters": [
+    {
+      "any_of": ["TRT-FIN-005", "TRT-BLT-010"],
+      "reason": "Microalgae loops only net positive when fed verified waste heat, light, or clean food-grade residual streams."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand005-greenhouse-spirulina",
+      "name": "Greenhouse Shallow-Raceway Food-Grade Spirulina Co-op",
+      "legal_or_ecological_fit": "Small farms using potable water and solar drying to produce local protein micronutrients.",
+      "precedent": "Smallholder spirulina farmer cooperatives across southern France and West Africa."
+    },
+    {
+      "id": "cand005-effluent-biofert-loop",
+      "name": "Closed Non-Food Nutrient-Polishing Biofertilizer Loop",
+      "legal_or_ecological_fit": "District workshops polishing digestate solely for ornamental or non-food soil amendments.",
+      "precedent": "Pilot municipal biogas-to-algae nutrient recovery loops."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "60-day culture drawdown and lab clearance window.",
+    "unwind_steps": [
+      "Verify benign algae species before composting spent biomass away from open waterways.",
+      "Clean and transfer glass/polycarbonate tubing, air pumps, and sensors to educational lab commons."
+    ],
+    "receipt_requirement": "Signed Culture Disposal & Energy-Balance Ledger."
+  },
+  "mediabook_chapters": [6, 8, 16]
+}

@@ -1,0 +1,56 @@
+# TRT-CAND-002 — Atmospheric Fog & Dew Water Catchment Nets
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-002",
+  "status": "candidate-spore",
+  "cluster": "Land & Ecology",
+  "title": "Atmospheric Fog & Dew Water Catchment Nets",
+  "capability_summary": "Intercept windborne coastal fog and radiative night dew with passive tensioned mesh collectors and stainless troughs to supplement cistern storage in hyper-arid Hope Sanctuaries and mountain ridges.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Annual potable yield falls below 1.5 L/m2/day across >=2 fog-season sites or UV-degraded mesh shedding contaminates cistern runoff above local drinking guidelines",
+  "precedent_citation": "Chungungo and Atacama Atrapanieblas fog collectors (Chile, 1980s–present) and Moroccan Mount Boutmezguida CloudFisher installations; honest limits include strict wind-corridor siting, bird-collision spacing, and polymer mesh aging.",
+  "conserved_genes": ["SYN-006", "SYN-013", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-002", "DOM-DEV-004"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["brittle-dryland", "island-archipelago", "harsh-frontier-sanctuary", "marine-coastal"],
+  "excluded_ecotypes": ["dense-urban", "humid-forest"],
+  "promoters": [
+    {
+      "any_of": ["TRT-ECO-005", "TRT-BLT-006"],
+      "reason": "Fog collectors only augment water security when coupled to shaded masonry cisterns and seasonal drawdown budgets."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand002-atrapanieblas-array",
+      "name": "Tensioned Ridge-Line Mesh Array (Atrapanieblas)",
+      "legal_or_ecological_fit": "Arid coastal highlands and fog-belt plateaus lacking reliable groundwater recharge.",
+      "precedent": "Atacama community fog-collector networks & Dar Si Hmad CloudFisher arrays."
+    },
+    {
+      "id": "cand002-radiative-dew-roof",
+      "name": "Passive Radiative Dew-Condensing Foil Roof",
+      "legal_or_ecological_fit": "Remote micro-shelters and low-wind desert stations capturing pre-dawn condensation.",
+      "precedent": "OPUR radiative-cooling dew condenser field prototypes."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "60-day dry-season decommissioning aligned with backup cistern reserves.",
+    "unwind_steps": [
+      "Release guy-wires safely and remove all synthetic mesh before UV embrittlement.",
+      "Recycle aluminum/steel frames locally and log full seasonal yield-per-square-meter records."
+    ],
+    "receipt_requirement": "Signed Water-Yield Log & Zero-Debris Ridge Cleanup Receipt."
+  },
+  "mediabook_chapters": [4, 15, 20]
+}

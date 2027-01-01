@@ -1,0 +1,56 @@
+# TRT-CAND-007 — Open Bioregional Seed-Dispersal Reforestation Robotics
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-007",
+  "status": "candidate-spore",
+  "cluster": "Land & Ecology",
+  "title": "Open Bioregional Seed-Dispersal Reforestation Robotics",
+  "capability_summary": "Combine hand-collected local native seed pods with open flight-plan aerial surveys and steep-slope broadcast seeding to restore burned or inaccessible cliffs after ground-truth soil surveys.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Two-year sapling survival rate fails to outperform manual dibble planting on accessible ground or broadcast mixes introduce non-native invasive species across >=2 restoration sites",
+  "precedent_citation": "Post-wildfire aerial seed-pod reforestation pilots in North America, Australia, and the Mediterranean; honest limits include low survival without nurse-soil moisture, aviation compliance, and wildlife disturbance controls.",
+  "conserved_genes": ["SYN-009", "SYN-016", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-004", "DOM-INT-003"],
+  "min_scale": "scale-2",
+  "ecotype_receptors": ["brittle-dryland", "cold-alpine", "harsh-frontier-sanctuary", "humid-forest", "temperate-basin"],
+  "excluded_ecotypes": ["dense-urban", "visiting-cohort"],
+  "promoters": [
+    {
+      "any_of": ["TRT-ECO-008", "TRT-ECO-012"],
+      "reason": "Automated broadcast seeding must draw strictly from vetted bioregional native seed banks."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand007-slope-seed-pods",
+      "name": "Cliffs & Post-Fire Native Clay Seed-Pod Broadcast",
+      "legal_or_ecological_fit": "Steep, hazardous burned slopes where hand planting poses high injury risk.",
+      "precedent": "Post-wildfire restoration NGOs combining multispectral moisture maps with native seed balls."
+    },
+    {
+      "id": "cand007-mapping-only",
+      "name": "Survey-Only Canopy & Erosion Monitoring Flights",
+      "legal_or_ecological_fit": "Community forestry crews mapping survival pockets while planting entirely by hand.",
+      "precedent": "Open-drone canopy inventory protocols paired with local youth planting guilds."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "One post-rain germination audit cycle (180 days).",
+    "unwind_steps": [
+      "Publish honest two-year sapling survival percentages including failed plots.",
+      "Archive open flight/soil maps into community forestry memory and inspect for unintended exotic sprouts."
+    ],
+    "receipt_requirement": "Signed Survival-Audit & Native-Species Verification Receipt."
+  },
+  "mediabook_chapters": [18, 20]
+}

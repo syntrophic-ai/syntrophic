@@ -1,0 +1,56 @@
+# TRT-CAND-008 — Portable Run-of-Stream Micro-Hydro Pelton Turbines
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-008",
+  "status": "candidate-spore",
+  "cluster": "Built Environment",
+  "title": "Portable Run-of-Stream Micro-Hydro Pelton Turbines",
+  "capability_summary": "Tap high-head mountain snowmelt and island stream drops with compact, fish-safe diversion micro-turbines delivering steady 24-hour baseload power alongside rooftop solar and batteries.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Dry-season intake diversions reduce minimum environmental instream flows below ecological fish-passage floors or fail to withstand peak flood scour across >=2 mountain streams",
+  "precedent_citation": "Nepali village micro-hydro programs (AEPC, thousands of rural sites) and Andean community Pelton turbines; honest limits include strict water-rights permitting, silt wear on nozzles, and winter icing protection.",
+  "conserved_genes": ["SYN-006", "SYN-016", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-002", "DOM-DEV-004"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["cold-alpine", "island-archipelago", "humid-forest", "temperate-basin", "harsh-frontier-sanctuary"],
+  "excluded_ecotypes": ["dense-urban", "brittle-dryland"],
+  "promoters": [
+    {
+      "any_of": ["TRT-GOV-004", "TRT-BLT-005"],
+      "reason": "Stream diversions require enforceable minimum instream-flow governance and hybrid battery load balancing."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand008-alpine-pelton",
+      "name": "High-Head Bypass Pelton Micro-Hydro Station",
+      "legal_or_ecological_fit": "Steep alpine and volcanic-island ravines offering reliable head with tiny flow volumes.",
+      "precedent": "Himalayan and Andean community micro-hydro cooperative utilities."
+    },
+    {
+      "id": "cand008-acequia-wheel",
+      "name": "Low-Head Irrigation-Canal Archimedes / Waterwheel Drop",
+      "legal_or_ecological_fit": "Existing gravity irrigation canals capturing surplus drop without damming wild rivers.",
+      "precedent": "European canal-weir micro-turbine retrofits."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "90-day seasonal low-flow removal window.",
+    "unwind_steps": [
+      "Close bypass intake gate, remove screened penstock piping, and restore full natural streambed cobbles.",
+      "Service and store generator/runner for redeployment or spare-parts transfer."
+    ],
+    "receipt_requirement": "Signed Instream-Flow Restoration & Hardware Transfer Receipt."
+  },
+  "mediabook_chapters": [5, 20]
+}

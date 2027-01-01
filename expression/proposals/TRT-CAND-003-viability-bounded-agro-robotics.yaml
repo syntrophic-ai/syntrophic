@@ -1,0 +1,56 @@
+# TRT-CAND-003 — Viability-Bounded Agro-Weeding & Micro-Tending Robotics
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-003",
+  "status": "candidate-spore",
+  "cluster": "Built Environment",
+  "title": "Viability-Bounded Agro-Weeding & Micro-Tending Robotics",
+  "capability_summary": "Deploy lightweight, solar-charged, open-repair field carts that perform mechanical inter-row weeding and soil sensing under strict soil-compaction, wildlife-stop, and human-override bounds.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Solar field carts cause measurable soil compaction (>10% bulk-density rise), fail >=100% emergency stop tests around animals or children, or lock farmers into proprietary cloud subscriptions",
+  "precedent_citation": "Open-source FarmBot educational beds, FarmDroid solar seeding/weeding prototypes, and L'Atelier Paysan modular electric tool carriers; honest limits include rocky terrain wear, spare-part repairability, and battery lifecycle footprint.",
+  "conserved_genes": ["SYN-009", "SYN-016", "SYN-017", "SYN-023"],
+  "domain_organs": ["DOM-INT-001", "DOM-INT-003", "DOM-DEV-002"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["peri-urban", "temperate-basin", "suburban-sprawl-retrofit", "brittle-dryland", "harsh-frontier-sanctuary"],
+  "excluded_ecotypes": ["visiting-cohort"],
+  "promoters": [
+    {
+      "any_of": ["TRT-BLT-008", "TRT-FIN-010"],
+      "reason": "Autonomous farm hardware must stay strictly open-repair and subject to viability-bounded local oversight."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand003-solar-weeder-cart",
+      "name": "Open-Chassis Solar Inter-Row Mechanical Weeder",
+      "legal_or_ecological_fit": "Diversified market gardens reducing herbicide use and repetitive stoop labor.",
+      "precedent": "Open-hardware solar field robots tested across European cooperative vegetable farms."
+    },
+    {
+      "id": "cand003-teleop-tool-carrier",
+      "name": "Local-Link Human-Supervised Electric Tool Carrier",
+      "legal_or_ecological_fit": "Steep terraces and small orchards needing quiet electric hauling with zero cloud lock-in.",
+      "precedent": "Cooperative electric micro-tractor retrofit kits."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "30-day harvest-row transition and battery discharge check.",
+    "unwind_steps": [
+      "Lock autonomous drive actuators and archive full sensor/failure logs locally.",
+      "Repurpose motors, lithium-iron-phosphate cells, and aluminum extrusions through the regional tool library."
+    ],
+    "receipt_requirement": "Signed Soil-Compaction Comparison & Open-Hardware Salvage Receipt."
+  },
+  "mediabook_chapters": [5, 18]
+}

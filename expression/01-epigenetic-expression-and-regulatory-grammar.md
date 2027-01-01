@@ -30,7 +30,7 @@ This specification defines the structural rules governing how independent societ
 
 4. **Biophysical Ecotype Receptors & Developmental Scale Clocks (`SYN-012`):**
    Every locus declares compatible `ecotype_receptors`, optional `excluded_ecotypes`, and `min_scale` (`scale-1`, `scale-2`, `scale-3`).
-   - Standard ecotypes: `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, and `visiting-cohort`.
+   - Standard ecotypes (11 total): `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`, `marine-coastal`, `cold-alpine`, `island-archipelago`, `suburban-sprawl-retrofit`, and `harsh-frontier-sanctuary`.
    - Misapplying a trait to an excluded ecotype (for example, expressing high-density *Holistic Management* planned grazing inside a `dense-urban` block or a non-brittle `humid-forest` floor) raises an epistatic compatibility alert.
    - Under Scale-Matched Embryogenesis, a `scale-1` pioneer micro-nucleus expressing more than two `scale-3` federated traits receives a premature-complexity warning.
 

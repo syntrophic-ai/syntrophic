@@ -89,8 +89,11 @@ const scaleIds = new Set((data.scales || []).map((s) => s.id));
 const traits = Array.isArray(data.traits) ? data.traits : [];
 const seeds = Array.isArray(data.phenotype_seeds) ? data.phenotype_seeds : [];
 
-if (traits.length < 54) {
-  errors.push(`[EXPRESSION-COUNT] Expected >= 54 trait loci, found ${traits.length}`);
+if (traits.length < 72) {
+  errors.push(`[EXPRESSION-COUNT] Expected >= 72 trait loci, found ${traits.length}`);
+}
+if (ecotypeIds.size < 11) {
+  errors.push(`[EXPRESSION-ECOTYPE-COUNT] Expected >= 11 ecotypes, found ${ecotypeIds.size}`);
 }
 
 const BANNED_NON_ISOMETRIC_PLATES = new Set([
@@ -236,8 +239,8 @@ for (const t of traits) {
 }
 
 // Validate Reference Societal Phenotype Seeds
-if (seeds.length < 7) {
-  errors.push(`[EXPRESSION-SEED-INVALID] Expected >= 7 phenotype_seeds, found ${seeds.length}`);
+if (seeds.length < 11) {
+  errors.push(`[EXPRESSION-SEED-INVALID] Expected >= 11 phenotype_seeds, found ${seeds.length}`);
 }
 for (const seed of seeds) {
   if (!ecotypeIds.has(seed.ecotype) || !scaleIds.has(seed.scale)) {

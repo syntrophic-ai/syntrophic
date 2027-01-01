@@ -1,0 +1,56 @@
+# TRT-CAND-006 — Acoustic Earthbag & Rammed-Shell Windbreak Domes
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-006",
+  "status": "candidate-spore",
+  "cluster": "Built Environment",
+  "title": "Acoustic Earthbag & Rammed-Shell Windbreak Domes",
+  "capability_summary": "Raise wind-deflecting, high-thermal-mass emergency shelters and Hope Sanctuary outposts using local excavated subsoil packed in natural-fiber or stabilized earth tubes plastered with breathable lime.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Shelters fail licensed local seismic/wind structural inspection, trap chronic interior condensation leading to mold, or depend on unrecyclable synthetic bags exposed to UV breakdown",
+  "precedent_citation": "Cal-Earth SuperAdobe vaults and Nepal earthquake-resilient earthbag community buildings; honest limits include seismic engineering review, waterproofing eaves, and heavy manual compaction labor.",
+  "conserved_genes": ["SYN-008", "SYN-016", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-002", "DOM-DEV-005"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["brittle-dryland", "harsh-frontier-sanctuary", "cold-alpine", "island-archipelago"],
+  "excluded_ecotypes": ["dense-urban"],
+  "promoters": [
+    {
+      "any_of": ["TRT-BLT-009", "TRT-GOV-008"],
+      "reason": "Alternative earthen vault structures require licensed material testing and clear emergency safety compliance."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand006-natural-fiber-earthbag",
+      "name": "Lime-Plastered Hemp/Jute-Sack Thermal Vault",
+      "legal_or_ecological_fit": "Arid outposts seeking biodegradable bag liners with thick breathable lime plaster.",
+      "precedent": "Experimental lime-stabilized earthen shelters adapted from Cal-Earth geometry."
+    },
+    {
+      "id": "cand006-windbreak-berm",
+      "name": "Earthen Windbreak Arc Sheltering Passive Garden Beds",
+      "legal_or_ecological_fit": "Non-habitable microclimate walls protecting young trees from fierce salt or steppe winds.",
+      "precedent": "Dryland stone-and-earth crescent windbreaks."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "90-day structural deconstruction and soil-grade restoration window.",
+    "unwind_steps": [
+      "Strip and properly dispose of any non-biodegradable reinforcement mesh or steel ties.",
+      "Re-grade unstabilized clean subsoil cleanly back into site contours and seed native groundcover."
+    ],
+    "receipt_requirement": "Signed Site-Regrade & Structural Safety Receipt."
+  },
+  "mediabook_chapters": [4, 14]
+}

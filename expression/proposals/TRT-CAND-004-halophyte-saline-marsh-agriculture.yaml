@@ -1,0 +1,56 @@
+# TRT-CAND-004 — Halophyte & Saline-Marsh Regenerative Agriculture
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
+# provenance:
+#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 4-living-signal
+#   last-reviewed: 2027-01-01
+{
+  "id": "TRT-CAND-004",
+  "status": "candidate-spore",
+  "cluster": "Land & Ecology",
+  "title": "Halophyte & Saline-Marsh Regenerative Agriculture",
+  "capability_summary": "Cultivate salt-tolerant native plants (such as Salicornia, sea fennel, and coastal fodder grasses) on salinized soils and brackish tidal flats without depleting scarce freshwater aquifers.",
+  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "created_on": "2027-01-01",
+  "expires_on_domain_clock": "2027-12-31",
+  "corroborations_count": 1,
+  "corroborations_required": 3,
+  "falsified_if": "Brackish irrigation channels migrate salt plumes into adjacent freshwater wells or displace native nesting marsh species across >=2 coastal pilots",
+  "precedent_citation": "Texel saline-agriculture test plots (Netherlands) and arid coastal Salicornia seawater-farming trials; honest limits include narrow culinary markets, mineral accumulation monitoring, and strict groundwater containment.",
+  "conserved_genes": ["SYN-006", "SYN-016", "SYN-023", "SYN-025"],
+  "domain_organs": ["DOM-DEV-004", "DOM-INT-003"],
+  "min_scale": "scale-1",
+  "ecotype_receptors": ["marine-coastal", "island-archipelago", "brittle-dryland", "harsh-frontier-sanctuary"],
+  "excluded_ecotypes": ["cold-alpine", "dense-urban"],
+  "promoters": [
+    {
+      "any_of": ["TRT-ECO-007", "TRT-HUM-006"],
+      "reason": "Saline cultivation requires continuous aquifer conductivity monitoring to protect adjacent freshwater lenses."
+    }
+  ],
+  "alleles": [
+    {
+      "id": "cand004-salicornia-bed",
+      "name": "Brackish Tidal-Edge Salicornia & Sea-Vegetable Plots",
+      "legal_or_ecological_fit": "Estuary farms adapting to rising salinity on formerly fresh coastal pasture.",
+      "precedent": "Dutch Wadden-island saline crop trials & coastal culinary co-ops."
+    },
+    {
+      "id": "cand004-dryland-halophyte-fodder",
+      "name": "Saltbush Fodder & Soil-Stabilization Strips",
+      "legal_or_ecological_fit": "Salinized inland desert margins restoring ground cover and seasonal browse.",
+      "precedent": "Australian and Mediterranean Atriplex saltbush grazing strips."
+    }
+  ],
+  "silencing_protocol": {
+    "cooling_clock": "One full tidal and seasonal salinity cycle (180 days).",
+    "unwind_steps": [
+      "Close brackish intake sluices and flush test beds only where natural outflow matches ambient salinity.",
+      "Restore disturbed bunds to native marsh elevations and publish soil-conductivity records."
+    ],
+    "receipt_requirement": "Signed Aquifer Salinity Baseline & Restoration Receipt."
+  },
+  "mediabook_chapters": [6, 15, 20]
+}

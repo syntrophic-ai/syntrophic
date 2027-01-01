@@ -6,7 +6,7 @@
 #   pace-layer: 3-ecosystem
 #   last-reviewed: 2026-12-29
 
-schema_version: "2.3.0"
+schema_version: "2.4.0"
 last_reviewed: "2027-01-01"
 next_disturbance_audit: "2027-06-20"
 disturbance_audit_cadence_days: 183
@@ -15,7 +15,7 @@ stewardship_stage: "stage-1-founding-stewardship"
 nucleus:
   id: "syntrophic"
   repo: "syntrophic-ai/syntrophic"
-  commitment: "Hold the Three-Ring Antifragile Monograph & Genetic Expression Toolkit: conserved 28-gene Genome (01-05, <7,500 words), six Formal Domain Organs (domains/*), 54 Expressible Societal Trait Loci + open Horizontal-Growth candidate queue (expression/), and bonded Ring-3 Frontier Spores (living/experiments/*)."
+  commitment: "Hold the Three-Ring Antifragile Monograph & Genetic Expression Toolkit: conserved 28-gene Genome (01-05, <7,500 words), six Formal Domain Organs (domains/*), 72 Expressible Societal Trait Loci across 11 ecotypes + 8 frontier Candidate Spores (expression/), and bonded Ring-3 Frontier Spores (living/experiments/*)."
   claim_status: "proposal"
   operational_status: "specified"
   license: "CC-BY-SA-4.0"
@@ -27,8 +27,8 @@ genetic_toolkit:
   catalog_file: "expression/TRAITS.yaml"
   candidate_proposals_path: "expression/proposals"
   public_workbench: "https://syntrophic.ai/library/toolkit"
-  locus_count: 54
-  commitment: "Specify 54 expressible regenerative trait loci (TRT-*), 7 bioregional ecotypes (including marine-coastal), country-agnostic alleles, regulatory promoters, epistatic warnings, controlled silencing unwind protocols, and an open TRT-CAND-* horizontal-growth queue linking Mediabook chapters and Library empirical dossiers to Conserved Genome invariants."
+  locus_count: 72
+  commitment: "Specify 72 expressible regenerative trait loci (TRT-*), 11 bioregional ecotypes (including cold-alpine, island-archipelago, suburban-sprawl-retrofit, and harsh-frontier-sanctuary), 189 country-agnostic alleles, regulatory promoters, controlled silencing unwinds, and 8 active TRT-CAND-* frontier spores prefixed by the Hope Sanctuaries & mutualistic development preface."
   claim_status: "proposal"
   operational_status: "specified"
 
@@ -98,7 +98,7 @@ domain_pillars:
 incubators_and_front_doors:
   - id: "research-lab-web"
     repo: "syntrophic.ai"
-    commitment: "Public Research Lab interface hosting the 236-concept Research Library, 54 expressible Practice Domains and Genetic Expression Toolkit (/library/toolkit), 22-chapter Digital Mediabook, and collaboration tracks."
+    commitment: "Public Research Lab interface hosting the 236-concept Research Library, 72 expressible Practice Domains and Genetic Expression Toolkit (/library/toolkit), 22-chapter Digital Mediabook, and collaboration tracks."
     claim_status: "proposal"
     operational_status: "observed-operation"
   - id: "org-profile"

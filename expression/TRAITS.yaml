@@ -1,13 +1,13 @@
-# TRAITS.yaml — Canonical Genetic Expression Toolkit Registry (54 Expressible Trait Loci)
+# TRAITS.yaml — Canonical Genetic Expression Toolkit Registry (72 Expressible Trait Loci)
 # Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers for zero-dependency parsing).
 # provenance:
-#   source: Epigenetic Expression Layer & Open Horizontal-Growth Protocol (living/decisions/0007, 0008)
+#   source: Epigenetic Expression Layer, Hope Sanctuaries Preface & Full-Spectrum Pool (living/decisions/0007, 0008, 0009)
 #   claim-status: proposal
 #   operational-status: specified
 #   pace-layer: 3-ecosystem
 #   last-reviewed: 2027-01-01
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "last_reviewed": "2027-01-01",
   "conserved_genome_range": "SYN-001..SYN-028",
   "expression_states": [
@@ -59,6 +59,26 @@
       "id": "marine-coastal",
       "label": "Marine & Coastal Shoreline",
       "summary": "Estuaries, tidal wetlands, mangrove margins, rocky coves, kelp bays, and harbor settlements."
+    },
+    {
+      "id": "cold-alpine",
+      "label": "Cold, Boreal & High-Altitude Alpine",
+      "summary": "Snowbound valleys, short growing seasons, boreal forests, high-altitude plateaus, and freeze-thaw masonry settlements."
+    },
+    {
+      "id": "island-archipelago",
+      "label": "Island, Atoll & Archipelagic Basin",
+      "summary": "Volcanic islands, coral atolls, fragile freshwater lenses, wind-freight harbors, and maritime commons."
+    },
+    {
+      "id": "suburban-sprawl-retrofit",
+      "label": "Suburban Sprawl & Brownfield Retrofit",
+      "summary": "Car-dependent commercial corridors, dead parking lots, monoculture lawns, and post-industrial warehouses converting to living commons."
+    },
+    {
+      "id": "harsh-frontier-sanctuary",
+      "label": "Harsh-Frontier Hope Sanctuary",
+      "summary": "Remote, wind-scoured, hyper-arid, frozen, or degraded frontier outposts turning austerity into living schools of visible choice and cosmolocal return."
     }
   ],
   "scales": [
@@ -104,7 +124,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -124,6 +148,18 @@
           "name": "Bioregional Statutory Vector Report",
           "legal_or_ecological_fit": "Municipal trusts, cooperatives, and district federations reporting across public basins.",
           "precedent": "New Zealand Living Standards Framework & Bhutan Gross National Happiness multi-domain reporting (adapted without composite score collapse)."
+        },
+        {
+          "id": "gov001-pioneer-chalkboard",
+          "name": "Zero-Capex Pioneer Wall-Ledger & Monthly Balance Walk",
+          "legal_or_ecological_fit": "Early Scale-1 households and remote outposts tracking all six capitals with paper books before software.",
+          "precedent": "Community stewardship books and open monthly public-wall accounting."
+        },
+        {
+          "id": "gov001-waqf-endowment-scorecard",
+          "name": "Endowment & Customary Commons Annual Report",
+          "legal_or_ecological_fit": "Multi-generational foundations and customary lands reporting soil, care, and upkeep alongside cash.",
+          "precedent": "Publicly audited purpose-foundation and customary-trust annual stewardship statements."
         }
       ],
       "silencing_protocol": {
@@ -170,7 +206,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -242,7 +282,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -262,6 +306,12 @@
           "name": "Rotating Independent Appeal Tribunal",
           "legal_or_ecological_fit": "Federated districts requiring impartial appeal separate from executive operators.",
           "precedent": "Ostrom polycentric conflict-resolution arenas with transparent statutory exit."
+        },
+        {
+          "id": "gov003-elder-council",
+          "name": "Customary Elder & Intergenerational Listening Circle",
+          "legal_or_ecological_fit": "Rural, island, and Indigenous-partnered communities rooted in long-standing restorative custom.",
+          "precedent": "Traditional community peacemaking circles operating alongside statutory appeal rights."
         }
       ],
       "silencing_protocol": {
@@ -306,7 +356,11 @@
         "brittle-dryland",
         "temperate-basin",
         "peri-urban",
-        "humid-forest"
+        "humid-forest",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -333,6 +387,18 @@
           "name": "Metered Aquifer Recharge Budget Board",
           "legal_or_ecological_fit": "Semi-arid valleys and urban-rural basins facing groundwater drawdown.",
           "precedent": "Polycentric groundwater compacts capping extraction below measured seasonal recharge."
+        },
+        {
+          "id": "gov004-island-lens-compact",
+          "name": "Atoll Freshwater-Lens Drawdown Compact",
+          "legal_or_ecological_fit": "Small islands allocating brackish-sensitive rain and shallow lens pumping by salinity readings.",
+          "precedent": "Pacific island village water-committee salinity compacts."
+        },
+        {
+          "id": "gov004-alpine-melt-court",
+          "name": "Alpine Snowmelt & Glacial-Canal Allocation Guild",
+          "legal_or_ecological_fit": "High-mountain valleys sharing brief summer meltwater turns across terraced pastures.",
+          "precedent": "Swiss Valais bisses & Andean highland irrigation turns."
         }
       ],
       "silencing_protocol": {
@@ -379,7 +445,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -449,7 +519,10 @@
         "visiting-cohort",
         "peri-urban",
         "dense-urban",
-        "marine-coastal"
+        "marine-coastal",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -523,7 +596,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -543,6 +620,12 @@
           "name": "Bioregional Ceiling & Social Floor Portrait",
           "legal_or_ecological_fit": "City networks tracking imported footprints alongside local household vitality.",
           "precedent": "Amsterdam City Portrait (Doughnut Economics Action Lab, 2020) adapted with non-aggregable vectors."
+        },
+        {
+          "id": "fin001-household-energy-budget",
+          "name": "Zero-Capex Household Water-Kilowatt-Compost Log",
+          "legal_or_ecological_fit": "Informal settlements and pioneer micro-nuclei measuring physical flows using simple meters and buckets.",
+          "precedent": "Community resource-literacy diaries across off-grid homesteads."
         }
       ],
       "silencing_protocol": {
@@ -588,7 +671,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -608,6 +695,18 @@
           "name": "Multi-Stakeholder Solidarity Cooperative",
           "legal_or_ecological_fit": "Utilities, food hubs, and care services balancing worker, user, and steward seats.",
           "precedent": "Quebec solidarity cooperatives & Italian social cooperatives."
+        },
+        {
+          "id": "fin002-informal-artisan-guild",
+          "name": "Informal Micro-Enterprise & Artisan Shared-Bench Co-op",
+          "legal_or_ecological_fit": "Low-income towns pooling rent, tools, and bulk supply orders before formal incorporation.",
+          "precedent": "Urban informal craft and repair-market associations across Latin America and Africa."
+        },
+        {
+          "id": "fin002-platform-worker-coop",
+          "name": "Digital Platform-Owned Worker & Care Cooperative",
+          "legal_or_ecological_fit": "Delivery riders, caregivers, and translators replacing extractive apps with member-owned dispatch.",
+          "precedent": "CoopCycle bicycle-logistics federation & Up & Go home-care worker cooperative."
         }
       ],
       "silencing_protocol": {
@@ -651,7 +750,11 @@
         "peri-urban",
         "temperate-basin",
         "brittle-dryland",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -682,6 +785,12 @@
           "name": "Second-Degree Cooperative Clearing Pool",
           "legal_or_ecological_fit": "Federated cooperatives sharing treasury liquidity under banking counsel.",
           "precedent": "Swiss WIR Bank complementary clearing architecture."
+        },
+        {
+          "id": "fin003-time-bank-zero-cash",
+          "name": "Zero-Cash Neighborhood Time-Bank & Care Ledger",
+          "legal_or_ecological_fit": "Cash-poor towns, elders, and visiting cohorts trading repairs, tutoring, and meals hour-for-hour.",
+          "precedent": "Community time banks (Cahn model) operating across thousands of towns globally."
         }
       ],
       "silencing_protocol": {
@@ -727,7 +836,11 @@
         "temperate-basin",
         "brittle-dryland",
         "humid-forest",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -800,7 +913,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -866,7 +983,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -936,7 +1057,9 @@
       "ecotype_receptors": [
         "dense-urban",
         "peri-urban",
-        "temperate-basin"
+        "temperate-basin",
+        "cold-alpine",
+        "suburban-sprawl-retrofit"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -1018,7 +1141,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1047,6 +1174,12 @@
           "name": "4-Tier Statutory Waterfall & FIFO Redemption Pool",
           "legal_or_ecological_fit": "Mature housing, craft, hospitality, or agroforestry enterprises with multi-party equity.",
           "precedent": "Conserved fixed-supply Stewardship Reserve Pool (DOM-FIN-004) with capped annual FIFO exit."
+        },
+        {
+          "id": "fin008-sweat-and-tool-buyin",
+          "name": "Sweat-Equity & Shared-Asset Pioneer Ladder",
+          "legal_or_ecological_fit": "Bootstrapped projects building initial Stewardship Root value through documented craft hours and tools.",
+          "precedent": "Cooperative housing sweat-equity construction charters with capped fair buyout formulas."
         }
       ],
       "silencing_protocol": {
@@ -1088,7 +1221,10 @@
         "humid-forest",
         "temperate-basin",
         "peri-urban",
-        "brittle-dryland"
+        "brittle-dryland",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "dense-urban"
@@ -1111,6 +1247,12 @@
           "name": "Dryland Alley-Cropping & Biomass Hedges",
           "legal_or_ecological_fit": "Semi-arid and Mediterranean parcels pairing olive/carob/fig canopy with drought-tolerant prune rows.",
           "precedent": "Iberian and semi-arid syntropic agroforestry pilot orchards coupled to contour water capture."
+        },
+        {
+          "id": "eco001-dryland-oasis-strata",
+          "name": "Arid Date-Palm, Citrus & Understory Oasis Guild",
+          "legal_or_ecological_fit": "Desert oases stacking tall sun-loving palms above fruit trees and shaded annual vegetables.",
+          "precedent": "North African and Middle Eastern multi-story traditional oasis polycultures."
         }
       ],
       "silencing_protocol": {
@@ -1154,7 +1296,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1175,6 +1321,12 @@
           "name": "Micro-Climate Courtyard & Edible Guild",
           "legal_or_ecological_fit": "Small residential lots and peri-urban edges maximizing shade and greywater reuse.",
           "precedent": "Urban household greywater-mulch basin guilds."
+        },
+        {
+          "id": "eco002-suburban-lawn-conversion",
+          "name": "Suburban Turf-to-Food-Forest & Rain-Garden Retrofit",
+          "legal_or_ecological_fit": "Monoculture yards and strip-mall setbacks converted into sheet-mulched edible swales.",
+          "precedent": "Municipal lawn-replacement rebate programs and neighborhood edible-street guilds."
         }
       ],
       "silencing_protocol": {
@@ -1214,7 +1366,8 @@
       "min_scale": "scale-1",
       "ecotype_receptors": [
         "brittle-dryland",
-        "temperate-basin"
+        "temperate-basin",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "dense-urban",
@@ -1290,7 +1443,11 @@
         "humid-forest",
         "temperate-basin",
         "peri-urban",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -1361,7 +1518,8 @@
       "min_scale": "scale-1",
       "ecotype_receptors": [
         "brittle-dryland",
-        "peri-urban"
+        "peri-urban",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "humid-forest",
@@ -1385,6 +1543,12 @@
           "name": "Gabion Check-Dams, Rock Terraces & Sand Dams",
           "legal_or_ecological_fit": "Seasonal arroyos and degraded rocky basins rebuilding alluvial groundwater lenses.",
           "precedent": "Al-Baydha dryland watershed terraces & Kenyan seasonal sand-dam cooperatives."
+        },
+        {
+          "id": "eco005-sand-dam-weir",
+          "name": "Masonry Sand-Dam Subsurface Aquifer Trap",
+          "legal_or_ecological_fit": "Seasonal sandy dryland riverbeds holding clean, evaporation-shielded water behind stepped walls.",
+          "precedent": "Utooni / Excellent Development community sand-dam networks across East Africa."
         }
       ],
       "silencing_protocol": {
@@ -1429,7 +1593,11 @@
         "humid-forest",
         "temperate-basin",
         "peri-urban",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "dense-urban",
@@ -1505,7 +1673,11 @@
         "humid-forest",
         "temperate-basin",
         "dense-urban",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1534,6 +1706,12 @@
           "name": "Transparent Conservation & Upkeep Fee Pool",
           "legal_or_ecological_fit": "Bioregional gateways funding trail, reef, and aquifer maintenance from visitor arrivals.",
           "precedent": "Bhutan Sustainable Development Fee adapted with open local ledger visibility."
+        },
+        {
+          "id": "cul001-pilgrim-work-stay",
+          "name": "Reciprocal Learning-Stay & Sanctuary Stewardship Pass",
+          "legal_or_ecological_fit": "Remote Hope Sanctuaries trading modest lodging for documented maintenance, science, or planting hours.",
+          "precedent": "WWOOF-lineage ecological education exchanges & monastic hospitality traditions."
         }
       ],
       "silencing_protocol": {
@@ -1576,7 +1754,11 @@
         "peri-urban",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1650,7 +1832,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1716,7 +1902,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1783,7 +1973,11 @@
         "temperate-basin",
         "brittle-dryland",
         "humid-forest",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -1860,7 +2054,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -1932,7 +2130,8 @@
         "dense-urban",
         "peri-urban",
         "temperate-basin",
-        "brittle-dryland"
+        "brittle-dryland",
+        "suburban-sprawl-retrofit"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -2001,7 +2200,10 @@
       "ecotype_receptors": [
         "dense-urban",
         "peri-urban",
-        "temperate-basin"
+        "temperate-basin",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -2077,7 +2279,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2097,6 +2303,12 @@
           "name": "Ambient District Heating / Cooling Loop",
           "legal_or_ecological_fit": "Clustered blocks coupling heat pumps, waste data-center heat, and geothermal bores.",
           "precedent": "Nordic & German fifth-generation ambient thermal networks."
+        },
+        {
+          "id": "blt005-geothermal-district-loop",
+          "name": "Shallow Ground-Source & Volcanic Geothermal Loop",
+          "legal_or_ecological_fit": "Cold-alpine and volcanic-island districts sharing steady subsurface heat year-round.",
+          "precedent": "Icelandic municipal geothermal heating cooperatives & ambient ground-loop blocks."
         }
       ],
       "silencing_protocol": {
@@ -2140,7 +2352,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2161,6 +2377,12 @@
           "name": "Municipal Sponge Streets & Retention Plazas",
           "legal_or_ecological_fit": "Flood-prone urban districts turning stormwater peaks into aquifer recharge.",
           "precedent": "Copenhagen cloudburst plazas & Portland Green Streets bioswales."
+        },
+        {
+          "id": "blt006-depaving-plaza-sponge",
+          "name": "Asphalt-Depaving & Permeable Street-Tree Trench",
+          "legal_or_ecological_fit": "Suburban strip-malls and heat-island cities converting sealed parking lots back into cool sponges.",
+          "precedent": "Portland Depave volunteer networks & Copenhagen Cloudburst boulevards."
         }
       ],
       "silencing_protocol": {
@@ -2206,7 +2428,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2274,7 +2500,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -2354,7 +2584,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2375,6 +2609,12 @@
           "name": "Bioregional Polytechnic & Solar Engineering Campus",
           "legal_or_ecological_fit": "District constellations training local youth and elders without forcing urban out-migration.",
           "precedent": "Barefoot College (Tilonia, 1972) & Escuela Nueva rural cooperatives."
+        },
+        {
+          "id": "hum001-mobile-field-school",
+          "name": "Pop-Up Field Atelier & Practical Trades Intensive",
+          "legal_or_ecological_fit": "Remote outposts and visiting cohorts training hands-on solar, carpentry, and soil diagnostics.",
+          "precedent": "Barefoot College solar-engineer intensives & mobile earth-building workshops."
         }
       ],
       "silencing_protocol": {
@@ -2419,7 +2659,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -2493,7 +2737,11 @@
         "humid-forest",
         "temperate-basin",
         "visiting-cohort",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2514,6 +2762,12 @@
           "name": "Farmer-Owned Cold-Chain & School-Meal Hub",
           "legal_or_ecological_fit": "Valleys connecting diverse farms to hospitals, schools, and local grocers.",
           "precedent": "Teikei direct farmer-consumer partnerships & regional food hubs."
+        },
+        {
+          "id": "hum003-winter-root-cellar-coop",
+          "name": "Shared Alpine Root-Cellar & Preserving Kitchen Co-op",
+          "legal_or_ecological_fit": "Cold-climate towns extending summer harvest nutrition through frost months with near-zero power.",
+          "precedent": "Nordic and alpine village cellar guilds & shared community canning kitchens."
         }
       ],
       "silencing_protocol": {
@@ -2558,7 +2812,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -2630,7 +2888,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -2702,7 +2964,11 @@
         "humid-forest",
         "temperate-basin",
         "marine-coastal",
-        "peri-urban"
+        "peri-urban",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -2777,7 +3043,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2798,6 +3068,12 @@
           "name": "Block-Level Check-In & Supply Mutual-Aid Network",
           "legal_or_ecological_fit": "Apartment blocks and rural valleys pairing physical tools with elder and disabled neighbor rosters.",
           "precedent": "Japanese bosai neighborhood preparedness associations & mutual-aid dispatch nodes."
+        },
+        {
+          "id": "gov008-remote-beacon-cache",
+          "name": "Off-Grid Remote Outpost Radio, Medical & Water Cache",
+          "legal_or_ecological_fit": "Harsh-frontier Hope Sanctuaries and mountain passes disconnected from municipal emergency lines.",
+          "precedent": "Backcountry search-and-rescue solar repeater huts paired with rain cisterns."
         }
       ],
       "silencing_protocol": {
@@ -2843,7 +3119,11 @@
         "humid-forest",
         "temperate-basin",
         "marine-coastal",
-        "visiting-cohort"
+        "visiting-cohort",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -2908,7 +3188,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -2983,7 +3267,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3004,6 +3292,12 @@
           "name": "Neighborhood CNC, Timber & Solar-Part Microfactory",
           "legal_or_ecological_fit": "Cities and craft districts producing repair components and custom fixtures on demand.",
           "precedent": "Open-source Fab City workshops pairing global CAD commons with local timber."
+        },
+        {
+          "id": "fin010-nomad-container-fab",
+          "name": "Deployable Field-Container Open Workshop",
+          "legal_or_ecological_fit": "Harsh-frontier outposts and disaster-recovery sites shipping compact hand/CNC repair bays.",
+          "precedent": "Mobile open-source solar/fabrication field labs supporting island and arid builds."
         }
       ],
       "silencing_protocol": {
@@ -3049,7 +3343,11 @@
         "humid-forest",
         "temperate-basin",
         "marine-coastal",
-        "visiting-cohort"
+        "visiting-cohort",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3110,7 +3408,8 @@
       ],
       "min_scale": "scale-1",
       "ecotype_receptors": [
-        "marine-coastal"
+        "marine-coastal",
+        "island-archipelago"
       ],
       "excluded_ecotypes": [
         "dense-urban",
@@ -3145,6 +3444,12 @@
           "name": "3D Kelp-Shellfish Lines & Mangrove Shoreline Nursery",
           "legal_or_ecological_fit": "Sheltered bays, temperate estuaries, and tropical coasts restoring water clarity and biomass.",
           "precedent": "GreenWave restorative ocean-farming specs & community mangrove nurseries."
+        },
+        {
+          "id": "eco007-coral-atoll-nursery",
+          "name": "Community Coral-Fragment & Seagrass Nursery",
+          "legal_or_ecological_fit": "Tropical archipelagos rebuilding natural wave-break reefs and juvenile fish beds.",
+          "precedent": "Community-managed coral gardening plots in Bali, Fiji, and the Caribbean."
         }
       ],
       "silencing_protocol": {
@@ -3189,7 +3494,11 @@
         "humid-forest",
         "temperate-basin",
         "marine-coastal",
-        "dense-urban"
+        "dense-urban",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3210,6 +3519,12 @@
           "name": "Neighborhood Public Seed Library & Grow-Out Guild",
           "legal_or_ecological_fit": "Urban gardens and towns cycling open-pollinated seeds each season.",
           "precedent": "Open-Source Seed Initiative (OSSI) pledges & municipal seed-lending cabinets."
+        },
+        {
+          "id": "eco008-cold-hardy-library",
+          "name": "Short-Season Alpine & Cold-Hardy Landrace Vault",
+          "legal_or_ecological_fit": "Northern latitudes preserving frost-tolerant grains, tubers, and open-pollinated brassicas.",
+          "precedent": "Nordic Heritage Cereal Network & mountain-valley seed exchanges."
         }
       ],
       "silencing_protocol": {
@@ -3252,7 +3567,9 @@
         "peri-urban",
         "temperate-basin",
         "humid-forest",
-        "marine-coastal"
+        "marine-coastal",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -3326,7 +3643,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3392,7 +3713,11 @@
         "humid-forest",
         "temperate-basin",
         "marine-coastal",
-        "visiting-cohort"
+        "visiting-cohort",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3455,7 +3780,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "dense-urban",
@@ -3530,7 +3859,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3551,6 +3884,12 @@
           "name": "Vernacular Rammed-Earth, Bamboo & Hemp-Lime Shell",
           "legal_or_ecological_fit": "Arid, temperate, and tropical sites drawing thermal mass and fiber from local soils.",
           "precedent": "Engineered compressed-earth block (CEB) & lime-stabilized hempcrete standards."
+        },
+        {
+          "id": "blt009-bamboo-tropical-joinery",
+          "name": "Structural Treated-Bamboo & Lime-Plaster Joinery",
+          "legal_or_ecological_fit": "Humid-tropical and volcanic-island regions building cyclone-flexible frames from fast-growing grass.",
+          "precedent": "Simon Velez / Indonesian treated-bamboo architectural joinery guilds."
         }
       ],
       "silencing_protocol": {
@@ -3596,7 +3935,11 @@
         "brittle-dryland",
         "humid-forest",
         "temperate-basin",
-        "marine-coastal"
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -3671,7 +4014,10 @@
         "temperate-basin",
         "marine-coastal",
         "brittle-dryland",
-        "humid-forest"
+        "humid-forest",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit"
       ],
       "excluded_ecotypes": [],
       "promoters": [
@@ -3744,7 +4090,11 @@
         "humid-forest",
         "temperate-basin",
         "marine-coastal",
-        "visiting-cohort"
+        "visiting-cohort",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [],
       "promoters": [],
@@ -3809,7 +4159,11 @@
         "temperate-basin",
         "marine-coastal",
         "brittle-dryland",
-        "humid-forest"
+        "humid-forest",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
       ],
       "excluded_ecotypes": [
         "visiting-cohort"
@@ -3858,6 +4212,1441 @@
       "plate_src": "/plates/plate-tk-09-care-sanctuary-grove.png",
       "plate_alt": "30-degree isometric quiet timber peer-respite courtyard tea pavilion and acoustic garden walls",
       "plate_caption": "PLATE TK-09 · PEER RESPITE SANCTUARY"
+    },
+    {
+      "id": "TRT-GOV-010",
+      "library_slug": "selective-science-residencies",
+      "title": "Selective Science & Hardware Research Residencies",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Host small, rigorously selected cohorts of field scientists, engineers, and toolmakers pursuing open-license breakthroughs tied to real ecological and civic puzzles.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in HHMI Janelia Research Campus (small cross-disciplinary labs with zero commercial secrecy), Woods Hole Marine Biological Laboratory summer fellowships, and CERN visiting-fellow open publication norms; honest limits include guarding against insular prestige cliques and keeping outputs genuinely public.",
+      "conserved_genes": [
+        "SYN-008",
+        "SYN-013",
+        "SYN-019",
+        "SYN-027"
+      ],
+      "domain_organs": [
+        "DOM-INT-004",
+        "DOM-SOC-003"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "harsh-frontier-sanctuary",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-006",
+            "TRT-GOV-005"
+          ],
+          "reason": "Intensive visiting research cohorts require host-town reciprocity rules and purpose-trust publication protection."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-GOV-011",
+        "TRT-CUL-007",
+        "TRT-HUM-006"
+      ],
+      "alleles": [
+        {
+          "id": "gov010-open-field-station",
+          "name": "Bioregional Open-Data Field Research Station",
+          "legal_or_ecological_fit": "Remote sanctuaries and ecological basins hosting seasonal hydrology, soil, and sensor teams.",
+          "precedent": "Woods Hole MBL & Smithsonian tropical field-station visiting fellowships."
+        },
+        {
+          "id": "gov010-hardware-sprint-lab",
+          "name": "Small-Team Open Hardware & Prototype Residency",
+          "legal_or_ecological_fit": "Workshops convening 6–18 engineers to test repairable water, energy, or fabrication tools.",
+          "precedent": "Janelia open-instrument group model & CERN Open Hardware fellowships."
+        },
+        {
+          "id": "gov010-citizen-scholar-pair",
+          "name": "Local-Apprentice & Visiting-Scientist Pairing Program",
+          "legal_or_ecological_fit": "Ensuring outside researchers leave durable technical capability inside host towns.",
+          "precedent": "Co-authored community-ecology fellowships requiring local apprentice stipends."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 90-day cohort close-out aligned with open data release.",
+        "unwind_steps": [
+          "Publish all datasets, negative results, CAD files, and calibration logs under open license.",
+          "Settle host-town lodging, utilities, and bench-repair accounts before fellows depart."
+        ],
+        "receipt_requirement": "Signed Open-Output Archive & Host-Reciprocity Close Receipt."
+      },
+      "mediabook_chapters": [
+        9,
+        18,
+        19
+      ],
+      "plate_src": "/plates/plate-tk-16-hope-sanctuary-science-outpost.png",
+      "plate_alt": "30-degree isometric canyon-plateau Hope Sanctuary and timber-and-earth research atelier above a rainwater cistern cutaway",
+      "plate_caption": "PLATE TK-16 · HOPE SANCTUARY & SCIENCE OUTPOST"
+    },
+    {
+      "id": "TRT-GOV-011",
+      "library_slug": "open-patent-anti-enclosure-pools",
+      "title": "Open Patent Pools, Defensive IP & Anti-Enclosure Covenants",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Keep foundational civic, medical, seed, and hardware breakthroughs permanently shareable through reciprocal open licenses and defensive non-enclosure covenants.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by the Open Source Seed Initiative pledge (OSSI, 2014–present), CERN Open Hardware License v2, Linux Foundation Open Invention Network (OIN), and the Creative Commons ShareAlike canon; honest limits include uneven patent-enforcement reach across jurisdictions.",
+      "conserved_genes": [
+        "SYN-008",
+        "SYN-013",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-MYC-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-010",
+        "TRT-ECO-008",
+        "TRT-HUM-008"
+      ],
+      "alleles": [
+        {
+          "id": "gov011-cern-ohl",
+          "name": "Reciprocal Open Hardware License (CERN OHL v2)",
+          "legal_or_ecological_fit": "Physical tools, water filters, solar mounts, and farm machines built across borders.",
+          "precedent": "CERN Open Hardware License v2 strongly reciprocal hardware terms."
+        },
+        {
+          "id": "gov011-ossi-pledge",
+          "name": "Open Seed & Living-Resource Anti-Enclosure Pledge",
+          "legal_or_ecological_fit": "Breeders and seed libraries ensuring improved varieties stay freely savable and replantable.",
+          "precedent": "Open Source Seed Initiative (OSSI) non-patentability stewardship pledge."
+        },
+        {
+          "id": "gov011-defensive-pool",
+          "name": "Cross-Cooperative Defensive Patent Non-Aggression Pool",
+          "legal_or_ecological_fit": "Federated workshops sharing mutual patent protection against extractive trolling.",
+          "precedent": "Open Invention Network & Medicines Patent Pool voluntary licensing."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day public mirror preservation window.",
+        "unwind_steps": [
+          "Mirror all open CAD, schematics, and license chains to at least three independent public repositories.",
+          "Confirm zero retroactive revocations can restrict previously released open versions."
+        ],
+        "receipt_requirement": "Signed Irrevocable Open-Archive Mirror Receipt."
+      },
+      "mediabook_chapters": [
+        3,
+        16,
+        19
+      ],
+      "plate_src": "/plates/plate-tk-17-open-hardware-patent-library.png",
+      "plate_alt": "30-degree isometric cooperative machine shop and open-blueprint archive hall with flat-file drawers and hoist beam",
+      "plate_caption": "PLATE TK-17 · OPEN-HARDWARE PATENT LIBRARY"
+    },
+    {
+      "id": "TRT-GOV-012",
+      "library_slug": "bioregional-inter-polity-treaties",
+      "title": "Bioregional Inter-Polity & Cross-Border Basin Treaties",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Coordinate upstream and downstream towns, cooperatives, and sovereign nations sharing one river, coast, forest, or migratory corridor through durable reciprocal compacts.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in the International Commission for the Protection of the Rhine (ICPR, 1950–present, restoring salmon after severe pollution), Danube basin commissions, and Nordic regional municipal federations; honest limits include slow treaty renegotiation during extreme droughts.",
+      "conserved_genes": [
+        "SYN-013",
+        "SYN-017",
+        "SYN-026",
+        "SYN-028"
+      ],
+      "domain_organs": [
+        "DOM-LEG-003",
+        "DOM-MYC-001"
+      ],
+      "min_scale": "scale-3",
+      "ecotype_receptors": [
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-004",
+            "TRT-GOV-007"
+          ],
+          "reason": "Cross-border treaties stay grounded only when local basin tribunals and ecological guardians hold independent monitoring power."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-006",
+        "TRT-HUM-006",
+        "TRT-FIN-007"
+      ],
+      "alleles": [
+        {
+          "id": "gov012-river-commission",
+          "name": "Joint Upstream-Downstream Basin Commission",
+          "legal_or_ecological_fit": "Shared rivers crossing provincial or national boundaries needing unified pollution and flood rules.",
+          "precedent": "International Commission for the Protection of the Rhine (1950–present)."
+        },
+        {
+          "id": "gov012-municipal-pact",
+          "name": "Sister-Municipality Bioregional Procurement Compact",
+          "legal_or_ecological_fit": "Towns without national treaty authority aligning food, timber, and water standards voluntarily.",
+          "precedent": "European Covenant of Mayors & bioregional inter-municipal water associations."
+        },
+        {
+          "id": "gov012-customary-corridor",
+          "name": "Shared Migratory-Corridor & Grazing Treaty",
+          "legal_or_ecological_fit": "Pastoral, island, and coastal communities coordinating seasonal access across borders.",
+          "precedent": "Traditional transhumance and coastal fishing-boundary compacts."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day treaty withdrawal notice covering one full hydrological year.",
+        "unwind_steps": [
+          "Honor active flood-gate, pollution-monitoring, and drought-allocation schedules through the notice year.",
+          "Publish all shared hydrological datasets openly for successor municipalities."
+        ],
+        "receipt_requirement": "Signed Joint Basin Monitoring Handover Protocol."
+      },
+      "mediabook_chapters": [
+        17,
+        20,
+        22
+      ],
+      "plate_src": "/plates/plate-mb-ch20-bioregional-basin-mesh.png",
+      "plate_alt": "30-degree isometric federated district constellation linking autonomous communities across a shared river basin",
+      "plate_caption": "PLATE GOV-12 · BIOREGIONAL INTER-POLITY MESH"
+    },
+    {
+      "id": "TRT-FIN-012",
+      "library_slug": "worker-buyouts-succession-conversions",
+      "title": "Worker Buyouts & Founder-Succession Conversions",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Transition healthy family firms and retiring workshops smoothly into worker-owned cooperatives or employee-ownership trusts before private equity strips them.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Italy’s Marcora Law (1985–present, converting hundreds of healthy and threatened firms into enduring worker cooperatives), UK Employee Ownership Trusts (e.g., John Lewis lineage), and US Project Equity conversions; honest limits include avoiding buyouts of structurally insolvent businesses.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-011",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-FIN-001",
+        "DOM-FIN-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "suburban-sprawl-retrofit",
+        "brittle-dryland",
+        "humid-forest",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-002",
+            "TRT-GOV-005"
+          ],
+          "reason": "Retiring-founder buyouts endure only inside democratic worker governance or perpetual stewardship-trust charters."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-008",
+        "TRT-FIN-013",
+        "TRT-GOV-011"
+      ],
+      "alleles": [
+        {
+          "id": "fin012-marcora-buyout",
+          "name": "Advance-Reserve Worker Buyout (Marcora Model)",
+          "legal_or_ecological_fit": "Workers pooling severance/unemployment reserves matched by cooperative transition funds.",
+          "precedent": "Italian Marcora Law (Law 49/1985) & CFI industrial conversion funds."
+        },
+        {
+          "id": "fin012-seller-note-eot",
+          "name": "Perpetual Employee Ownership Trust (Seller-Financed)",
+          "legal_or_ecological_fit": "Retiring founders selling gradually out of future earnings while locking legacy purpose.",
+          "precedent": "Perpetual purpose-trust conversions across North America and the UK."
+        },
+        {
+          "id": "fin012-apprentice-gradual",
+          "name": "Apprentice-Guild Multi-Year Handover Ladder",
+          "legal_or_ecological_fit": "Micro-bakeries, machine shops, and farms transferring craft and keys over 3–7 seasons.",
+          "precedent": "European artisanal master-to-journeyman buyout cooperatives."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day seller-note & worker-equity settlement review.",
+        "unwind_steps": [
+          "Honor accrued statutory wages, severance, and retiring-founder installment terms in Tier-1 order.",
+          "Place indivisible cooperative assets into a successor regional cooperative federation where bylaws require."
+        ],
+        "receipt_requirement": "Signed Worker-Buyout & Asset-Lock Resolution Receipt."
+      },
+      "mediabook_chapters": [
+        11,
+        16
+      ],
+      "plate_src": "/plates/plate-tk-17-open-hardware-patent-library.png",
+      "plate_alt": "30-degree isometric veteran and young worker-owners collaborating across precision lathes inside a daylight cooperative shop",
+      "plate_caption": "PLATE TK-17 · WORKER BUYOUT & SUCCESSION SHOP"
+    },
+    {
+      "id": "TRT-FIN-013",
+      "library_slug": "cooperative-credit-unions-roscas",
+      "title": "Usury-Free Credit Unions & Rotating Savings Circles",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Mobilize local savings for tools, solar roofs, home repairs, and farm seeds through transparent member-owned credit unions, cost-covering lending, and neighborhood rotating savings circles.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in global ROSCA traditions (tandas in Latin America, chamas in East Africa, susus in West Africa, kye in Korea), Sweden’s JAK Medlemsbank cost-covering savings-point system, and Raiffeisen rural credit unions; honest limits include strict delinquency transparent caps and statutory deposit protection boundaries.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-011",
+        "SYN-024"
+      ],
+      "domain_organs": [
+        "DOM-FIN-002",
+        "DOM-FIN-006"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-003",
+        "TRT-FIN-009",
+        "TRT-BLT-001"
+      ],
+      "alleles": [
+        {
+          "id": "fin013-rosca-circle",
+          "name": "Zero-Fee Rotating Savings & Tool Circle (Tanda / Chama)",
+          "legal_or_ecological_fit": "Small trust groups (8–24 neighbors) funding one tool, roof, or seed lot each rotation with zero bank overhead.",
+          "precedent": "Centuries-old global ROSCA mutual-savings circles."
+        },
+        {
+          "id": "fin013-jak-cost-cover",
+          "name": "Cost-Covering Savings-Point Member Bank (JAK Model)",
+          "legal_or_ecological_fit": "District credit unions charging strictly transparent operating fees with savings-point parity.",
+          "precedent": "Swedish JAK Medlemsbank cooperative model (1965–present)."
+        },
+        {
+          "id": "fin013-raiffeisen-rural",
+          "name": "Bioregional Rural & Cooperative Credit Union",
+          "legal_or_ecological_fit": "Farming, coastal, and craft towns keeping local deposits circulating inside local mortgages.",
+          "precedent": "Raiffeisen / Desjardins cooperative credit-union federations."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day cycle completion covering all active rotating payouts.",
+        "unwind_steps": [
+          "Complete every scheduled rotation payout before closing a circle.",
+          "Reconcile member deposit accounts 100% pro-rata under independent witness audit."
+        ],
+        "receipt_requirement": "Signed Member Deposit & Rotation-Close Audit Receipt."
+      },
+      "mediabook_chapters": [
+        11,
+        16
+      ],
+      "plate_src": "/plates/plate-tk-12-mutual-credit-clearing-hall.png",
+      "plate_alt": "30-degree isometric timber-truss cooperative clearinghouse and covered market colonnade around a central clearing desk",
+      "plate_caption": "PLATE TK-12 · CREDIT UNION & SAVINGS HALL"
+    },
+    {
+      "id": "TRT-FIN-014",
+      "library_slug": "commons-land-rent-dividend",
+      "title": "Commons Land-Rent Capture & Community Dividend Funds",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Recycle unearned land-location value and regulated commons extraction fees straight into public upkeep, ecological healing, and universal resident dividends.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in municipal split-rate land-value taxation (e.g., historic Harrisburg and Australian municipal rating), Singapore’s public leasehold recycling, and the Alaska Permanent Fund resource dividend (1982–present); honest limits include guarding against using non-renewable extraction revenue as an excuse to prolong harm.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-011",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-FIN-001",
+        "DOM-FIN-002"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "suburban-sprawl-retrofit",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-GOV-001"
+          ],
+          "reason": "Location-value dividends require locked stewardship accounting so public land wealth funds upkeep first."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-001",
+        "TRT-BLT-011",
+        "TRT-FIN-008"
+      ],
+      "alleles": [
+        {
+          "id": "fin014-clt-ground-rent",
+          "name": "Community Land Trust Ground-Lease Fee Recycling",
+          "legal_or_ecological_fit": "Non-municipal districts capturing modest ground rents strictly for local repairs and affordability.",
+          "precedent": "Urban CLT and cooperative land-lease stewardship reserves."
+        },
+        {
+          "id": "fin014-split-rate-tax",
+          "name": "Municipal Split-Rate Land-Value Assessment",
+          "legal_or_ecological_fit": "Cities shifting local levy weight off buildings/improvements onto unimproved land speculation.",
+          "precedent": "Split-rate land assessments across Pennsylvania, Denmark, and Taiwan."
+        },
+        {
+          "id": "fin014-commons-dividend",
+          "name": "Permanent Commons Endowment Equal-Share Dividend",
+          "legal_or_ecological_fit": "Regions returning surplus public-asset yield transparently and equally to every resident.",
+          "precedent": "Alaska Permanent Fund (established 1976; annual payouts since 1982)."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day fiscal-year cycle with published dividend close-out.",
+        "unwind_steps": [
+          "Distribute accrued verified dividend shares and lock Tier-1 upkeep obligations first.",
+          "Transfer residual endowment principal strictly inside an asset-locked public trust."
+        ],
+        "receipt_requirement": "Signed Commons-Endowment Audit & Fiscal-Year Close Receipt."
+      },
+      "mediabook_chapters": [
+        8,
+        16,
+        17
+      ],
+      "plate_src": "/plates/plate-mb-ch16-root-and-canopy-market.png",
+      "plate_alt": "30-degree isometric protected Stewardship Root beneath a productive ground-floor market colonnade",
+      "plate_caption": "PLATE FIN-14 · COMMONS LAND-RENT DIVIDEND"
+    },
+    {
+      "id": "TRT-ECO-011",
+      "library_slug": "cold-climate-passive-greenhouses",
+      "title": "Cold-Climate Passive Solar Greenhouses & Root Cellars",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Grow fresh greens, citrus, and seedlings through freezing winters using thick thermal-mass walls, sunken ground loops, insulated glazing, and frost-free root cellars with near-zero fossil heat.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Andean sunken walipini pits, Chinese solar-wall greenhouses (over 800,000 hectares), Canadian climate-battery bioshelters, and alpine village stone root cellars; honest limits include condensation mold control, heavy snow-load roof framing, and dark midwinter latitude light limits.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-013",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "cold-alpine",
+        "temperate-basin",
+        "brittle-dryland",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary",
+        "peri-urban"
+      ],
+      "excluded_ecotypes": [
+        "humid-forest",
+        "dense-urban"
+      ],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-008",
+        "TRT-BLT-013",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "eco011-walipini-pit",
+          "name": "Earth-Bermed Sunken Solar Pit (Walipini Model)",
+          "legal_or_ecological_fit": "High-altitude arid plateaus exploiting deep soil thermal stability and intense winter sun.",
+          "precedent": "Altiplano sunken passive greenhouses in Bolivia and Peru."
+        },
+        {
+          "id": "eco011-thermal-wall-house",
+          "name": "Insulated North-Wall Passive Solar Greenhouse",
+          "legal_or_ecological_fit": "Temperate and boreal towns pairing thick masonry/rammed-earth backs with movable night blankets.",
+          "precedent": "Northern Chinese passive solar greenhouse cooperatives."
+        },
+        {
+          "id": "eco011-climate-battery",
+          "name": "Subterranean Earth-Tube Climate-Battery Bioshelter",
+          "legal_or_ecological_fit": "Four-season research stations and school gardens banking daytime air heat beneath soil beds.",
+          "precedent": "Sub-zero Rocky Mountain and Canadian educational bioshelters."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full frost-free harvest season (180 days).",
+        "unwind_steps": [
+          "Salvage undamaged polycarbonate/glass panes, timber trusses, and thermal barrels for reuse.",
+          "Re-grade sunken earth trenches safely to prevent standing-water collapse hazards."
+        ],
+        "receipt_requirement": "Signed Material-Salvage & Site-Grading Receipt."
+      },
+      "mediabook_chapters": [
+        4,
+        6,
+        14
+      ],
+      "plate_src": "/plates/plate-tk-18-alpine-passive-greenhouse.png",
+      "plate_alt": "30-degree isometric snow-dusted alpine passive solar greenhouse with earth-air heat-exchange pipes and stone root cellar",
+      "plate_caption": "PLATE TK-18 · ALPINE PASSIVE GREENHOUSE"
+    },
+    {
+      "id": "TRT-ECO-012",
+      "library_slug": "sustained-yield-community-forestry",
+      "title": "Sustained-Yield Community Forestry & Agro-Silviculture",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Steward shared timberlands across centuries on selective single-tree harvests so forest biodiversity, shade, and standing volume rise even while supplying local lumber.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Menominee Tribal Enterprises (Wisconsin, over 170 years of sustained-yield logging where standing timber volume increased while harvesting billions of board feet) and Nepal’s FECOFUN community forest user groups; honest limits include wildfire fuel discipline and guarding against short-term clearcut debt pressure.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-016",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-004",
+        "DOM-LEG-001"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "humid-forest",
+        "temperate-basin",
+        "cold-alpine",
+        "island-archipelago",
+        "peri-urban"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban",
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-GOV-007"
+          ],
+          "reason": "Multi-century selective forestry requires permanent asset locks preventing liquidation during price spikes."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-009",
+        "TRT-BLT-013",
+        "TRT-ECO-006"
+      ],
+      "alleles": [
+        {
+          "id": "eco012-menominee-selection",
+          "name": "Continuous-Cover Single-Tree Selection Sawmill Co-op",
+          "legal_or_ecological_fit": "Large temperate/boreal woods harvesting only mature/declining trees on permanent age-class plots.",
+          "precedent": "Menominee Tribal Enterprises (est. 1854) selective-harvest forestry."
+        },
+        {
+          "id": "eco012-fecofun-user-group",
+          "name": "Village Community Forest User Group (CFUG)",
+          "legal_or_ecological_fit": "Rural valleys co-managing firewood, fodder, resin, and watershed canopy under written bylaws.",
+          "precedent": "Nepal’s national Community Forestry federation (FECOFUN, 22,000+ groups)."
+        },
+        {
+          "id": "eco012-coppice-woodlot",
+          "name": "Small-Plot Rotational Coppice & Polewood Guild",
+          "legal_or_ecological_fit": "Peri-urban towns growing fast-regrowing chestnut, willow, or hazel poles on 7–15 year cycles.",
+          "precedent": "Traditional European rotational coppice woodlots."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum one annual forest-inventory and fire-clearance cycle (365 days).",
+        "unwind_steps": [
+          "Close active logging roads with waterbars to halt erosion before suspending operations.",
+          "Transfer multi-decade plot-inventory maps and standing-volume records to successor stewards."
+        ],
+        "receipt_requirement": "Signed Forest-Inventory & Erosion-Closure Receipt."
+      },
+      "mediabook_chapters": [
+        7,
+        15,
+        22
+      ],
+      "plate_src": "/plates/plate-tk-19-community-forestry-peatland.png",
+      "plate_alt": "30-degree isometric multi-age mixed forest canopy beside a compact solar sawmill and deep root cutaway",
+      "plate_caption": "PLATE TK-19 · COMMUNITY FORESTRY & SAWMILL"
+    },
+    {
+      "id": "TRT-ECO-013",
+      "library_slug": "peatland-wetland-blue-carbon-rewetting",
+      "title": "Peatland, Fen & Coastal Wetland Rewetting",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Block old drainage ditches across drained bogs, fens, and marshes to raise water tables, stop soil-carbon oxidation, filter downstream water, and rebuild flood sponges.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Scottish Peatland Action, German/Dutch paludiculture bog-rewetting pilots, and North American prairie-pothole restoration; honest limits include transient methane-flux spikes during initial rewetting years and honest negotiation with adjacent farmers losing drained pasture.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-016",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-004",
+        "DOM-INT-003"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "cold-alpine",
+        "temperate-basin",
+        "humid-forest",
+        "marine-coastal",
+        "island-archipelago"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban",
+        "brittle-dryland"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-004",
+            "TRT-GOV-007"
+          ],
+          "reason": "Raising shared water tables alters neighboring drainage and requires formal basin consent and compensation."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-004",
+        "TRT-ECO-006",
+        "TRT-HUM-006"
+      ],
+      "alleles": [
+        {
+          "id": "eco013-ditch-blocking",
+          "name": "Peat-Dam & Timber Ditch-Block Rewetting",
+          "legal_or_ecological_fit": "Drained upland bogs and fens returning slowly to saturated sphagnum sponges.",
+          "precedent": "Scottish Peatland Action & UK Moorland restoration partnerships."
+        },
+        {
+          "id": "eco013-paludiculture",
+          "name": "Wet-Farming Paludiculture (Cattail / Reed Fiber)",
+          "legal_or_ecological_fit": "Low-lying peat farmers earning ongoing income harvesting wet-grown insulation reed and biomass.",
+          "precedent": "Greifswald Mire Centre German/Baltic paludiculture test sites."
+        },
+        {
+          "id": "eco013-beaver-analog",
+          "name": "Woven Post-Assisted Beaver-Analog Flood Sponges",
+          "legal_or_ecological_fit": "Headwater streams lacking natural dams to reconnect wet meadows and slow summer fire risk.",
+          "precedent": "Low-Tech Process-Based Restoration (Utah State / Pacific Northwest basins)."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day hydrological observation cycle.",
+        "unwind_steps": [
+          "Never breach mature restored peat without full ecological impact review and neighboring flood sign-off.",
+          "Archive water-table dipwell and methane/CO2 flux logs openly."
+        ],
+        "receipt_requirement": "Signed Hydrological-Table & Ecological Review Receipt."
+      },
+      "mediabook_chapters": [
+        15,
+        20,
+        22
+      ],
+      "plate_src": "/plates/plate-tk-19-community-forestry-peatland.png",
+      "plate_alt": "30-degree isometric rewetted peatland fen pools with timber ditch-block weirs, boardwalk, and peat-carbon cutaway",
+      "plate_caption": "PLATE TK-19 · PEATLAND & WETLAND REWETTING"
+    },
+    {
+      "id": "TRT-ECO-014",
+      "library_slug": "sanctuary-apiculture-ecological-pest-balance",
+      "title": "Sanctuary Apiculture & Ecological Pest Balance",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Support wild native pollinators, treatment-free habitat hives, hedgerow insectaries, and bird-bat roosts that keep orchards and market gardens resilient without broad-spectrum sprays.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in wild-pollinator hedgerow trials (Xerces Society / European agri-environment margins), traditional skep/top-bar bee sanctuaries, and integrated owl/bat orchard pest balancing; honest limits include avoiding over-stocking commercial honeybees that outcompete scarce wild native bees.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-016",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest",
+        "suburban-sprawl-retrofit",
+        "cold-alpine",
+        "island-archipelago",
+        "harsh-frontier-sanctuary"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-001",
+        "TRT-ECO-008",
+        "TRT-ECO-010"
+      ],
+      "alleles": [
+        {
+          "id": "eco014-native-hedgerow",
+          "name": "Native Wild-Bee Meadow & Beetle-Bank Hedgerows",
+          "legal_or_ecological_fit": "Farms, parks, and suburban edges prioritizing wild solitary pollinators over imported hives.",
+          "precedent": "Xerces Society pollinator-habitat strips & UK beetle-bank farm trials."
+        },
+        {
+          "id": "eco014-topbar-sanctuary",
+          "name": "Low-Intervention Top-Bar / Log-Hive Sanctuary",
+          "legal_or_ecological_fit": "Educational gardens observing natural comb and modest seasonal honey harvests.",
+          "precedent": "European tree-beekeeping (*Zeidlerei*) & African Kenyan top-bar cooperatives."
+        },
+        {
+          "id": "eco014-raptor-bat-roost",
+          "name": "Barn-Owl, Swallow & Bat Biological Pest Guild",
+          "legal_or_ecological_fit": "Orchards and vineyards cutting rodent and moth pressure cleanly through living habitat towers.",
+          "precedent": "Regional Middle Eastern and California barn-owl vineyard nest-box programs."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full flowering and overwintering cycle (180–365 days).",
+        "unwind_steps": [
+          "Rehome managed colonies gently to partner apiaries before dismantling frames; leave wild roosts undisturbed.",
+          "Retain native perennial flower borders as permanent ecological floor."
+        ],
+        "receipt_requirement": "Signed Colony-Rehoming & Native-Margin Continuity Receipt."
+      },
+      "mediabook_chapters": [
+        13,
+        20
+      ],
+      "plate_src": "/plates/plate-tk-08-river-guardian-darksky.png",
+      "plate_alt": "30-degree isometric braided river, flowering pollinator meadows, and downward-shielded warm sanctuary lamps",
+      "plate_caption": "PLATE TK-08 · POLLINATOR & PEST BALANCE"
+    },
+    {
+      "id": "TRT-CUL-007",
+      "library_slug": "hope-sanctuaries-cosmolocal-pilgrimage",
+      "title": "Harsh-Frontier Hope Sanctuaries & Cosmolocal Field Pilgrimages",
+      "cluster": "Living Culture",
+      "capability_summary": "Turn remote, arid, alpine, insular, or scarred frontier lands into living schools of possibility — where travelers witness mutualistic regeneration firsthand, remember their choice to shape habitat, and carry open blueprints home.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Las Gaviotas (Colombia’s depleted llanos savanna reforested since 1971 into solar/rainwater oasis), SEKEM (desert soil reclaimed north of Cairo since 1977), and Tamera (dry Alentejo water-retention landscape in Portugal); honest limits include guarding against enclave isolation, extractive tourism, or personality-cult governance.",
+      "conserved_genes": [
+        "SYN-002",
+        "SYN-013",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-SOC-003",
+        "DOM-MYC-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "harsh-frontier-sanctuary",
+        "brittle-dryland",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-GOV-006",
+            "TRT-CUL-001"
+          ],
+          "reason": "Hope Sanctuaries stay open to travelers without tipping into enclave luxury or host-burden only under permanent stewardship trusts and explicit carrying-capacity reciprocity."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-GOV-010",
+        "TRT-ECO-005",
+        "TRT-ECO-011"
+      ],
+      "alleles": [
+        {
+          "id": "cul007-desert-oasis-school",
+          "name": "Arid / Frontier Living Oasis & Open-Blueprint School",
+          "legal_or_ecological_fit": "Degraded plains, plateaus, or deserts demonstrating shade, water, and craft returning inside one generation.",
+          "precedent": "Gaviotas (Colombia, 1971–present) & SEKEM (Egypt, 1977–present)."
+        },
+        {
+          "id": "cul007-cosmolocal-fellowship",
+          "name": "Seasonal Visiting-Builder Pilgrimage & Return Pact",
+          "legal_or_ecological_fit": "Guests pay modest sliding-scale stays or contribute craft hours, leaving with documented blueprints for their home town.",
+          "precedent": "Tamera water-landscape open schools & regional permaculture immersion stations."
+        },
+        {
+          "id": "cul007-industrial-edge-beacon",
+          "name": "Post-Industrial Brownfield Pocket Sanctuary",
+          "legal_or_ecological_fit": "Proving even abandoned concrete or mine-tailing edges can wake into orchards, workshops, and libraries.",
+          "precedent": "Emscher Park / Ruhr industrial-heritage ecological conversions in Germany."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day seasonal stewardship transition.",
+        "unwind_steps": [
+          "Transfer living cisterns, young orchards, and open field notebooks to a local community trust or regional land guardian.",
+          "Complete departing guest commitments and publish an honest decade-by-decade restoration ledger."
+        ],
+        "receipt_requirement": "Signed Sanctuary Stewardship Handover & Open-Blueprint Archive Receipt."
+      },
+      "mediabook_chapters": [
+        1,
+        7,
+        13,
+        22
+      ],
+      "plate_src": "/plates/plate-tk-16-hope-sanctuary-science-outpost.png",
+      "plate_alt": "30-degree isometric remote canyon-plateau oasis where wind-carved cliffs shelter shade trees, stone check-weirs, and an open blueprint courtyard",
+      "plate_caption": "PLATE TK-16 · COSMOLOCAL HOPE SANCTUARY"
+    },
+    {
+      "id": "TRT-CUL-008",
+      "library_slug": "civic-movement-bathhouses-sport-commons",
+      "title": "Civic Movement Halls, Public Bathhouses & Supporter Clubs",
+      "cluster": "Living Culture",
+      "capability_summary": "Anchor everyday physical vitality, grief relief, and cross-class friendship inside member-owned athletic clubs, movement courts, and public solar/wood bathhouses.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Finland’s public neighborhood saunas, Japanese sento bathhouses, and Germany’s 50+1 fan-owned civic sport clubs (Vereine); honest limits include accessible pricing caps and ongoing thermal/water filtration hygiene upkeep.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-FIN-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "cold-alpine",
+        "temperate-basin",
+        "suburban-sprawl-retrofit",
+        "island-archipelago",
+        "marine-coastal",
+        "brittle-dryland",
+        "humid-forest"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-BLT-002",
+        "TRT-HUM-005",
+        "TRT-HUM-007"
+      ],
+      "alleles": [
+        {
+          "id": "cul008-public-sauna",
+          "name": "Member-Stewarded Sauna, Bathhouse & Cold-Plunge Commons",
+          "legal_or_ecological_fit": "Cold-alpine, coastal, and urban neighborhoods pairing social warmth with heat-recovery plumbing.",
+          "precedent": "Nordic community saunas (Sompasauna, Helsinki) & neighborhood sento trusts."
+        },
+        {
+          "id": "cul008-50plus1-club",
+          "name": "50+1 Member-Controlled Civic Sport & Play Club",
+          "legal_or_ecological_fit": "Towns keeping stadiums, gyms, and youth leagues permanently accountable to local members.",
+          "precedent": "German Verein 50+1 democratic club governance."
+        },
+        {
+          "id": "cul008-open-movement-court",
+          "name": "Free Outdoor Calisthenics, Climbing & Multi-Age Courtyard",
+          "legal_or_ecological_fit": "Zero-fee daily movement hubs embedded beside bus stops, schools, and elder benches.",
+          "precedent": "Municipal open-air movement parks and climbing boulders."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 90-day membership notice aligned with annual dues.",
+        "unwind_steps": [
+          "Refund prepaid seasonal memberships pro-rata and transfer equipment to public schools or youth clubs.",
+          "Drain and safely cap thermal plumbing before decommissioning."
+        ],
+        "receipt_requirement": "Signed Member-Dues Refund & Facility Decommission Receipt."
+      },
+      "mediabook_chapters": [
+        12,
+        13,
+        14
+      ],
+      "plate_src": "/plates/plate-tk-20-movement-bathhouse-commons.png",
+      "plate_alt": "30-degree isometric timber movement pavilion, outdoor balance court, and solar-wood sauna bathhouse with cold-plunge basin",
+      "plate_caption": "PLATE TK-20 · MOVEMENT & BATHHOUSE COMMONS"
+    },
+    {
+      "id": "TRT-BLT-012",
+      "library_slug": "adaptive-reuse-sprawl-urban-mining",
+      "title": "Adaptive Reuse, Sprawl Retrofit & Urban Mining Yards",
+      "cluster": "Built Environment",
+      "capability_summary": "Transform dead big-box warehouses, wide asphalt parking lots, and vacant offices into walkable courtyard housing and workshops using salvaged brick, steel, and timber before pouring virgin concrete.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Rotor DC (Brussels architectural deconstruction & material-reuse cooperative), Lacaton & Vassal’s transformation-never-demolition social housing retrofits, and suburban strip-mall retrofits (Ellen Dunham-Jones & June Williamson case archive); honest limits include hazardous-material abatement (asbestos/lead) and seismic upgrade costs.",
+      "conserved_genes": [
+        "SYN-007",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "suburban-sprawl-retrofit",
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "cold-alpine",
+        "island-archipelago",
+        "harsh-frontier-sanctuary"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-009",
+            "TRT-BLT-001"
+          ],
+          "reason": "Adaptive reuse avoids displacing existing renters and maximizes salvage value when anchored to material passports and stewardship tenure."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-006",
+        "TRT-BLT-011",
+        "TRT-FIN-011"
+      ],
+      "alleles": [
+        {
+          "id": "blt012-deconstruction-yard",
+          "name": "Architectural Deconstruction & Urban Mining Co-op",
+          "legal_or_ecological_fit": "Cities diverting whole steel beams, bricks, tiles, and doors straight into local rebuilds.",
+          "precedent": "Rotor DC (Brussels) & US municipal deconstruction-first ordinances."
+        },
+        {
+          "id": "blt012-strip-mall-arcade",
+          "name": "Dead Strip-Mall to Courtyard Commons Retrofit",
+          "legal_or_ecological_fit": "Suburban arterials carving light wells, bioswales, and apartments into big-box shells.",
+          "precedent": "Documented North American suburban retrofit projects converting parking lots to town squares."
+        },
+        {
+          "id": "blt012-office-loft-coop",
+          "name": "Lacaton-Style Never-Demolish Envelope Extension",
+          "legal_or_ecological_fit": "Aging mid-rise housing or office slabs upgraded with deep winter-garden balconies while occupied.",
+          "precedent": "Lacaton & Vassal Bordeaux & Paris social-housing transformations."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 120-day licensed site-inventory close-out.",
+        "unwind_steps": [
+          "Test and isolate hazardous materials strictly per licensed environmental rules.",
+          "Catalog and transfer remaining reusable bricks, doors, and steel to regional salvage yards."
+        ],
+        "receipt_requirement": "Signed Salvage-Inventory & Hazardous-Clearance Receipt."
+      },
+      "mediabook_chapters": [
+        14,
+        15
+      ],
+      "plate_src": "/plates/plate-tk-21-suburban-sprawl-adaptive-retrofit.png",
+      "plate_alt": "30-degree isometric commercial warehouse and parking lot mid-retrofit into a courtyard arcade, salvage yard, and bioswales",
+      "plate_caption": "PLATE TK-21 · SPRAWL ADAPTIVE RETROFIT"
+    },
+    {
+      "id": "TRT-BLT-013",
+      "library_slug": "biochar-kilns-thermal-cascades",
+      "title": "Clean Pyrolysis Biochar Kilns & District Thermal Cascades",
+      "cluster": "Built Environment",
+      "capability_summary": "Convert clean forestry slash and orchard prunings into long-lived soil biochar while capturing waste heat to dry grain, season lumber, and warm winter greenhouses.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Kon-Tiki flame-curtain kilns (Ithaka Institute open-source designs), Stockholm municipal district biochar plants (Bloomberg Mayors Challenge winner), and traditional Amazonian terra preta soil science; honest limits include prohibiting treated/contaminated wood feedstocks and charging biochar with compost before soil application.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "temperate-basin",
+        "cold-alpine",
+        "humid-forest",
+        "brittle-dryland",
+        "peri-urban",
+        "suburban-sprawl-retrofit",
+        "island-archipelago",
+        "harsh-frontier-sanctuary"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-005",
+            "TRT-ECO-012"
+          ],
+          "reason": "Biochar stays genuinely regenerative only when fed genuine forestry/pruning residuals — never clearing healthy living forest."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-011",
+        "TRT-ECO-001",
+        "TRT-BLT-010"
+      ],
+      "alleles": [
+        {
+          "id": "blt013-kontiki-kiln",
+          "name": "Open-Source Kon-Tiki Flame-Curtain Farm Kiln",
+          "legal_or_ecological_fit": "Small orchards and forestry crews turning pruning piles cleanly into local soil sponge.",
+          "precedent": "Ithaka Institute open-design Kon-Tiki steel/soil-pit kilns."
+        },
+        {
+          "id": "blt013-district-heat-char",
+          "name": "Municipal Residual-Heat Pyrolysis District Loop",
+          "legal_or_ecological_fit": "Towns in cold climates coupling park-trimming biochar directly into winter district water pipes.",
+          "precedent": "Stockholm Biochar Project district heating plant."
+        },
+        {
+          "id": "blt013-compost-cocharge",
+          "name": "Biochar-Charged Urban Tree-Pit & Bioswale Mix",
+          "legal_or_ecological_fit": "Suburban retrofits filtering stormwater metals while keeping street trees hydrated.",
+          "precedent": "Stockholm structural biochar street-tree soil system."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "30-day fire-season cool-down and ash-safety check.",
+        "unwind_steps": [
+          "Quench kilns fully with water/soil and verify zero residual smoldering hazards.",
+          "Transfer clean steel cones and heat-exchanger valves to partner forestry or farm cooperatives."
+        ],
+        "receipt_requirement": "Signed Fire-Safe Decommission & Feedstock-Origin Ledger."
+      },
+      "mediabook_chapters": [
+        6,
+        15,
+        20
+      ],
+      "plate_src": "/plates/plate-tk-22-biochar-thermal-cascade.png",
+      "plate_alt": "30-degree isometric flame-curtain biochar kiln piping hot water to a grain drying room above darkened orchard soil",
+      "plate_caption": "PLATE TK-22 · BIOCHAR & THERMAL CASCADE"
+    },
+    {
+      "id": "TRT-BLT-014",
+      "library_slug": "sail-freight-rail-cargo-commons",
+      "title": "Sail-Freight, Rail Spurs & Micro-Cargo Distribution Commons",
+      "cluster": "Built Environment",
+      "capability_summary": "Link island ports, farm valleys, and urban hubs through low-fuel wind-assisted cargo vessels, shared short-line rail spurs, and neighborhood electric cargo-tricycle relays.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in modern working sail-freight operators (Tres Hombres, Fairtransport, Grain de Sail), Swiss/Austrian cooperative rail-freight spurs, and European urban cargo-bike micro-hubs; honest limits include weather-dependent schedules, lower bulk speed, and port-berth access constraints.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-013",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-FIN-002"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "island-archipelago",
+        "marine-coastal",
+        "dense-urban",
+        "peri-urban",
+        "suburban-sprawl-retrofit",
+        "temperate-basin",
+        "cold-alpine"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-002",
+            "TRT-BLT-004"
+          ],
+          "reason": "Low-emission logistics depend on cooperative anchor buyers scheduling around realistic seasonal arrival windows."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-003",
+        "TRT-FIN-010",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "blt014-island-sail-freight",
+          "name": "Wind-Powered Inter-Island Sail-Freight Cooperative",
+          "legal_or_ecological_fit": "Archipelagos and coastal towns hauling durable goods (grains, coffee, timber, salt) across water.",
+          "precedent": "Fairtransport / Sail Cargo Alliance working wind-freight vessels."
+        },
+        {
+          "id": "blt014-rail-microhub",
+          "name": "Short-Line Rail Spur & Last-Mile Cargo-Trike Relay",
+          "legal_or_ecological_fit": "Mid-sized towns swapping noisy diesel box trucks for consolidated neighborhood cargo hubs.",
+          "precedent": "Swiss freight-tram/rail logistics & CoopCycle cargo-bike urban relays."
+        },
+        {
+          "id": "blt014-backhaul-co-op",
+          "name": "Shared Rural Empty-Backhaul Pooling Exchange",
+          "legal_or_ecological_fit": "Zero-capex Day-1 sharing of returning farm vans across cooperative markets.",
+          "precedent": "Regional agricultural milk-run & backhaul consolidation guilds."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 90-day transit-contract fulfillment window.",
+        "unwind_steps": [
+          "Deliver all committed in-transit cargo lots and return refundable crates/pallets.",
+          "Reassign vessel moorings, rail leases, or cargo tricycles to partner regional cooperatives."
+        ],
+        "receipt_requirement": "Signed Manifest-Close & Asset-Transfer Receipt."
+      },
+      "mediabook_chapters": [
+        15,
+        20
+      ],
+      "plate_src": "/plates/plate-tk-23-island-sail-freight-harbor.png",
+      "plate_alt": "30-degree isometric volcanic-island stone harbor quay with two-masted cargo sailboat, quay railcar, and freshwater-lens cistern",
+      "plate_caption": "PLATE TK-23 · SAIL-FREIGHT & CARGO HARBOR"
+    },
+    {
+      "id": "TRT-HUM-008",
+      "library_slug": "midwifery-open-generic-medicines",
+      "title": "Community Midwifery & Open-Protocol Generic Medicines",
+      "cluster": "Human Development",
+      "capability_summary": "Pair gentle, continuous neighborhood midwifery and postpartum home care with transparent, open-protocol compounding and non-profit generic essential-medicine production.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in the Dutch kraamzorg postpartum home-care system, Nordic midwife-led birth centers, and non-profit public-utility generic drug initiatives (Civica Rx, Open Insulin research lineage); honest limits include strict clinical licensing, cold-chain quality control, and immediate hospital transfer readiness for obstetric emergencies.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-LEG-001"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-HUM-002",
+            "TRT-GOV-011"
+          ],
+          "reason": "Safe birth care and generic drug access must stay coupled to licensed clinical backups and open non-enclosure protocols."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-HUM-004",
+        "TRT-HUM-005",
+        "TRT-FIN-009"
+      ],
+      "alleles": [
+        {
+          "id": "hum008-kraamzorg-midwifery",
+          "name": "Continuous Midwifery & Home Postpartum Care (Kraamzorg)",
+          "legal_or_ecological_fit": "Neighborhoods supporting low-risk families at home during the first critical days after birth.",
+          "precedent": "Netherlands national kraamzorg maternity home-care standard."
+        },
+        {
+          "id": "hum008-civica-generics",
+          "name": "Non-Profit Essential Generic Medicine Co-op",
+          "legal_or_ecological_fit": "Hospital/clinic federations buying or manufacturing shortage-prone essentials at cost.",
+          "precedent": "Civica Rx non-profit generic pharmaceutical utility."
+        },
+        {
+          "id": "hum008-remote-tele-clinic",
+          "name": "Remote-Island / Outpost Nurse-Midwife + Triage Relay",
+          "legal_or_ecological_fit": "Isolated settlements maintaining sterile birth kits and rapid weather-safe medevac links.",
+          "precedent": "Rural Nordic and island midwife-led triage stations."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 270-day maternal-continuity window covering active pregnancies.",
+        "unwind_steps": [
+          "Transfer every expectant family and ongoing medication record seamlessly to accredited clinical providers.",
+          "Dispose of expired pharmaceuticals strictly through licensed bio-safe pharmacy take-back."
+        ],
+        "receipt_requirement": "Signed Clinical-Continuity & Licensed-Disposal Receipt."
+      },
+      "mediabook_chapters": [
+        10,
+        12,
+        21
+      ],
+      "plate_src": "/plates/plate-tk-24-midwifery-inclusive-care-commons.png",
+      "plate_alt": "30-degree isometric step-free timber birth sanctuary and apothecary compounding studio around a calm sensory basin",
+      "plate_caption": "PLATE TK-24 · MIDWIFERY & OPEN MEDICINES"
+    },
+    {
+      "id": "TRT-HUM-009",
+      "library_slug": "universal-design-interdependent-care",
+      "title": "Universal Design & Interdependent Assisted Living Commons",
+      "cluster": "Human Development",
+      "capability_summary": "Design every street, home, and civic room to be step-free, sensory-calm, and navigable across wheelchairs, strollers, low vision, and aging bodies — embedding care inside ordinary neighborhoods rather than isolated wards.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Geel, Belgium’s centuries-old host-family living community, Japanese barrier-free universal-design codes, and co-housing interdependent elder-care networks; honest limits include ongoing caregiver fair-pay funding (Tier 1) and never forcing families into unconsented unpaid care loads.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-DEV-003"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-BLT-001",
+        "TRT-HUM-005",
+        "TRT-HUM-007"
+      ],
+      "alleles": [
+        {
+          "id": "hum009-step-free-code",
+          "name": "Zero-Step Visitability & Tactile-Wayfinding Standard",
+          "legal_or_ecological_fit": "New builds and sprawl retrofits adopting wide doors, gentle ramps, and calm acoustics everywhere.",
+          "precedent": "ISO universal-design & Nordic barrier-free civic standards."
+        },
+        {
+          "id": "hum009-geel-neighborhood-care",
+          "name": "Integrated Family & Co-Housing Care Circle (Geel Model)",
+          "legal_or_ecological_fit": "Neighborhoods welcoming elders and neurodivergent adults inside ordinary homes backed by clinicians.",
+          "precedent": "Geel, Belgium centuries-old community family-care tradition."
+        },
+        {
+          "id": "hum009-care-time-co-op",
+          "name": "Paid-Stipend Mutual Care & Respite Rotation",
+          "legal_or_ecological_fit": "Preventing caregiver burnout via funded relief weeks and neighborhood errand networks.",
+          "precedent": "Swiss Zeitvorsorge elder-care credit cooperatives & cooperative home-care guilds."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day individualized transition plan for every supported resident.",
+        "unwind_steps": [
+          "Guarantee uninterrupted accessible housing and funded care backup before changing any service.",
+          "Retain physical ramps, grab bars, and tactile signage permanently in buildings."
+        ],
+        "receipt_requirement": "Signed Resident-Consent & Care-Continuity Receipt."
+      },
+      "mediabook_chapters": [
+        12,
+        14,
+        21
+      ],
+      "plate_src": "/plates/plate-tk-24-midwifery-inclusive-care-commons.png",
+      "plate_alt": "30-degree isometric universal-design courtyard with gentle ramps, shaded intergenerational verandas, and quiet garden pool",
+      "plate_caption": "PLATE TK-24 · UNIVERSAL DESIGN CARE COMMONS"
+    },
+    {
+      "id": "TRT-HUM-010",
+      "library_slug": "conflict-bridging-polyglot-hospitality",
+      "title": "Conflict-Bridging, Polyglot Translation & Sanctuary Hospitality",
+      "cluster": "Human Development",
+      "capability_summary": "Equip diverse communities, pop-up cohorts, and cross-border basins with trained peer mediators, community interpreters, and humane newcomer orientation kitchens so difference strengthens rather than fractures trust.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in community mediation centers (San Francisco Community Boards lineage), cooperative language-interpretation networks (e.g., Cenzontle / worker-owned interpreter co-ops), and sanctuary city welcome hubs; honest limits include respecting voluntary participation and separating trauma care from civic mediation.",
+      "conserved_genes": [
+        "SYN-015",
+        "SYN-016",
+        "SYN-018",
+        "SYN-028"
+      ],
+      "domain_organs": [
+        "DOM-SOC-004",
+        "DOM-SOC-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest",
+        "marine-coastal",
+        "cold-alpine",
+        "island-archipelago",
+        "suburban-sprawl-retrofit",
+        "harsh-frontier-sanctuary",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-003",
+        "TRT-CUL-003",
+        "TRT-CUL-007"
+      ],
+      "alleles": [
+        {
+          "id": "hum010-interpreter-coop",
+          "name": "Member-Owned Community Interpretation & Translation Guild",
+          "legal_or_ecological_fit": "Multilingual towns and international cohorts ensuring equal voice in assemblies and clinics.",
+          "precedent": "Cooperative interpretation networks running multi-channel simultaneous civic audio."
+        },
+        {
+          "id": "hum010-welcome-commons",
+          "name": "Newcomer Orientation House & Legal-Aid Buddy Table",
+          "legal_or_ecological_fit": "Host towns and Hope Sanctuaries onboarding newcomers clearly into local norms and rights.",
+          "precedent": "Municipal intercultural welcome centers & library conversation circles."
+        },
+        {
+          "id": "hum010-dialogue-bridging",
+          "name": "Cross-Divide Facilitated Listening & Joint-Task Workshops",
+          "legal_or_ecological_fit": "Regions repairing polarization by pairing rival neighbors on tangible shared build/garden work.",
+          "precedent": "Community mediation networks & post-conflict joint water/school rebuilding."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 90-day transition protecting open mediation confidentiality.",
+        "unwind_steps": [
+          "Archive anonymous process guides openly while destroying private case notes per participant consent.",
+          "Refer active high-tension disputes to trained independent community mediators."
+        ],
+        "receipt_requirement": "Signed Confidentiality-Destruction & Mediation-Referral Receipt."
+      },
+      "mediabook_chapters": [
+        2,
+        13,
+        17
+      ],
+      "plate_src": "/plates/plate-mb-ch02-language-pavilion.png",
+      "plate_alt": "30-degree isometric open pavilion housing living languages, translation circles, and shared oral memory",
+      "plate_caption": "PLATE HUM-10 · POLYGLOT HOSPITALITY PAVILION"
     }
   ],
   "phenotype_seeds": [
@@ -3890,7 +5679,10 @@
         "TRT-BLT-009": "blt009-timber-passport",
         "TRT-BLT-011": "blt011-commercial-clt",
         "TRT-FIN-011": "fin011-tool-library",
-        "TRT-GOV-008": "gov008-solar-hub"
+        "TRT-GOV-008": "gov008-solar-hub",
+        "TRT-FIN-013": "fin013-raiffeisen-rural",
+        "TRT-CUL-008": "cul008-public-sauna",
+        "TRT-HUM-009": "hum009-step-free-code"
       },
       "spores": [
         "TRT-BLT-007"
@@ -3924,7 +5716,10 @@
         "TRT-HUM-003": "hum003-bioregional-hub",
         "TRT-ECO-008": "eco008-community-vault",
         "TRT-ECO-010": "eco010-shielded-lights",
-        "TRT-HUM-006": "hum006-field-kit"
+        "TRT-HUM-006": "hum006-field-kit",
+        "TRT-CUL-007": "cul007-desert-oasis-school",
+        "TRT-FIN-005": "fin005-organic-loop",
+        "TRT-BLT-013": "blt013-kontiki-kiln"
       },
       "spores": [
         "TRT-FIN-003"
@@ -4010,7 +5805,9 @@
         "TRT-HUM-003": "hum003-commons-kitchen",
         "TRT-HUM-006": "hum006-open-sensor-grid",
         "TRT-FIN-010": "fin010-urban-fab",
-        "TRT-GOV-009": "gov009-deliberation-desk"
+        "TRT-GOV-009": "gov009-deliberation-desk",
+        "TRT-GOV-010": "gov010-hardware-sprint-lab",
+        "TRT-GOV-011": "gov011-cern-ohl"
       },
       "spores": [
         "TRT-BLT-008"
@@ -4059,6 +5856,129 @@
         "TRT-HUM-001": "hum001-polytechnic",
         "TRT-HUM-003": "hum003-bioregional-hub",
         "TRT-HUM-006": "hum006-open-sensor-grid"
+      },
+      "spores": [
+        "TRT-ECO-009"
+      ]
+    },
+    {
+      "id": "alpine-passive-greenhouse-commons",
+      "title": "Alpine Valley Passive Greenhouse & Forestry Commons",
+      "ecotype": "cold-alpine",
+      "scale": "scale-2",
+      "summary": "High-altitude winter-adapted village coupling earth-bermed passive greenhouses, sustained-yield community forestry, rewetted upland peatlands, biochar thermal cascades, and public sauna commons.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-004": "gov004-alpine-melt-court",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-GOV-008": "gov008-solar-hub",
+        "TRT-FIN-002": "fin002-multistakeholder",
+        "TRT-FIN-005": "fin005-organic-loop",
+        "TRT-FIN-013": "fin013-jak-cost-cover",
+        "TRT-ECO-008": "eco008-cold-hardy-library",
+        "TRT-ECO-011": "eco011-climate-battery",
+        "TRT-ECO-012": "eco012-menominee-selection",
+        "TRT-ECO-013": "eco013-ditch-blocking",
+        "TRT-CUL-008": "cul008-public-sauna",
+        "TRT-BLT-001": "blt001-clt-resale",
+        "TRT-BLT-005": "blt005-geothermal-district-loop",
+        "TRT-BLT-009": "blt009-timber-passport",
+        "TRT-BLT-013": "blt013-district-heat-char",
+        "TRT-HUM-003": "hum003-winter-root-cellar-coop",
+        "TRT-HUM-009": "hum009-step-free-code"
+      },
+      "spores": [
+        "TRT-ECO-014"
+      ]
+    },
+    {
+      "id": "archipelago-freshwater-sail-commons",
+      "title": "Volcanic-Island Freshwater Lens & Sail-Freight Commons",
+      "ecotype": "island-archipelago",
+      "scale": "scale-2",
+      "summary": "Self-reliant archipelagic harbor federation pairing freshwater-lens drawdown compacts, marine kelp/coral commons, wind-powered sail-freight relays, solar resilience hubs, and remote nurse-midwife care.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-004": "gov004-island-lens-compact",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-GOV-008": "gov008-solar-hub",
+        "TRT-FIN-002": "fin002-multistakeholder",
+        "TRT-FIN-011": "fin011-tool-library",
+        "TRT-FIN-013": "fin013-rosca-circle",
+        "TRT-ECO-007": "eco007-coral-atoll-nursery",
+        "TRT-CUL-001": "cul001-direct-cap",
+        "TRT-BLT-001": "blt001-clt-resale",
+        "TRT-BLT-004": "blt004-anchor-compact",
+        "TRT-BLT-005": "blt005-parcel-solar",
+        "TRT-BLT-006": "blt006-cistern-reedbed",
+        "TRT-BLT-014": "blt014-island-sail-freight",
+        "TRT-HUM-002": "hum002-coop-clinic",
+        "TRT-HUM-006": "hum006-open-sensor-grid",
+        "TRT-HUM-008": "hum008-remote-tele-clinic"
+      },
+      "spores": [
+        "TRT-ECO-014"
+      ]
+    },
+    {
+      "id": "suburban-strip-mall-to-commons-retrofit",
+      "title": "Suburban Sprawl & Strip-Mall Adaptive Retrofit",
+      "ecotype": "suburban-sprawl-retrofit",
+      "scale": "scale-2",
+      "summary": "Car-dependent commercial corridor converted into walkable courtyard housing, salvage urban-mining yards, asphalt-depaving bioswales, worker-buyout workshops, tool libraries, and universal-design plazas.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-GOV-008": "gov008-solar-hub",
+        "TRT-FIN-002": "fin002-platform-worker-coop",
+        "TRT-FIN-010": "fin010-urban-fab",
+        "TRT-FIN-011": "fin011-tool-library",
+        "TRT-FIN-012": "fin012-marcora-buyout",
+        "TRT-FIN-013": "fin013-raiffeisen-rural",
+        "TRT-ECO-002": "eco002-suburban-lawn-conversion",
+        "TRT-ECO-010": "eco010-shielded-lights",
+        "TRT-ECO-014": "eco014-native-hedgerow",
+        "TRT-CUL-008": "cul008-open-movement-court",
+        "TRT-BLT-001": "blt001-clt-resale",
+        "TRT-BLT-002": "blt002-shaded-courtyard",
+        "TRT-BLT-006": "blt006-depaving-plaza-sponge",
+        "TRT-BLT-009": "blt009-timber-passport",
+        "TRT-BLT-011": "blt011-commercial-clt",
+        "TRT-BLT-012": "blt012-strip-mall-arcade",
+        "TRT-HUM-009": "hum009-step-free-code"
+      },
+      "spores": [
+        "TRT-ECO-009"
+      ]
+    },
+    {
+      "id": "remote-harsh-frontier-hope-sanctuary",
+      "title": "Harsh-Frontier Hope Sanctuary & Cosmolocal Outpost",
+      "ecotype": "harsh-frontier-sanctuary",
+      "scale": "scale-1",
+      "summary": "Austere arid/plateau sanctuary turning bare rock and fierce winds into shade, cisterns, passive winter greens, open science, and biochar soil — sending travelers home with light blueprints and renewed choice.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-pioneer-chalkboard",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-GOV-008": "gov008-remote-beacon-cache",
+        "TRT-GOV-010": "gov010-open-field-station",
+        "TRT-GOV-011": "gov011-cern-ohl",
+        "TRT-ECO-005": "eco005-sand-dam-weir",
+        "TRT-ECO-011": "eco011-walipini-pit",
+        "TRT-CUL-007": "cul007-desert-oasis-school",
+        "TRT-BLT-001": "blt001-clt-resale",
+        "TRT-BLT-005": "blt005-parcel-solar",
+        "TRT-BLT-006": "blt006-cistern-reedbed",
+        "TRT-BLT-007": "blt007-community-mesh",
+        "TRT-HUM-001": "hum001-mobile-field-school",
+        "TRT-HUM-006": "hum006-field-kit",
+        "TRT-HUM-010": "hum010-welcome-commons"
       },
       "spores": [
         "TRT-ECO-009"
