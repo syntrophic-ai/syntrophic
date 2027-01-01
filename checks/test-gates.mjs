@@ -279,6 +279,51 @@ provenance:
       fs.appendFileSync(p, '\nSyntrophic AI uses AI models today.\n');
     },
   },
+  {
+    name: 'expression grammar spec missing falsified-if predicate',
+    gate: 'metadata-gate.mjs',
+    expectedTag: '[METADATA-FALSIFIER]',
+    mutate(dir) {
+      const p = path.join(dir, 'expression/01-epigenetic-expression-and-regulatory-grammar.md');
+      fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/\s*falsified-if:.*\n/, '\n'));
+    },
+  },
+  {
+    name: 'dangling undefined trait ID TRT-GOV-999',
+    gate: 'registry-gate.mjs',
+    expectedTag: '[REGISTRY-SCOPED-REF]',
+    mutate(dir) {
+      fs.appendFileSync(path.join(dir, 'expression/README.md'), '\nSee `TRT-GOV-999`.\n');
+    },
+  },
+  {
+    name: 'circular or missing promoter in expression/TRAITS.yaml',
+    gate: 'expression-gate.mjs',
+    expectedTag: '[EXPRESSION-PROMOTER-INVALID]',
+    mutate(dir) {
+      const p = path.join(dir, 'expression/TRAITS.yaml');
+      const raw = fs.readFileSync(p, 'utf8');
+      const lines = raw.split(/\r?\n/);
+      const hdr = lines.filter((l) => l.trimStart().startsWith('#')).join('\n');
+      const body = JSON.parse(lines.filter((l) => !l.trimStart().startsWith('#')).join('\n'));
+      body.traits[0].promoters = [{ any_of: [body.traits[0].id], reason: 'self cycle' }];
+      fs.writeFileSync(p, hdr + '\n' + JSON.stringify(body, null, 2) + '\n');
+    },
+  },
+  {
+    name: 'trait missing silencing_protocol unwind in expression/TRAITS.yaml',
+    gate: 'expression-gate.mjs',
+    expectedTag: '[EXPRESSION-SILENCING-MISSING]',
+    mutate(dir) {
+      const p = path.join(dir, 'expression/TRAITS.yaml');
+      const raw = fs.readFileSync(p, 'utf8');
+      const lines = raw.split(/\r?\n/);
+      const hdr = lines.filter((l) => l.trimStart().startsWith('#')).join('\n');
+      const body = JSON.parse(lines.filter((l) => !l.trimStart().startsWith('#')).join('\n'));
+      delete body.traits[0].silencing_protocol;
+      fs.writeFileSync(p, hdr + '\n' + JSON.stringify(body, null, 2) + '\n');
+    },
+  },
 ];
 
 let failures = 0;
@@ -288,6 +333,7 @@ for (const gate of [
   'metadata-gate.mjs',
   'prose-gate.mjs',
   'registry-gate.mjs',
+  'expression-gate.mjs',
   'living-gate.mjs',
   'ecosystem-parity.mjs',
 ]) {

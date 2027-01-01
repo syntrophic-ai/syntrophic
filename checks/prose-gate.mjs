@@ -138,10 +138,11 @@ for (const file of mdFiles) {
     const exactSynAi = cleaned.match(/\bSyntrophic\s+AI\b/i);
     const exactArtInt = cleaned.match(/\bartificial intelligence\b/i);
     const exactAi = cleaned.match(/\bAI\b/);
-    const hit = exactSynAi || exactArtInt || exactAi;
+    const exactHousekeeping = cleaned.match(/\bhousekeeping\b/i);
+    const hit = exactSynAi || exactArtInt || exactAi || exactHousekeeping;
     if (hit) {
       errors.push(
-        `[PROSE-TERMINOLOGY] ${rel}: retired term "${hit[0]}" — use "Syntrophic" (or "Syntrophic Intelligence") and "machine intelligence"`
+        `[PROSE-TERMINOLOGY] ${rel}: retired term "${hit[0]}" — use "Syntrophic" (or "Syntrophic Intelligence"), "machine intelligence", and "Conserved Genome"`
       );
     }
   }

@@ -62,6 +62,17 @@ for (const file of allFiles) {
     }
   }
 
+  if (rel.startsWith('expression/') && file.endsWith('.md')) {
+    const trtRe = /^-\s+\*\*`(TRT-[A-Z]{2,8}-\d{3})`\s+—/gm;
+    let tm;
+    while ((tm = trtRe.exec(text)) !== null) {
+      if (definedScoped.has(tm[1])) {
+        errors.push(`[REGISTRY-SCOPED-DUP] ${rel}: duplicate scoped ID definition ${tm[1]}`);
+      }
+      definedScoped.add(tm[1]);
+    }
+  }
+
   if (rel.startsWith('living/experiments/EXP-') && file.endsWith('.md')) {
     const expRe = /^(?:#\s+(EXP-[A-Z]{2,8}-\d{3})\s+—|-\s+\*\*`(EXP-[A-Z]{2,8}-\d{3})`\s+—)/gm;
     let em;
@@ -88,9 +99,9 @@ for (const file of allFiles) {
     }
   }
 
-  // Scoped Ring-2 / Ring-3 ID check (skip TEMPLATE.md placeholders)
-  if (path.basename(file) !== 'TEMPLATE.md') {
-    const scopedMatches = text.match(/\b(?:DOM|EXP)-[A-Z]{2,8}-\d{3}\b/g) || [];
+  // Scoped Ring-2 / Expression / Ring-3 ID check (skip TEMPLATE.md placeholders)
+  if (path.basename(file) !== 'TEMPLATE.md' && !rel.startsWith('expression/templates/')) {
+    const scopedMatches = text.match(/\b(?:DOM|EXP|TRT)-[A-Z]{2,8}-\d{3}\b/g) || [];
     for (const sid of scopedMatches) {
       if (!definedScoped.has(sid)) {
         errors.push(`[REGISTRY-SCOPED-REF] ${rel}: references undefined scoped ID ${sid}`);
@@ -129,7 +140,7 @@ if (!fs.existsSync(ecoPath)) {
   errors.push('[REGISTRY-ECO] ECOSYSTEM.yaml is missing');
 } else {
   const ecoText = fs.readFileSync(ecoPath, 'utf8');
-  for (const requiredKey of ['schema_version:', 'nucleus:', 'domain_pillars:', 'historical_lineage:']) {
+  for (const requiredKey of ['schema_version:', 'nucleus:', 'genetic_toolkit:', 'domain_pillars:', 'historical_lineage:']) {
     if (!ecoText.includes(requiredKey)) {
       errors.push(`[REGISTRY-ECO-KEY] ECOSYSTEM.yaml missing top-level section '${requiredKey}'`);
     }

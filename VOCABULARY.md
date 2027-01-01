@@ -51,10 +51,11 @@ Downstream Syntrophic repositories reference these **permanent Concept IDs (`SYN
 
 ---
 
-## Three-Ring Scoped Namespace Law
+## Three-Ring & Genetic Expression Namespace Law
 
-- **Ring 1 — `SYN-001`..`SYN-028` (Conserved Genome):** Hard-capped at **28** permanent Core Concept IDs in this file under Compression-by-Subsumption (`1-in-1-out`).
+- **Ring 1 — `SYN-001`..`SYN-028` (Conserved Genome):** Hard-capped at **28** permanent Core Concept IDs in this file under Compression-by-Subsumption (`1-in-1-out`). Locked active across every Syntrophic society.
 - **Ring 2 — `DOM-<ORGAN>-NNN` (Formal Domain Organs):** Scoped primitives defined inside `domains/{development,legal,finance,mycelium,intelligence,societies}/` (and federated external organs) without inflating Core `01`–`05` or `VOCABULARY.md`.
+- **Expression Layer — `TRT-<CLUSTER>-NNN` (Genetic Expression Toolkit):** Expressible regenerative trait loci, country-agnostic alleles, regulatory promoters, ecotype receptors, and silencing unwind protocols defined under [`expression/`](expression/README.md) without inflating the 28-gene Conserved Genome.
 - **Ring 3 — `EXP-<ORGAN>-NNN` (Frontier Spores):** Permissionless, bonded experimental trials under `living/experiments/` carrying blast-radius caps, remediation bonds, `expires-on-domain-clock`, and `falsified-if` predicates.
 
 ---

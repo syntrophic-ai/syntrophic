@@ -86,12 +86,12 @@ for (const file of mdFiles) {
     errors.push(`[METADATA-DATE] ${rel}: invalid or missing 'last-reviewed' (${reviewed})`);
   }
 
-  // Ring-2 Domain Organ specifications require falsified-if: predicate
+  // Ring-2 Domain Organ & Epigenetic Expression specs require falsified-if: predicate
   const normRel = rel.replace(/\\/g, '/');
-  if (/^domains\/[^/]+\/0\d-.*\.md$/.test(normRel)) {
+  if (/^domains\/[^/]+\/0\d-.*\.md$/.test(normRel) || /^expression\/0\d-.*\.md$/.test(normRel)) {
     const falsified = getField('falsified-if');
     if (!falsified) {
-      errors.push(`[METADATA-FALSIFIER] ${rel}: Ring-2 spec must declare a non-empty 'falsified-if:' predicate`);
+      errors.push(`[METADATA-FALSIFIER] ${rel}: specification must declare a non-empty 'falsified-if:' predicate`);
     }
   }
 

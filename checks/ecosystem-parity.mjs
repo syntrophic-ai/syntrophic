@@ -201,6 +201,38 @@ if (!fs.existsSync(saiDir)) {
   }
 }
 
+// 4. Genetic Expression Toolkit parity with syntrophic-astro (when present)
+const astroDir = path.join(siblingsDir, 'syntrophic-astro');
+const traitsYamlPath = path.join(root, 'expression', 'TRAITS.yaml');
+if (!fs.existsSync(astroDir)) {
+  skipped.push('syntrophic-astro');
+} else if (fs.existsSync(traitsYamlPath)) {
+  checked.push('syntrophic-astro');
+  const rawYaml = fs.readFileSync(traitsYamlPath, 'utf8');
+  const body = rawYaml
+    .split(/\r?\n/)
+    .filter((l) => !l.trimStart().startsWith('#'))
+    .join('\n')
+    .trim();
+  const traitsData = JSON.parse(body);
+  const astroTraitsPath = path.join(astroDir, 'src', 'data', 'library', 'traits.ts');
+  const astroZonesPath = path.join(astroDir, 'src', 'data', 'library', 'zones.ts');
+  if (!fs.existsSync(astroTraitsPath) || !fs.existsSync(astroZonesPath)) {
+    errors.push('[PARITY-ASTRO-TRAITS] syntrophic-astro missing src/data/library/traits.ts or zones.ts');
+  } else {
+    const at = fs.readFileSync(astroTraitsPath, 'utf8');
+    const az = fs.readFileSync(astroZonesPath, 'utf8');
+    for (const t of traitsData.traits || []) {
+      if (!at.includes(`"${t.id}"`)) {
+        errors.push(`[PARITY-ASTRO-TRAITS] syntrophic-astro/src/data/library/traits.ts missing ${t.id}`);
+      }
+      if (!az.includes(`"slug": "${t.library_slug}"`)) {
+        errors.push(`[PARITY-ASTRO-TRAITS] syntrophic-astro/src/data/library/zones.ts missing slug '${t.library_slug}'`);
+      }
+    }
+  }
+}
+
 if (errors.length > 0) {
   for (const err of errors) console.error(err);
   process.exit(1);

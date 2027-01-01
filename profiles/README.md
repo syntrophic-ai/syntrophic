@@ -20,3 +20,9 @@ Each concise brief maps a Ring-2 Domain Organ onto [`VOCABULARY.md`](../VOCABULA
 | [`ai.md`](ai.md) | [`domains/intelligence/`](../domains/intelligence/README.md) · [`syntrophic.ai/intelligence`](https://syntrophic.ai/intelligence) | `in-development` | Viability Kernels, Hormetic Probing, calibrated Silence Gates (`instrumentation_quest`), Open Memory & Socratic Machine Intelligence |
 | [`human-development.md`](human-development.md) | [`domains/societies/`](../domains/societies/README.md) · [`syntrophic.ai/human-development`](https://syntrophic.ai/human-development) | `specified` | Scale-0 school-first capability, Societal Spore Host-Town Endowments, graduated conflict repair & floor adjudication |
 | [`narrative.md`](narrative.md) | `Syntrophic-Futures` *(private archive)* | `archival` | Superseded publicly by the 22-chapter Digital Mediabook (`syntrophic.ai/mediabook`) |
+
+---
+
+## Composing Organs into Societal Phenotypes
+
+Real communities, cooperatives, land trusts, and pop-up societies do not adopt abstract Domain Organs directly; they compose expressible regenerative initiatives via the **[Genetic Expression Toolkit (`expression/`)](../expression/README.md)** — keeping Ring-1 [`SYN-001`..`SYN-028`](../VOCABULARY.md) active while selecting country-agnostic alleles across 37 trait loci (`TRT-*`) governed by regulatory promoters, ecotype receptors, scale clocks, and controlled silencing protocols.

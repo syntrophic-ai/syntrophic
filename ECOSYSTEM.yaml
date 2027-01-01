@@ -6,8 +6,8 @@
 #   pace-layer: 3-ecosystem
 #   last-reviewed: 2026-12-29
 
-schema_version: "2.1.0"
-last_reviewed: "2026-12-29"
+schema_version: "2.2.0"
+last_reviewed: "2027-01-01"
 next_disturbance_audit: "2027-06-20"
 disturbance_audit_cadence_days: 183
 stewardship_stage: "stage-1-founding-stewardship"
@@ -15,10 +15,21 @@ stewardship_stage: "stage-1-founding-stewardship"
 nucleus:
   id: "syntrophic"
   repo: "syntrophic-ai/syntrophic"
-  commitment: "Hold the Three-Ring Antifragile Monograph: conserved 28-gene Genome (01-05, <7,500 words), six Formal Domain Organs (domains/*), and bonded Ring-3 Frontier Spores (living/experiments/*)."
+  commitment: "Hold the Three-Ring Antifragile Monograph & Genetic Expression Toolkit: conserved 28-gene Genome (01-05, <7,500 words), six Formal Domain Organs (domains/*), 37 Expressible Societal Trait Loci (expression/TRAITS.yaml), and bonded Ring-3 Frontier Spores (living/experiments/*)."
   claim_status: "proposal"
   operational_status: "specified"
   license: "CC-BY-SA-4.0"
+
+genetic_toolkit:
+  id: "syntrophic-expression-toolkit"
+  repo: "syntrophic-ai/syntrophic"
+  expression_path: "expression"
+  catalog_file: "expression/TRAITS.yaml"
+  public_workbench: "https://syntrophic.ai/library/toolkit"
+  locus_count: 37
+  commitment: "Specify 37 expressible regenerative trait loci (TRT-*), country-agnostic alleles, regulatory promoters, epistatic conflict warnings, ecotype receptors, scale gates, and controlled silencing unwind protocols linking Mediabook chapters and Library empirical dossiers to Conserved Genome invariants."
+  claim_status: "proposal"
+  operational_status: "specified"
 
 domain_pillars:
   - id: "syntrophic-development"
@@ -86,7 +97,7 @@ domain_pillars:
 incubators_and_front_doors:
   - id: "research-lab-web"
     repo: "syntrophic.ai"
-    commitment: "Public Research Lab interface hosting the 236-concept Research Library, 22-chapter Digital Mediabook, and collaboration tracks."
+    commitment: "Public Research Lab interface hosting the 236-concept Research Library, 37 expressible Practice Domains and Genetic Expression Toolkit (/library/toolkit), 22-chapter Digital Mediabook, and collaboration tracks."
     claim_status: "proposal"
     operational_status: "observed-operation"
   - id: "org-profile"

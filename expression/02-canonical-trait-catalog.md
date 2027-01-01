@@ -1,0 +1,372 @@
+<!--
+provenance:
+  source: Canonical 37-locus Genetic Expression Toolkit catalog (living/decisions/0007, generated from expression/TRAITS.yaml)
+  claim-status: proposal
+  operational-status: specified
+  pace-layer: 3-ecosystem
+  last-reviewed: 2027-01-01
+  falsified-if: >=2 independent societies following a locus promoter, ecotype, and silencing rule experience avoidable harm, displacement, or ecological degradation attributable to the locus definition
+-->
+
+# 02 — Canonical Trait Catalog (37 Expressible Societal Loci)
+
+Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Conserved Genome**, `SYN-001`..`SYN-028`) remains locked active across every Syntrophic society; these **37 loci (`TRT-*`)** are placed into `expressed`, `dormant`, `bonded-spore`, or `silenced` states according to bioregion, legal tradition, and scale.
+
+- **Interactive Workbench:** [`syntrophic.ai/library/toolkit`](https://syntrophic.ai/library/toolkit)
+- **Empirical Library Dossiers:** `https://syntrophic.ai/library/zones/<library_slug>` *(URL paths preserved; labeled **Practice Domains** in prose)*
+
+## Governance & Coordination (6 Loci)
+
+- **`TRT-GOV-001` — Six-Capital Wealth Accounting:** Track Ecological, Social, Human, Cultural, Infrastructural, and Financial flows as a non-aggregable vector where absent is not zero.
+  - *Library Slug:* `wealth` · *Min Scale:* `scale-1` · *Claim / Status:* `proposal` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-025`, `SYN-026` · `DOM-DEV-002`, `DOM-INT-001`
+  - *Alleles (2):* Scale-1 Open Six-Column Ledger · Bioregional Statutory Vector Report
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* One full fiscal reporting quarter (90 days) + annual ecological baseline close.
+  - *Mediabook Chapters:* Ch. 01, Ch. 08, Ch. 21
+
+- **`TRT-GOV-002` — Consequence-Bearing Civic Assemblies:** Seat affected inhabitants, workers, and stewards in time-bounded, recallable councils passing the Arbiter Test.
+  - *Library Slug:* `community-engagement` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-016`, `SYN-017`, `SYN-028` · `DOM-LEG-002`, `DOM-SOC-005`
+  - *Alleles (3):* Scale-1 Sociocratic Consent Circle · Mixed Sortition & Delegate Civic Council · Fixed-Term Council with Intergenerational Proxy
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 60-day member notice window + completion of pending recall or appeal hearings.
+  - *Mediabook Chapters:* Ch. 10, Ch. 11, Ch. 17
+
+- **`TRT-GOV-003` — Graduated Conflict Repair & Restorative Justice:** Resolve sub-threshold disputes through Ostrom-style graduated repair before escalating acute harm into protection and formal law.
+  - *Library Slug:* `justice-healing` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-015`, `SYN-016`, `SYN-028` · `DOM-SOC-004`, `DOM-SOC-005`
+  - *Alleles (2):* Scale-1 Mediated Repair Circle · Rotating Independent Appeal Tribunal
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 90-day transition + closure of all active repair agreements and safety plans.
+  - *Mediabook Chapters:* Ch. 13, Ch. 17, Ch. 22
+
+- **`TRT-GOV-004` — Watershed & Aquifer Commons Tribunals:** Govern shared river basins, surface canals, and aquifers by proportional allocation, transparent measurement, and drought-clock rules.
+  - *Library Slug:* `water-governance` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-013`, `SYN-017`, `SYN-025`, `SYN-026` · `DOM-DEV-002`, `DOM-LEG-003`
+  - *Alleles (2):* Rotational Ditch Association (Acequia Model) · Metered Aquifer Recharge Budget Board
+  - *Promoters:* any of `TRT-GOV-002`
+  - *Ecotype Receptors:* `brittle-dryland`, `temperate-basin`, `peri-urban`, `humid-forest`
+  - *Silencing Cooling Clock:* One full hydrological water year (365 days) spanning wet and dry seasons.
+  - *Mediabook Chapters:* Ch. 14, Ch. 17, Ch. 20
+
+- **`TRT-GOV-005` — Stewardship Trusts & Purpose Foundations:** Isolate long-horizon land, mission, and ecological covenants from speculative operating debt using country-agnostic fiduciary vehicles.
+  - *Library Slug:* `stewardship-trusts` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-003`, `SYN-011`, `SYN-017`, `SYN-028` · `DOM-LEG-001`, `DOM-LEG-003`
+  - *Alleles (3):* Common-Law Perpetual Purpose Trust · Civil-Law Asset-Locked Foundation · Customary Commons / Waqf-Lineage Endowment
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Minimum 180-day statutory legal review + supermajority enforcer and beneficiary notice.
+  - *Mediabook Chapters:* Ch. 07, Ch. 16, Ch. 17
+
+- **`TRT-GOV-006` — Pop-Up Societies & Host-Town Reciprocity Compacts:** Couple temporary residencies and pop-up societal sandboxes to local host towns through first-loss bonds and permanent residual endowments.
+  - *Library Slug:* `host-town-reciprocity` · *Min Scale:* `scale-1` · *Claim / Status:* `proposal` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-012`, `SYN-016`, `SYN-019`, `SYN-023` · `DOM-SOC-003`, `DOM-LEG-004`
+  - *Alleles (2):* Municipal Infrastructure Residual Endowment · Off-Season Non-Displacing Housing Compact
+  - *Promoters:* any of `TRT-GOV-003`
+  - *Ecotype Receptors:* `visiting-cohort`, `peri-urban`, `dense-urban`
+  - *Silencing Cooling Clock:* 30-day post-departure physical site audit + host-town verification.
+  - *Mediabook Chapters:* Ch. 05, Ch. 13, Ch. 17
+
+## Economy & Finance (8 Loci)
+
+- **`TRT-FIN-001` — Biophysical & Thermodynamic Accounting:** Anchor production, maintenance reserves, and pricing inside real solar income, soil renewal, and split-dissipation material budgets.
+  - *Library Slug:* `bioeconomics` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-007`, `SYN-023`, `SYN-025` · `DOM-DEV-002`, `DOM-DEV-003`
+  - *Alleles (2):* Site-Level Water, Energy & Waste Mass Balance · Bioregional Ceiling & Social Floor Portrait
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* One seasonal production cycle (90–180 days).
+  - *Mediabook Chapters:* Ch. 01, Ch. 06, Ch. 08
+
+- **`TRT-FIN-002` — Worker & Multi-Stakeholder Cooperatives:** Anchor productive enterprises in member ownership, one-member-one-vote accountability, and indivisible reinvestment reserves.
+  - *Library Slug:* `cooperatives` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-010`, `SYN-012`, `SYN-017` · `DOM-FIN-001`, `DOM-FIN-002`, `DOM-LEG-001`
+  - *Alleles (2):* Worker-Owned Cooperative Enterprise · Multi-Stakeholder Solidarity Cooperative
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Statutory member-assembly notice (90–180 days) + independent valuation.
+  - *Mediabook Chapters:* Ch. 11, Ch. 12
+
+- **`TRT-FIN-003` — Cost-Covering Mutual Credit & Clearing:** Clear local trade between trusted enterprises using zero-sum mutual credit priced transparently to cover operating and default reserves.
+  - *Library Slug:* `financial-protocols` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-011`, `SYN-024` · `DOM-FIN-006`, `DOM-FIN-002`
+  - *Alleles (2):* Business-to-Business Trade Circuit · Second-Degree Cooperative Clearing Pool
+  - *Promoters:* any of `TRT-FIN-008` / `TRT-GOV-001` / `TRT-FIN-002`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `brittle-dryland` · *Excluded:* `visiting-cohort`
+  - *Silencing Cooling Clock:* Minimum 180-day managed wind-down with new debit issuance frozen.
+  - *Mediabook Chapters:* Ch. 16, Ch. 20
+
+- **`TRT-FIN-004` — Detached-Signature Verifiable Ledgers:** Maintain append-only, auditable transfer registers with detached cryptographic proofs subordinate to real legal trusts and human appeal.
+  - *Library Slug:* `defi-smart-contracts` · *Min Scale:* `scale-2` · *Claim / Status:* `proposal` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-024`, `SYN-026`, `SYN-027` · `DOM-FIN-004`, `DOM-LEG-003`, `DOM-MYC-001`
+  - *Alleles (2):* Offline-Replayable Signed Event Log · Transfer-Restricted Compliant Unit Register
+  - *Promoters:* any of `TRT-GOV-005` / `TRT-FIN-008`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `brittle-dryland`, `humid-forest`
+  - *Silencing Cooling Clock:* 90-day read-only export window + legal custodian reconciliation.
+  - *Mediabook Chapters:* Ch. 16, Ch. 19
+
+- **`TRT-FIN-005` — Metabolic Cross-Feeding & Industrial Symbiosis:** Couple upstream thermal, water, organic, and material residuals directly to downstream receivers with seasonal storage buffers.
+  - *Library Slug:* `circular-economy` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-007`, `SYN-022`, `SYN-023` · `DOM-DEV-002`, `DOM-DEV-004`
+  - *Alleles (2):* Kitchen-to-Soil Compost & Thermal Loop · Multi-Plant Steam, Water & Byproduct Mesh
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* 60–120 days aligned to contracted feedstock/buffer turnover.
+  - *Mediabook Chapters:* Ch. 06, Ch. 08, Ch. 15
+
+- **`TRT-FIN-006` — Member-Owned Energy Cooperatives:** Shift generation, efficiency retrofits, and tariff reinvestment into transparent member-owned utility cooperatives.
+  - *Library Slug:* `energy-democracy` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-010`, `SYN-013`, `SYN-025` · `DOM-DEV-002`, `DOM-FIN-002`
+  - *Alleles (2):* Urban Virtual Net-Metering Solar Co-op · Bioregional Micro-Hydro, Wind & Thermal Co-op
+  - *Promoters:* any of `TRT-FIN-002` / `TRT-GOV-005`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Minimum 180-day regulated utility transfer notice.
+  - *Mediabook Chapters:* Ch. 05, Ch. 16
+
+- **`TRT-FIN-007` — Second-Degree Cooperative Federation:** Link autonomous Scale-1 cooperatives into a shared support federation for banking, R&D, training, and shock-absorbing redeployment.
+  - *Library Slug:* `mondragon` · *Min Scale:* `scale-3` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-012`, `SYN-013`, `SYN-018` · `DOM-FIN-006`, `DOM-MYC-001`, `DOM-SOC-001`
+  - *Alleles (2):* District R&D & Inter-Coop Solidarity Pact · Cross-Border Open-Protocol Cooperative Alliance
+  - *Promoters:* any of `TRT-FIN-002`; any of `TRT-HUM-001`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin` · *Excluded:* `visiting-cohort`
+  - *Silencing Cooling Clock:* 365-day inter-cooperative withdrawal notice.
+  - *Mediabook Chapters:* Ch. 09, Ch. 12, Ch. 20
+
+- **`TRT-FIN-008` — Two-Layer Coupled Capital & Progressive Stewardship Equity:** Pair a protected Stewardship Root with a dynamic Canopy enterprise waterfall paying wages/taxes first, maintenance second, and progressive equity from a conserved pool.
+  - *Library Slug:* `coupled-capital` · *Min Scale:* `scale-1` · *Claim / Status:* `proposal` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-010`, `SYN-011`, `SYN-025` · `DOM-FIN-001`, `DOM-FIN-002`, `DOM-FIN-003`, `DOM-FIN-005`
+  - *Alleles (2):* Scale-1 Zero-Custody Direct Settlement · 4-Tier Statutory Waterfall & FIFO Redemption Pool
+  - *Promoters:* any of `TRT-GOV-005` / `TRT-BLT-001`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Minimum 180-day investor/worker notice + statutory redemption queue.
+  - *Mediabook Chapters:* Ch. 16
+
+## Land & Ecology (6 Loci)
+
+- **`TRT-ECO-001` — Syntropic Agroforestry (Successional):** Accelerate multi-strata living soil and food-timber succession through dense consortia, rhythmic pruning, and organic soil armor.
+  - *Library Slug:* `syntropic-agriculture` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-007`, `SYN-019` · `DOM-DEV-001`, `DOM-DEV-002`
+  - *Alleles (2):* Tropical Multi-Strata Food & Timber Lines · Dryland Alley-Cropping & Biomass Hedges
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `humid-forest`, `temperate-basin`, `peri-urban`, `brittle-dryland` · *Excluded:* `dense-urban`
+  - *Silencing Cooling Clock:* One full annual pruning and fruiting cycle (365 days).
+  - *Mediabook Chapters:* Ch. 01, Ch. 06, Ch. 15
+
+- **`TRT-ECO-002` — Contour Hydrology & Polyculture Guilds:** Read slope, sun, wind, and drainage to slow, spread, and sink rainfall across nested human-and-ecology spatial rings.
+  - *Library Slug:* `permaculture` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-004`, `SYN-006`, `SYN-008` · `DOM-DEV-001`, `DOM-DEV-004`
+  - *Alleles (2):* Keyline Subsoiling & Vegetated Contour Swales · Micro-Climate Courtyard & Edible Guild
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* One rainy season verification check (180–365 days).
+  - *Mediabook Chapters:* Ch. 04, Ch. 14
+
+- **`TRT-ECO-003` — Holistic Management & Planned Brittle-Grassland Grazing:** Coordinate high-density herd impact with long vegetative recovery strictly in brittle, seasonal grasslands backed by soil monitoring.
+  - *Library Slug:* `holistic-management` · *Min Scale:* `scale-1` · *Claim / Status:* `contested` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-008`, `SYN-025`, `SYN-026` · `DOM-DEV-001`, `DOM-INT-003`
+  - *Alleles (2):* Short-Duration Rotational Paddock Grazing · Multi-Species Silvopasture Integration
+  - *Promoters:* any of `TRT-GOV-001` / `TRT-FIN-001`
+  - *Ecotype Receptors:* `brittle-dryland`, `temperate-basin` · *Excluded:* `dense-urban`, `humid-forest`, `visiting-cohort`
+  - *Silencing Cooling Clock:* Full paddock recovery cycle (90–365 days depending on rainfall).
+  - *Mediabook Chapters:* Ch. 05, Ch. 06
+
+- **`TRT-ECO-004` — Degraded Basin & Riparian Restoration:** Heal compacted, eroded, and denuded riverbanks and basins using pioneer natives, erosion checks, and multi-decade stewardship.
+  - *Library Slug:* `landscape-restoration` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-002`, `SYN-019`, `SYN-025` · `DOM-DEV-001`, `DOM-DEV-002`
+  - *Alleles (2):* Pioneer Nurse-Crop & Assisted Natural Regeneration · Riparian Floodplain Setback & Wetland Re-meander
+  - *Promoters:* any of `TRT-GOV-005` / `TRT-GOV-004`
+  - *Ecotype Receptors:* `brittle-dryland`, `humid-forest`, `temperate-basin`, `peri-urban` · *Excluded:* `visiting-cohort`
+  - *Silencing Cooling Clock:* 365-day hydrological review + covenant transfer verification.
+  - *Mediabook Chapters:* Ch. 14, Ch. 20, Ch. 21
+
+- **`TRT-ECO-005` — Arid Water-Capture & Desert-to-Forest Succession:** Turn dry, crusted landscapes toward living soil and shaded woodland using stone bunds, zai pits, sand dams, and gabion check-dams.
+  - *Library Slug:* `arid-water-harvesting` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-004`, `SYN-006`, `SYN-019` · `DOM-DEV-001`, `DOM-DEV-002`, `DOM-DEV-004`
+  - *Alleles (2):* Zai Planting Pits & Contour Stone Bunds · Gabion Check-Dams, Rock Terraces & Sand Dams
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `brittle-dryland`, `peri-urban` · *Excluded:* `humid-forest`, `dense-urban`
+  - *Silencing Cooling Clock:* One full monsoon/rainy cycle (365 days) with spillway inspection.
+  - *Mediabook Chapters:* Ch. 05, Ch. 14, Ch. 20
+
+- **`TRT-ECO-006` — Expanding Reserve Corridors & Cultural Fire Mosaic:** Cluster compact human settlements inside expanding connected nature reserves steered by low-intensity seasonal fire stewardship.
+  - *Library Slug:* `biodiversity-corridors` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-013`, `SYN-016`, `SYN-019`, `SYN-025` · `DOM-DEV-001`, `DOM-LEG-001`
+  - *Alleles (2):* Linked Wildlife Easement & Compact Footprint · Early-Dry-Season Cultural Mosaic Burning
+  - *Promoters:* any of `TRT-GOV-005` / `TRT-GOV-002`
+  - *Ecotype Receptors:* `brittle-dryland`, `humid-forest`, `temperate-basin`, `peri-urban` · *Excluded:* `dense-urban`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 365-day seasonal migration and fire-fuel load review.
+  - *Mediabook Chapters:* Ch. 14, Ch. 20, Ch. 22
+
+## Living Culture (4 Loci)
+
+- **`TRT-CUL-001` — Carrying-Capacity Regenerative Hospitality:** Cap visitor volume inside local ecological and housing ceilings while routing spend directly to local makers and land care.
+  - *Library Slug:* `hope-tourism` · *Min Scale:* `scale-1` · *Claim / Status:* `proposal` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-007`, `SYN-011`, `SYN-016` · `DOM-DEV-003`, `DOM-SOC-003`, `DOM-FIN-001`
+  - *Alleles (2):* Pre-Arrival Carrying-Capacity Direct Booking · Transparent Conservation & Upkeep Fee Pool
+  - *Promoters:* any of `TRT-BLT-001` / `TRT-GOV-005` / `TRT-GOV-006`
+  - *Ecotype Receptors:* `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `dense-urban`
+  - *Silencing Cooling Clock:* Fulfill all confirmed seasonal bookings (60–180 days).
+  - *Mediabook Chapters:* Ch. 05, Ch. 16
+
+- **`TRT-CUL-002` — Civic Atelier & Patronage Commons:** Maintain permanently affordable studios, fabrication labs, and public arts infrastructure anchoring local identity and craft dignity.
+  - *Library Slug:* `arts-creative-economy` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-018`, `SYN-019` · `DOM-LEG-001`, `DOM-SOC-002`
+  - *Alleles (2):* Asset-Locked Cultural Studio Trust · Cross-Subsidized Craft & Makerspace Commons
+  - *Promoters:* any of `TRT-BLT-001` / `TRT-GOV-005` / `TRT-GOV-006`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 90-day resident artist and tool-library transition notice.
+  - *Mediabook Chapters:* Ch. 11, Ch. 12, Ch. 14
+
+- **`TRT-CUL-003` — Living Heritage & Ecological Memory:** Protect languages, craft lineages, songs, and place-based ecological knowledge as active civic infrastructure under community consent.
+  - *Library Slug:* `cultural-preservation` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-016`, `SYN-018`, `SYN-019` · `DOM-INT-004`, `DOM-SOC-002`
+  - *Alleles (2):* Intergenerational Language & Craft Nest · Consent-Tiered Sovereign Heritage Archive
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 180-day custodian consultation + community consent review.
+  - *Mediabook Chapters:* Ch. 02, Ch. 13, Ch. 21
+
+- **`TRT-CUL-004` — Seasonal Stewardship & Convivial Rhythm:** Anchor annual civic life in shared seasonal workdays, harvest feasts, reflection assemblies, and grief/welcome rites.
+  - *Library Slug:* `community-rituals` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-015`, `SYN-018`, `SYN-026` · `DOM-SOC-002`, `DOM-SOC-004`
+  - *Alleles (2):* Seasonal Ditch/Garden Workday & Shared Table · Protected Rest, Welcome & Grief-Holding Calendar
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* One seasonal quarter (90 days).
+  - *Mediabook Chapters:* Ch. 13, Ch. 21, Ch. 22
+
+## Built Environment (8 Loci)
+
+- **`TRT-BLT-001` — Non-Market & Stewardship-Anchored Housing:** Decouple underlying residential land from speculative resale so dwellings stay cost-covering, durable, and resident-stewarded across generations.
+  - *Library Slug:* `housing` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-010`, `SYN-011`, `SYN-012`, `SYN-018` · `DOM-LEG-001`, `DOM-FIN-002`, `DOM-FIN-005`
+  - *Alleles (4):* Limited-Profit Cost-Rent Revolving Association · Stewardship Ground-Lease + Shared-Equity Formula · Dual-Key Non-Speculative Tenant Syndicate · Scale-1 Pioneer Co-Lease & 30-Day Exit Pact
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `brittle-dryland`, `humid-forest`
+  - *Silencing Cooling Clock:* Minimum 365-day resident notice + independent legal/housing review.
+  - *Mediabook Chapters:* Ch. 04, Ch. 15, Ch. 16
+
+- **`TRT-BLT-002` — Neuroarchitectural Third Spaces & Canopy Plazas:** Design human-scale streets, colonnades, acoustic sanctuaries, and shaded plazas tuned to nervous-system calm, daylight, and neighborly presence.
+  - *Library Slug:* `public-architecture` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-004`, `SYN-018` · `DOM-DEV-001`, `DOM-DEV-005`
+  - *Alleles (2):* Passive-Cooling Courtyard & Colonnade Typology · Adaptive-Reuse Civic Commons & Library Plaza
+  - *Promoters:* any of `TRT-BLT-001` / `TRT-GOV-005` / `TRT-GOV-006`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* 90-day public accessibility notice + structural maintenance check.
+  - *Mediabook Chapters:* Ch. 03, Ch. 14, Ch. 15
+
+- **`TRT-BLT-003` — Shielded Rainwater Streets & Human-Scale Transit:** Reclaim surplus asphalt into shaded pedestrian corridors, bioswales, and human-scale transit while preserving >= 3.5 m emergency-vehicle clearway.
+  - *Library Slug:* `mobility` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-008`, `SYN-016`, `SYN-025` · `DOM-DEV-005`, `DOM-DEV-003`
+  - *Alleles (2):* Tactical Trial Superblock & Modular Bioswales · Permanent 3-Lane Asphalt-to-Bioswale Reclamation
+  - *Promoters:* any of `TRT-BLT-001` / `TRT-GOV-005`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `brittle-dryland` · *Excluded:* `visiting-cohort`
+  - *Silencing Cooling Clock:* 120-day municipal traffic & fire-safety review.
+  - *Mediabook Chapters:* Ch. 15
+
+- **`TRT-BLT-004` — Anchor-Institution & Neighborhood Procurement Loops:** Redirect recurring purchasing by hospitals, universities, kitchens, and housing trusts toward local worker cooperatives and circular producers.
+  - *Library Slug:* `regenerative-nodes` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-010`, `SYN-013` · `DOM-FIN-001`, `DOM-MYC-001`
+  - *Alleles (2):* Institutional Anchor Purchasing Compact · Federated Neighborhood Bulk-Buying Union
+  - *Promoters:* any of `TRT-FIN-002` / `TRT-GOV-001`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin` · *Excluded:* `visiting-cohort`
+  - *Silencing Cooling Clock:* 90–180 days aligned to supplier crop and contract cycles.
+  - *Mediabook Chapters:* Ch. 08, Ch. 15, Ch. 16
+
+- **`TRT-BLT-005` — Microgrids, District Thermal Coupling & Solar Income:** Couple passive-envelope efficiency, distributed solar/storage, and shared district heat/cooling sized to honest seasonal loads.
+  - *Library Slug:* `energy` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-023`, `SYN-025` · `DOM-DEV-002`, `DOM-DEV-003`, `DOM-DEV-004`
+  - *Alleles (2):* Scale-1 Passive Envelope + Solar-Battery Baseload · Ambient District Heating / Cooling Loop
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Minimum 120-day grid/utility transfer + winter/summer peak safety buffer.
+  - *Mediabook Chapters:* Ch. 04, Ch. 05
+
+- **`TRT-BLT-006` — Permeable Sponge Infrastructure & Living Machines:** Integrate rainwater cisterns, bioswales, permeable paving, and ecological greywater treatment directly into human settlement geometry.
+  - *Library Slug:* `water-systems` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-004`, `SYN-007`, `SYN-025` · `DOM-DEV-002`, `DOM-DEV-004`
+  - *Alleles (2):* Roof Cistern + Constructed Reedbed Loop · Municipal Sponge Streets & Retention Plazas
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* One full seasonal rain/dry cycle (180–365 days).
+  - *Mediabook Chapters:* Ch. 04, Ch. 14, Ch. 15
+
+- **`TRT-BLT-007` — Local-First Mesh & Sovereign Data Commons:** Operate resilient local-first networks, open protocols, and community-owned fiber/data vaults keeping contributor memory private by default.
+  - *Library Slug:* `digital-infrastructure` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-013`, `SYN-024`, `SYN-027` · `DOM-MYC-001`, `DOM-INT-004`
+  - *Alleles (2):* Cooperative Rooftop Mesh / Municipal Fiber · Local-First Encrypted Open Memory Vault
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 90-day member data-export window.
+  - *Mediabook Chapters:* Ch. 19, Ch. 20
+
+- **`TRT-BLT-008` — Viability-Bounded Machine Intelligence & Open Memory:** Evaluate candidate machine intelligence tools bounded by non-scalar Six-Capital viability kernels, Silence Gates, and private contributor memory.
+  - *Library Slug:* `reciprocal-machine-intelligence` · *Min Scale:* `scale-1` · *Claim / Status:* `proposal` / `in-development`
+  - *Conserved Genome & Organ Bindings:* `SYN-009`, `SYN-015`, `SYN-016`, `SYN-017` · `DOM-INT-001`, `DOM-INT-002`, `DOM-INT-003`, `DOM-INT-004`, `DOM-INT-005`
+  - *Alleles (2):* Offline Viability & Silence-Gate Lab Bench (R&D) · Glass-Box Socratic Reasoning Assistant (R&D)
+  - *Promoters:* any of `TRT-BLT-007`; any of `TRT-GOV-002`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* Immediate kill-switch for automated recommendations + 30-day archive review.
+  - *Mediabook Chapters:* Ch. 18, Ch. 19
+
+## Human Development (5 Loci)
+
+- **`TRT-HUM-001` — School-First Polytechnic & Socratic Mastery:** Anchor every neighborhood and venture in lifelong technical craft, ecological literacy, open-book finance, and Socratic inquiry.
+  - *Library Slug:* `education` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-009`, `SYN-012`, `SYN-018`, `SYN-019` · `DOM-SOC-001`, `DOM-INT-005`
+  - *Alleles (2):* Scale-0/1 Guild Study & Apprenticeship Circle · Bioregional Polytechnic & Solar Engineering Campus
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* End of current academic/apprenticeship term (minimum 90 days).
+  - *Mediabook Chapters:* Ch. 09, Ch. 10, Ch. 18
+
+- **`TRT-HUM-002` — Preventive Community Clinics & Open Diagnostics:** Shift primary health upstream into neighborhood prevention, clean water/food access, cooperative clinics, and open-protocol diagnostics.
+  - *Library Slug:* `health-biotech` · *Min Scale:* `scale-2` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-016`, `SYN-018`, `SYN-025` · `DOM-SOC-002`, `DOM-INT-004`
+  - *Alleles (2):* Neighborhood Primary-Care Team (EBAIS Model) · Member-Owned Health & Open-Diagnostic Co-op
+  - *Promoters:* any of `TRT-GOV-005` / `TRT-FIN-002`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin` · *Excluded:* `visiting-cohort`
+  - *Silencing Cooling Clock:* Minimum 180-day licensed clinical handover notice.
+  - *Mediabook Chapters:* Ch. 12, Ch. 18
+
+- **`TRT-HUM-003` — Bioregional Food Webs & Commons Kitchens:** Couple local producers, storage hubs, school meals, and neighborhood kitchens so fresh nourishment circulates within reach of every household.
+  - *Library Slug:* `food-systems` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-006`, `SYN-018`, `SYN-025` · `DOM-DEV-004`, `DOM-FIN-001`
+  - *Alleles (2):* Neighborhood Commons Kitchen & Harvest Pantry · Farmer-Owned Cold-Chain & School-Meal Hub
+  - *Promoters:* None (eligible as a root trait)
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`
+  - *Silencing Cooling Clock:* 60–120 days covering planted farm-to-table commitments.
+  - *Mediabook Chapters:* Ch. 04, Ch. 06, Ch. 08
+
+- **`TRT-HUM-004` — Neighborhood Early-Childhood Ateliers:** Treat the first six years as core civic infrastructure through light-filled, play-rich cooperative ateliers embedded near homes and gardens.
+  - *Library Slug:* `childcare-early-learning` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-016`, `SYN-018`, `SYN-019` · `DOM-SOC-001`, `DOM-SOC-002`
+  - *Alleles (2):* Municipal / Cooperative Reggio Atelier · Outdoor Nature & Garden Kindergarten
+  - *Promoters:* any of `TRT-BLT-001` / `TRT-GOV-005` / `TRT-FIN-002`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Full school year or minimum 120-day family placement notice.
+  - *Mediabook Chapters:* Ch. 09, Ch. 12, Ch. 21
+
+- **`TRT-HUM-005` — Lifecycle Role Complementarity & Elder Courtyards:** Weave children, working builders, caregivers, people in recovery, and elders into shared architecture where belonging outlasts wage output.
+  - *Library Slug:* `multigenerational-living` · *Min Scale:* `scale-1` · *Claim / Status:* `established` / `specified`
+  - *Conserved Genome & Organ Bindings:* `SYN-018`, `SYN-019` · `DOM-SOC-002`, `DOM-LEG-001`
+  - *Alleles (2):* Mixed-Age Courtyard & Accessible Cluster · Cross-Generation Mentorship & Neighbor-Care Compact
+  - *Promoters:* any of `TRT-BLT-001`
+  - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`
+  - *Silencing Cooling Clock:* Minimum 365-day housing & care transition window.
+  - *Mediabook Chapters:* Ch. 12, Ch. 21, Ch. 22
+
+## Six Reference Societal Phenotype Seeds
+
+| Seed ID | Name | Ecotype | Scale | Expressed | Bonded Spores |
+|---|---|---|---|---|---|
+| `urban-cost-rent-cooperative` | Urban Non-Market Housing & Guild Block | `dense-urban` | `scale-2` | 19 | 1 |
+| `arid-desert-to-forest-trust` | Arid-to-Forest Grazing & Water-Capture Basin | `brittle-dryland` | `scale-2` | 19 | 1 |
+| `humid-syntropic-commons` | Humid Syntropic Agroforestry & Bioregional Mesh | `humid-forest` | `scale-2` | 23 | 1 |
+| `popup-startup-society` | Pop-Up Startup Society & Societal Sandbox | `visiting-cohort` | `scale-1` | 10 | 1 |
+| `selective-science-residency` | Selective Science & Machine Intelligence Lab Residency | `peri-urban` | `scale-1` | 11 | 1 |
+| `minimal-scale1-pioneer` | Minimal Scale-1 Pioneer Micro-Nucleus | `peri-urban` | `scale-1` | 5 | 0 |

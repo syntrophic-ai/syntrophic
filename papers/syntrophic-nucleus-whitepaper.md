@@ -266,6 +266,14 @@ flowchart TD
     SPORE -.->|"3-Context Promotion / Compost"| CORE
 ```
 
+### 7.1 The Genetic Expression Toolkit: Conserved Genome vs. Expressible Societal Phenotypes
+
+Under [`living/decisions/0007`](../living/decisions/0007-genetic-expression-toolkit-and-societal-phenotypes.md), Syntrophic links three public instruments into a single living synthesis: **the Digital Mediabook** (`syntrophic.ai/mediabook`, narrative and perceptual hook across 22 chapters), **the Research Library** (`syntrophic.ai/library`, centuries of historical and scientific evidence across 37 Practice Domains), and **the Genetic Expression Toolkit** ([`expression/`](../expression/README.md), interactive workbench at `syntrophic.ai/library/toolkit`).
+
+Just as every cell in a living organism preserves the same core genome while expressing specialized tissues matched to its environment, every Syntrophic society keeps **Ring 1 (`SYN-001`..`SYN-028`) permanently active** — protecting ecological and safety non-harm floors, consequence-bearing human standing, statutory wages and funded upkeep before surplus, Dual-Clock provenance, Silence Gates, and materially non-punitive exit. Above that invariant foundation, societies compose distinct **Societal Phenotypes** by placing **37 Expressible Trait Loci (`TRT-*`)** — from non-market housing, stewardship trusts, and coupled capital to arid water-capture, *Holistic Management* planned grazing, syntropic agroforestry, mutual credit, cooperative childcare, and host-town reciprocity — into `expressed`, `dormant`, `bonded-spore`, or `silenced` states.
+
+Because real regenerative initiatives are coupled rather than isolated checkboxes, every locus in [`expression/TRAITS.yaml`](../expression/TRAITS.yaml) specifies **polymorphic country-agnostic alleles** (`SYN-008`), **regulatory promoters** (warning, for instance, when commercial Canopy or street-upgrade traits are activated without a non-speculative land or housing tenure root), **biophysical ecotype receptors** (preventing brittle-dryland grazing practices from being misapplied to dense urban blocks or humid forests), **developmental scale gates** (`SYN-012`), and **controlled silencing protocols** requiring Dual-Clock cooling notice, obligation settlement, resident tenure protection, and signed Compost Receipts before deactivating an active trait.
+
 Independent implementations may choose any programming language, jurisdiction, or release cadence, provided that wherever two Syntrophic systems touch across a boundary, they honor **Five Minimal Intersection Seams**:
 
 1. **Seam 1 — Identity, Agency & The Agent Rule:** Distinguish `human individual`, `constituted organization`, `software / machine intelligence participant`, and `stewarded ecological entity`; keep local IDs distinct from cross-boundary resolvable IDs; never grant machine intelligence agents disguised civic personhood.

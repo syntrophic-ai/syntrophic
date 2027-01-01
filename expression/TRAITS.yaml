@@ -1,0 +1,2686 @@
+# TRAITS.yaml — Canonical Genetic Expression Toolkit Registry (37 Expressible Trait Loci)
+# Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers for zero-dependency parsing).
+# provenance:
+#   source: Epigenetic Expression Layer (living/decisions/0007)
+#   claim-status: proposal
+#   operational-status: specified
+#   pace-layer: 3-ecosystem
+#   last-reviewed: 2027-01-01
+{
+  "schema_version": "1.0.0",
+  "last_reviewed": "2027-01-01",
+  "conserved_genome_range": "SYN-001..SYN-028",
+  "expression_states": [
+    "expressed",
+    "dormant",
+    "bonded-spore",
+    "silenced"
+  ],
+  "ecotypes": [
+    {
+      "id": "dense-urban",
+      "label": "Dense Urban",
+      "summary": "Mid- to high-density city blocks, retrofitted streets, apartment cooperatives, and civic plazas."
+    },
+    {
+      "id": "peri-urban",
+      "label": "Peri-Urban / Town",
+      "summary": "Small towns, valley edges, campus sites, craft districts, and mixed residential-workshop parcels."
+    },
+    {
+      "id": "brittle-dryland",
+      "label": "Brittle Dryland",
+      "summary": "Seasonal rainfall grasslands, semi-arid mesas, and desert corridors requiring infiltration and recovery rest."
+    },
+    {
+      "id": "humid-forest",
+      "label": "Humid Forest",
+      "summary": "Perhumid or tropical forest basins suited to multi-strata agroforestry and permanent canopy cover."
+    },
+    {
+      "id": "temperate-basin",
+      "label": "Temperate Basin",
+      "summary": "Four-season agricultural valleys, mixed woodlands, and interconnected rural-market river basins."
+    },
+    {
+      "id": "visiting-cohort",
+      "label": "Visiting Cohort / Pop-Up",
+      "summary": "Temporary 14-to-90-day residencies, societal sandboxes, and seasonal gatherings hosted inside existing towns."
+    }
+  ],
+  "scales": [
+    {
+      "id": "scale-1",
+      "label": "Scale 1 — Pioneer Micro-Nucleus",
+      "summary": "One site, workshop, collective house, or visiting cohort (~5–40 households) under four lightweight DNA rules."
+    },
+    {
+      "id": "scale-2",
+      "label": "Scale 2 — Federated Constellation",
+      "summary": "Multiple linked Scale-1 nuclei across a district, valley, or city sharing mutual credit, trusts, and upkeep."
+    },
+    {
+      "id": "scale-3",
+      "label": "Scale 3 — Bioregional Mesh",
+      "summary": "Cross-boundary bioregional basins and polycentric civic networks operating by cosmolocal subsidiarity."
+    }
+  ],
+  "traits": [
+    {
+      "id": "TRT-GOV-001",
+      "library_slug": "wealth",
+      "title": "Six-Capital Wealth Accounting",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Track Ecological, Social, Human, Cultural, Infrastructural, and Financial flows as a non-aggregable vector where absent is not zero.",
+      "claim_status": "proposal",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in multi-capital accounting precedents and non-aggregable viability theory (Aubin 1991); prevents profit surplus from masking ecological or social depletion.",
+      "conserved_genes": [
+        "SYN-025",
+        "SYN-026"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-INT-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-001",
+        "TRT-GOV-002"
+      ],
+      "alleles": [
+        {
+          "id": "gov001-open-ledger",
+          "name": "Scale-1 Open Six-Column Ledger",
+          "legal_or_ecological_fit": "Small workshops, households, and early collectives with zero formal audit overhead.",
+          "precedent": "Plain-text open books using explicit not-estimated fields and epistemic basis tags."
+        },
+        {
+          "id": "gov001-civic-dashboard",
+          "name": "Bioregional Statutory Vector Report",
+          "legal_or_ecological_fit": "Municipal trusts, cooperatives, and district federations reporting across public basins.",
+          "precedent": "New Zealand Living Standards Framework & Bhutan Gross National Happiness multi-domain reporting (adapted without composite score collapse)."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full fiscal reporting quarter (90 days) + annual ecological baseline close.",
+        "unwind_steps": [
+          "Archive all historical Six-Capital snapshots with explicit epistemic basis tags.",
+          "Notify affected Role-3 inhabitants and lenders before retiring dashboard disclosures.",
+          "Retain mandatory statutory tax and ecological compliance records in Open Scientific Memory."
+        ],
+        "receipt_requirement": "Signed Silencing Receipt stating replacement accounting method and verified zero hidden deficit."
+      },
+      "mediabook_chapters": [
+        1,
+        8,
+        21
+      ]
+    },
+    {
+      "id": "TRT-GOV-002",
+      "library_slug": "community-engagement",
+      "title": "Consequence-Bearing Civic Assemblies",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Seat affected inhabitants, workers, and stewards in time-bounded, recallable councils passing the Arbiter Test.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Supported by Porto Alegre participatory budgeting, Ostbelgien permanent sortition council, and Ostrom polycentric commons governance records.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-017",
+        "SYN-028"
+      ],
+      "domain_organs": [
+        "DOM-LEG-002",
+        "DOM-SOC-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-003",
+        "TRT-GOV-005"
+      ],
+      "alleles": [
+        {
+          "id": "gov002-circle-consent",
+          "name": "Scale-1 Sociocratic Consent Circle",
+          "legal_or_ecological_fit": "5–40 household communities, ateliers, and residencies making rapid reversible decisions.",
+          "precedent": "Dutch sociocracy / dynamic governance consent rounds with clear objection bounds."
+        },
+        {
+          "id": "gov002-sortition-assembly",
+          "name": "Mixed Sortition & Delegate Civic Council",
+          "legal_or_ecological_fit": "Cities, districts, and bioregional federations guarding against permanent political capture.",
+          "precedent": "Ostbelgien Citizens Council (2019) & Porto Alegre participatory budget assemblies."
+        },
+        {
+          "id": "gov002-future-proxy",
+          "name": "Fixed-Term Council with Intergenerational Proxy",
+          "legal_or_ecological_fit": "Long-horizon land trusts and watershed compacts needing voice for non-voting future stewards.",
+          "precedent": "Wales Future Generations Commissioner structural review (country-neutral adaptation)."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "60-day member notice window + completion of pending recall or appeal hearings.",
+        "unwind_steps": [
+          "Transfer delegated fiduciary and operational mandates back to constituted statutory bodies.",
+          "Publish all minority dissents and unclosed commitments in permanent read-only archive.",
+          "Confirm zero members lose housing, basic safety, or earned equity during governance transition."
+        ],
+        "receipt_requirement": "Detached co-signed Transition Receipt attested by departing Role-3 representatives."
+      },
+      "mediabook_chapters": [
+        10,
+        11,
+        17
+      ]
+    },
+    {
+      "id": "TRT-GOV-003",
+      "library_slug": "justice-healing",
+      "title": "Graduated Conflict Repair & Restorative Justice",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Resolve sub-threshold disputes through Ostrom-style graduated repair before escalating acute harm into protection and formal law.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Ostrom Design Principle 5 (graduated sanctions), restorative conferencing evaluations, and strict protection-before-reconciliation floors (SYN-016).",
+      "conserved_genes": [
+        "SYN-015",
+        "SYN-016",
+        "SYN-028"
+      ],
+      "domain_organs": [
+        "DOM-SOC-004",
+        "DOM-SOC-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-002",
+        "TRT-GOV-006"
+      ],
+      "alleles": [
+        {
+          "id": "gov003-peer-circle",
+          "name": "Scale-1 Mediated Repair Circle",
+          "legal_or_ecological_fit": "Small collectives and temporary cohorts addressing friction early with trained neutral facilitators.",
+          "precedent": "Restorative conferencing & community mediation centers with voluntary entry."
+        },
+        {
+          "id": "gov003-independent-panel",
+          "name": "Rotating Independent Appeal Tribunal",
+          "legal_or_ecological_fit": "Federated districts requiring impartial appeal separate from executive operators.",
+          "precedent": "Ostrom polycentric conflict-resolution arenas with transparent statutory exit."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day transition + closure of all active repair agreements and safety plans.",
+        "unwind_steps": [
+          "Route unresolved acute-harm cases directly to licensed civil/protective authorities.",
+          "Seal personal restorative transcripts while archiving anonymized procedural lessons.",
+          "Guarantee uninterrupted access to non-punitive exit paths during handover."
+        ],
+        "receipt_requirement": "Signed Silencing Receipt verifying zero open safety cases stranded without protective coverage."
+      },
+      "mediabook_chapters": [
+        13,
+        17,
+        22
+      ]
+    },
+    {
+      "id": "TRT-GOV-004",
+      "library_slug": "water-governance",
+      "title": "Watershed & Aquifer Commons Tribunals",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Govern shared river basins, surface canals, and aquifers by proportional allocation, transparent measurement, and drought-clock rules.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Backed by four centuries of Valencia Water Tribunal, New Mexico acequia associations, and Ostrom common-pool water resource studies.",
+      "conserved_genes": [
+        "SYN-013",
+        "SYN-017",
+        "SYN-025",
+        "SYN-026"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-LEG-003"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "brittle-dryland",
+        "temperate-basin",
+        "peri-urban",
+        "humid-forest"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-002"
+          ],
+          "reason": "Shared watershed rationing requires consequence-bearing assemblies including downstream users."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-005",
+        "TRT-BLT-006"
+      ],
+      "alleles": [
+        {
+          "id": "gov004-acequia-rotational",
+          "name": "Rotational Ditch Association (Acequia Model)",
+          "legal_or_ecological_fit": "Gravity-fed rural basins and small agricultural towns sharing seasonal surface flows.",
+          "precedent": "New Mexico acequia parciantes & Valencia Tribunal de las Aguas."
+        },
+        {
+          "id": "gov004-aquifer-budget",
+          "name": "Metered Aquifer Recharge Budget Board",
+          "legal_or_ecological_fit": "Semi-arid valleys and urban-rural basins facing groundwater drawdown.",
+          "precedent": "Polycentric groundwater compacts capping extraction below measured seasonal recharge."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full hydrological water year (365 days) spanning wet and dry seasons.",
+        "unwind_steps": [
+          "Complete current irrigation season entitlements before dissolving rotation schedules.",
+          "Transfer flow-meter archives and maintenance bonds to successor basin authority.",
+          "Verify downstream ecological minimum flow covenants remain legally enforceable."
+        ],
+        "receipt_requirement": "Hydrological Handover Receipt co-signed by upstream and downstream witness stewards."
+      },
+      "mediabook_chapters": [
+        14,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "TRT-GOV-005",
+      "library_slug": "stewardship-trusts",
+      "title": "Stewardship Trusts & Purpose Foundations",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Isolate long-horizon land, mission, and ecological covenants from speculative operating debt using country-agnostic fiduciary vehicles.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in medieval Chancery feoffment-to-uses, waqf endowments, fideicommissa, Carl Zeiss Stiftung (1889), and modern perpetual purpose trusts. Requires licensed local counsel; trades lower land-collateral borrowing for higher tenure continuity.",
+      "conserved_genes": [
+        "SYN-003",
+        "SYN-011",
+        "SYN-017",
+        "SYN-028"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-LEG-003"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-BLT-001",
+        "TRT-FIN-008"
+      ],
+      "alleles": [
+        {
+          "id": "gov005-common-law-trust",
+          "name": "Common-Law Perpetual Purpose Trust",
+          "legal_or_ecological_fit": "Common-law jurisdictions seeking mission-locked stewardship with independent enforcer.",
+          "precedent": "Perpetual purpose trusts & stewardship-owned enterprise charters."
+        },
+        {
+          "id": "gov005-civil-foundation",
+          "name": "Civil-Law Asset-Locked Foundation",
+          "legal_or_ecological_fit": "Civil-law jurisdictions separating beneficial stewardship from voting control.",
+          "precedent": "Carl Zeiss Stiftung (1889) & European industrial purpose foundations."
+        },
+        {
+          "id": "gov005-customary-endowment",
+          "name": "Customary Commons / Waqf-Lineage Endowment",
+          "legal_or_ecological_fit": "Regions with recognized charitable endowment or collective customary land traditions.",
+          "precedent": "Multi-century waqf civic endowments & communal land charters."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day statutory legal review + supermajority enforcer and beneficiary notice.",
+        "unwind_steps": [
+          "Satisfy all senior statutory debts and tax liens via licensed fiduciary counsel.",
+          "Transfer locked ecological covenants and land assets only to a successor mission-aligned trust.",
+          "Prevent windfall liquidation of protected land into private speculative equity."
+        ],
+        "receipt_requirement": "Notarized Dual-Clock Fiduciary Succession Deed deposited in public registry."
+      },
+      "mediabook_chapters": [
+        7,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "TRT-GOV-006",
+      "library_slug": "host-town-reciprocity",
+      "title": "Pop-Up Societies & Host-Town Reciprocity Compacts",
+      "cluster": "Governance & Coordination",
+      "capability_summary": "Couple temporary residencies and pop-up societal sandboxes to local host towns through first-loss bonds and permanent residual endowments.",
+      "claim_status": "proposal",
+      "operational_status": "specified",
+      "evidence_note": "Draws lessons from Zuzalu (2023) and seasonal pop-up city experiments alongside housing-displacement risks in tourist towns; distinguishes societal sandboxes from selective science residencies.",
+      "conserved_genes": [
+        "SYN-012",
+        "SYN-016",
+        "SYN-019",
+        "SYN-023"
+      ],
+      "domain_organs": [
+        "DOM-SOC-003",
+        "DOM-LEG-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "visiting-cohort",
+        "peri-urban",
+        "dense-urban"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-003"
+          ],
+          "reason": "Temporary cohorts require active graduated conflict-repair pathways before welcoming residents."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-CUL-001",
+        "TRT-CUL-004",
+        "TRT-HUM-001"
+      ],
+      "alleles": [
+        {
+          "id": "gov006-civic-endowment",
+          "name": "Municipal Infrastructure Residual Endowment",
+          "legal_or_ecological_fit": "Pop-up cohorts of 30–300 visitors funding durable public goods left behind after departure.",
+          "precedent": "Host-town public library, shade-tree, or clinic-equipment endowment funded by cohort fees."
+        },
+        {
+          "id": "gov006-offseason-lease",
+          "name": "Off-Season Non-Displacing Housing Compact",
+          "legal_or_ecological_fit": "Coastal or rural towns restricting cohort lodging to surplus shoulder-season stock.",
+          "precedent": "Hard pre-arrival carrying-capacity caps modeled in offline hospitality benchmark RS-003."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "30-day post-departure physical site audit + host-town verification.",
+        "unwind_steps": [
+          "Release first-loss remediation bond only after independent local waste and housing sign-off.",
+          "Transfer open documentation of societal experiments back to host town and public archive.",
+          "Settle all vendor-direct local invoices before cohort closure."
+        ],
+        "receipt_requirement": "Signed Host-Town Closure & Residual Endowment Receipt (zero stranded cleanup burdens)."
+      },
+      "mediabook_chapters": [
+        5,
+        13,
+        17
+      ]
+    },
+    {
+      "id": "TRT-FIN-001",
+      "library_slug": "bioeconomics",
+      "title": "Biophysical & Thermodynamic Accounting",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Anchor production, maintenance reserves, and pricing inside real solar income, soil renewal, and split-dissipation material budgets.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Georgescu-Roegen bioeconomics, Prigogine dissipative structures, and planetary-boundary accounting.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-023",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-003"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-001",
+        "TRT-FIN-005"
+      ],
+      "alleles": [
+        {
+          "id": "fin001-parcel-budget",
+          "name": "Site-Level Water, Energy & Waste Mass Balance",
+          "legal_or_ecological_fit": "Farms, workshops, and eco-hospitality sites logging benign dissipation vs uncoupled burden.",
+          "precedent": "Closed-loop site accounting keeping landfill/effluent exports visibly itemized."
+        },
+        {
+          "id": "fin001-doughnut-city",
+          "name": "Bioregional Ceiling & Social Floor Portrait",
+          "legal_or_ecological_fit": "City networks tracking imported footprints alongside local household vitality.",
+          "precedent": "Amsterdam City Portrait (Doughnut Economics Action Lab, 2020) adapted with non-aggregable vectors."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One seasonal production cycle (90–180 days).",
+        "unwind_steps": [
+          "Close outstanding ecological remediation obligations logged as uncoupled burdens.",
+          "Archive metered water, energy, and biomass ratios for longitudinal comparison."
+        ],
+        "receipt_requirement": "Signed Material-Balance Close Receipt identifying any unresolved uncoupled waste stream."
+      },
+      "mediabook_chapters": [
+        1,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "TRT-FIN-002",
+      "library_slug": "cooperatives",
+      "title": "Worker & Multi-Stakeholder Cooperatives",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Anchor productive enterprises in member ownership, one-member-one-vote accountability, and indivisible reinvestment reserves.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven across Emilia-Romagna, Mondragón, Quebec social economy, and worker-owned industrial cooperatives worldwide.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-012",
+        "SYN-017"
+      ],
+      "domain_organs": [
+        "DOM-FIN-001",
+        "DOM-FIN-002",
+        "DOM-LEG-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-007",
+        "TRT-FIN-008"
+      ],
+      "alleles": [
+        {
+          "id": "fin002-worker-coop",
+          "name": "Worker-Owned Cooperative Enterprise",
+          "legal_or_ecological_fit": "Craft workshops, clinics, software labs, and manufacturing teams.",
+          "precedent": "Emilia-Romagna worker cooperatives & Marcora Law buyout tradition."
+        },
+        {
+          "id": "fin002-multistakeholder",
+          "name": "Multi-Stakeholder Solidarity Cooperative",
+          "legal_or_ecological_fit": "Utilities, food hubs, and care services balancing worker, user, and steward seats.",
+          "precedent": "Quebec solidarity cooperatives & Italian social cooperatives."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Statutory member-assembly notice (90–180 days) + independent valuation.",
+        "unwind_steps": [
+          "Clear statutory employee wages, taxes, and severance obligations at Tier 1.",
+          "Transfer indivisible reserves to successor cooperative federation or public purpose trust.",
+          "Honor exiting members internal capital accounts via funded FIFO schedule."
+        ],
+        "receipt_requirement": "Audited Cooperative Dissolution & Indivisible-Reserve Transfer Receipt."
+      },
+      "mediabook_chapters": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "TRT-FIN-003",
+      "library_slug": "financial-protocols",
+      "title": "Cost-Covering Mutual Credit & Clearing",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Clear local trade between trusted enterprises using zero-sum mutual credit priced transparently to cover operating and default reserves.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Swiss WIR Bank (1934–present) and Sardex (Sardinia, 2009–present); explicitly avoids zero-interest dogma by budgeting real clearing and risk reserves.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-011",
+        "SYN-024"
+      ],
+      "domain_organs": [
+        "DOM-FIN-006",
+        "DOM-FIN-002"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-008",
+            "TRT-GOV-001",
+            "TRT-FIN-002"
+          ],
+          "reason": "Mutual credit requires disciplined accounting, reserve buffers, or real member production capacity to prevent soft-budget drift."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-007",
+        "TRT-BLT-004"
+      ],
+      "alleles": [
+        {
+          "id": "fin003-b2b-circuit",
+          "name": "Business-to-Business Trade Circuit",
+          "legal_or_ecological_fit": "Regional networks of workshops, farms, clinics, and suppliers smoothing seasonal cashflow.",
+          "precedent": "Sardex mutual-credit circuit (capped credit limits + transparent fee coverage)."
+        },
+        {
+          "id": "fin003-coop-bank-clear",
+          "name": "Second-Degree Cooperative Clearing Pool",
+          "legal_or_ecological_fit": "Federated cooperatives sharing treasury liquidity under banking counsel.",
+          "precedent": "Swiss WIR Bank complementary clearing architecture."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day managed wind-down with new debit issuance frozen.",
+        "unwind_steps": [
+          "Freeze fresh deficit creation immediately while keeping repayments open.",
+          "Net all positive and negative member CU positions toward zero via bilateral clearing or statutory currency settlement.",
+          "Draw loss-reserve pool strictly by published pro-rata default rule only after debtor recovery."
+        ],
+        "receipt_requirement": "Signed Zero-Sum Clearing Closure Ledger reconciling every account to 0.00 CU."
+      },
+      "mediabook_chapters": [
+        16,
+        20
+      ]
+    },
+    {
+      "id": "TRT-FIN-004",
+      "library_slug": "defi-smart-contracts",
+      "title": "Detached-Signature Verifiable Ledgers",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Maintain append-only, auditable transfer registers with detached cryptographic proofs subordinate to real legal trusts and human appeal.",
+      "claim_status": "proposal",
+      "operational_status": "specified",
+      "evidence_note": "Informed by offline synthetic fiduciary replay fixture RS-001; explicitly rejects token-weighted plutocratic governance over physical land or living communities.",
+      "conserved_genes": [
+        "SYN-024",
+        "SYN-026",
+        "SYN-027"
+      ],
+      "domain_organs": [
+        "DOM-FIN-004",
+        "DOM-LEG-003",
+        "DOM-MYC-001"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-FIN-008"
+          ],
+          "reason": "Programmable transfer rails must remain subordinate to constituted legal stewardship and statutory KYC/lockup rules."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-003",
+        "TRT-BLT-007"
+      ],
+      "alleles": [
+        {
+          "id": "fin004-permissioned-audit",
+          "name": "Offline-Replayable Signed Event Log",
+          "legal_or_ecological_fit": "Cooperatives and purpose trusts needing tamper-evident audit logs without public chain speculation.",
+          "precedent": "Append-only hash-chained registers with detached outer signatures and legal_clock windows."
+        },
+        {
+          "id": "fin004-compliant-register",
+          "name": "Transfer-Restricted Compliant Unit Register",
+          "legal_or_ecological_fit": "Regulated fractional enterprise pools requiring identity verification and statutory holding periods.",
+          "precedent": "Licensed digital securities registries operating under local counsel."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day read-only export window + legal custodian reconciliation.",
+        "unwind_steps": [
+          "Freeze state mutations and export canonical byte-exact snapshot with detached proofs.",
+          "Reconcile every holder balance against off-chain statutory legal register.",
+          "Preserve public verification keys for post-shutdown historical audit."
+        ],
+        "receipt_requirement": "Dual-signed Ledger Migration Receipt attested by independent auditor."
+      },
+      "mediabook_chapters": [
+        16,
+        19
+      ]
+    },
+    {
+      "id": "TRT-FIN-005",
+      "library_slug": "circular-economy",
+      "title": "Metabolic Cross-Feeding & Industrial Symbiosis",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Couple upstream thermal, water, organic, and material residuals directly to downstream receivers with seasonal storage buffers.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Kalundborg Symbiosis (Denmark, 1972–present) and Curitiba Green Exchange civic recycling programs.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-022",
+        "SYN-023"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-001",
+        "TRT-BLT-004",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "fin005-organic-loop",
+          "name": "Kitchen-to-Soil Compost & Thermal Loop",
+          "legal_or_ecological_fit": "Neighborhoods, farms, and hospitality sites turning food scraps and pruning waste into soil and heat.",
+          "precedent": "Community thermophilic composting & agroforestry mulch compacts."
+        },
+        {
+          "id": "fin005-industrial-park",
+          "name": "Multi-Plant Steam, Water & Byproduct Mesh",
+          "legal_or_ecological_fit": "Industrial and craft districts sharing process heat, greywater, and mineral feedstocks.",
+          "precedent": "Kalundborg Symbiosis bilateral exchange contracts with buffer storage."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "60–120 days aligned to contracted feedstock/buffer turnover.",
+        "unwind_steps": [
+          "Notify downstream receivers before severing residual supply.",
+          "Arrange safe temporary disposal or alternate receivers to avoid dumping harm.",
+          "Flush and inspect shared conduits or storage vessels."
+        ],
+        "receipt_requirement": "Bilateral Uncoupling Receipt confirming zero hazardous residual stockpile."
+      },
+      "mediabook_chapters": [
+        6,
+        8,
+        15
+      ]
+    },
+    {
+      "id": "TRT-FIN-006",
+      "library_slug": "energy-democracy",
+      "title": "Member-Owned Energy Cooperatives",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Shift generation, efficiency retrofits, and tariff reinvestment into transparent member-owned utility cooperatives.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Feldheim (Germany), Danish wind cooperatives, and rural electric cooperatives maintaining long-term local reliability.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-013",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-FIN-002"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-002",
+            "TRT-GOV-005"
+          ],
+          "reason": "Shared generation assets require cooperative or fiduciary governance isolating maintenance reserves."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-005",
+        "TRT-FIN-008"
+      ],
+      "alleles": [
+        {
+          "id": "fin006-rooftop-sharing",
+          "name": "Urban Virtual Net-Metering Solar Co-op",
+          "legal_or_ecological_fit": "Apartment blocks and commercial districts sharing rooftop solar output.",
+          "precedent": "European citizen energy communities under open tariff rules."
+        },
+        {
+          "id": "fin006-village-micro",
+          "name": "Bioregional Micro-Hydro, Wind & Thermal Co-op",
+          "legal_or_ecological_fit": "Towns and rural valleys financing autonomous renewable generation.",
+          "precedent": "Feldheim district heating & Danish parish wind cooperatives."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day regulated utility transfer notice.",
+        "unwind_steps": [
+          "Guarantee continuous power supply to critical households and clinics throughout transfer.",
+          "Transfer interconnection permits and decommissioning reserves to successor utility.",
+          "Refund member equity shares per statutory exit schedule."
+        ],
+        "receipt_requirement": "Licensed Utility Continuity & Decommissioning-Reserve Handover Receipt."
+      },
+      "mediabook_chapters": [
+        5,
+        16
+      ]
+    },
+    {
+      "id": "TRT-FIN-007",
+      "library_slug": "mondragon",
+      "title": "Second-Degree Cooperative Federation",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Link autonomous Scale-1 cooperatives into a shared support federation for banking, R&D, training, and shock-absorbing redeployment.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Mondragón Corporation (Basque Country, est. 1956, ~70,000 workers) demonstrates strong resilience alongside honest caveats on international subsidiary equity limits.",
+      "conserved_genes": [
+        "SYN-012",
+        "SYN-013",
+        "SYN-018"
+      ],
+      "domain_organs": [
+        "DOM-FIN-006",
+        "DOM-MYC-001",
+        "DOM-SOC-001"
+      ],
+      "min_scale": "scale-3",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-002"
+          ],
+          "reason": "A second-degree federation builds strictly atop functioning primary cooperatives."
+        },
+        {
+          "any_of": [
+            "TRT-HUM-001"
+          ],
+          "reason": "Historical precedent (1943 technical school before 1956 ULGOR) anchors federation in school-first capability."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-003",
+        "TRT-GOV-002"
+      ],
+      "alleles": [
+        {
+          "id": "fin007-regional-union",
+          "name": "District R&D & Inter-Coop Solidarity Pact",
+          "legal_or_ecological_fit": "Cluster of 5+ independent local cooperatives sharing apprenticeship and insurance pools.",
+          "precedent": "Mondragón Lagun Aro social-protection & inter-coop worker relocation model."
+        },
+        {
+          "id": "fin007-open-consortium",
+          "name": "Cross-Border Open-Protocol Cooperative Alliance",
+          "legal_or_ecological_fit": "Distributed digital and craft cooperatives collaborating without merging equity.",
+          "precedent": "Federated platform-co-op alliances retaining local sovereignty."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "365-day inter-cooperative withdrawal notice.",
+        "unwind_steps": [
+          "Preserve autonomy and ongoing payroll of each exiting member cooperative.",
+          "Settle shared R&D contracts, loan guarantees, and solidarity-pool balances.",
+          "Keep non-proprietary research protocols openly licensed (CC BY-SA 4.0)."
+        ],
+        "receipt_requirement": "Signed Federation Withdrawal & Open-Knowledge Continuity Receipt."
+      },
+      "mediabook_chapters": [
+        9,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "TRT-FIN-008",
+      "library_slug": "coupled-capital",
+      "title": "Two-Layer Coupled Capital & Progressive Stewardship Equity",
+      "cluster": "Economy & Finance",
+      "capability_summary": "Pair a protected Stewardship Root with a dynamic Canopy enterprise waterfall paying wages/taxes first, maintenance second, and progressive equity from a conserved pool.",
+      "claim_status": "proposal",
+      "operational_status": "specified",
+      "evidence_note": "Integrates Emilia-Romagna Marcora Law, Mondragón capital subordination, and CLT grounding into DOM-FIN-001..005; explicitly trades speculative land-flip gains for durable real-cashflow stability.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-011",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-FIN-001",
+        "DOM-FIN-002",
+        "DOM-FIN-003",
+        "DOM-FIN-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-BLT-001"
+          ],
+          "reason": "Canopy fractional returns must sit atop a risk-isolated Stewardship Root or non-speculative land covenant."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-002",
+        "TRT-FIN-003",
+        "TRT-FIN-004"
+      ],
+      "alleles": [
+        {
+          "id": "fin008-vendor-direct",
+          "name": "Scale-1 Zero-Custody Direct Settlement",
+          "legal_or_ecological_fit": "Early ventures validating demand before pooling fiduciary investor capital.",
+          "precedent": "Offline benchmark RS-003 direct supplier/operator settlement with upfront maintenance holdback."
+        },
+        {
+          "id": "fin008-pool-waterfall",
+          "name": "4-Tier Statutory Waterfall & FIFO Redemption Pool",
+          "legal_or_ecological_fit": "Mature housing, craft, hospitality, or agroforestry enterprises with multi-party equity.",
+          "precedent": "Conserved fixed-supply Stewardship Reserve Pool (DOM-FIN-004) with capped annual FIFO exit."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day investor/worker notice + statutory redemption queue.",
+        "unwind_steps": [
+          "Clear Tier-1 statutory wages/taxes and Tier-2 arrears maintenance reserves before liquidating equity.",
+          "Honor FIFO exit redemptions strictly within sinking-reserve caps to avoid liquidity runs.",
+          "Leave underlying Stewardship Root asset-locked and debt-isolated."
+        ],
+        "receipt_requirement": "Signed Coupled-Capital Close Audit verifying zero unpaid statutory or maintenance arrears."
+      },
+      "mediabook_chapters": [
+        16
+      ]
+    },
+    {
+      "id": "TRT-ECO-001",
+      "library_slug": "syntropic-agriculture",
+      "title": "Syntropic Agroforestry (Successional)",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Accelerate multi-strata living soil and food-timber succession through dense consortia, rhythmic pruning, and organic soil armor.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Based on Ernst Götsch field methodology (Fazenda Olhos d’Água, Bahia, Brazil, 1984–present); labor intensity during establishment and climate-adapted species selection are required limits.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-007",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "humid-forest",
+        "temperate-basin",
+        "peri-urban",
+        "brittle-dryland"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban"
+      ],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-005",
+        "TRT-HUM-003",
+        "TRT-ECO-002"
+      ],
+      "alleles": [
+        {
+          "id": "eco001-tropical-strata",
+          "name": "Tropical Multi-Strata Food & Timber Lines",
+          "legal_or_ecological_fit": "Humid and sub-humid tropics combining rapid banana/biomass rows with cacao, timber, and fruit.",
+          "precedent": "Fazenda Olhos d’Água (Bahia) & commercial Brazilian agroforestry consortia."
+        },
+        {
+          "id": "eco001-mediterranean-dry",
+          "name": "Dryland Alley-Cropping & Biomass Hedges",
+          "legal_or_ecological_fit": "Semi-arid and Mediterranean parcels pairing olive/carob/fig canopy with drought-tolerant prune rows.",
+          "precedent": "Iberian and semi-arid syntropic agroforestry pilot orchards coupled to contour water capture."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full annual pruning and fruiting cycle (365 days).",
+        "unwind_steps": [
+          "Complete canopy thinning so transitioning plots do not become overgrown fire hazards.",
+          "Transfer multi-year soil logs and living rootstock stewardship to incoming land stewards."
+        ],
+        "receipt_requirement": "Signed Land-Steward Transition Record documenting standing biomass and fire-clearance status."
+      },
+      "mediabook_chapters": [
+        1,
+        6,
+        15
+      ]
+    },
+    {
+      "id": "TRT-ECO-002",
+      "library_slug": "permaculture",
+      "title": "Contour Hydrology & Polyculture Guilds",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Read slope, sun, wind, and drainage to slow, spread, and sink rainfall across nested human-and-ecology spatial rings.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Draws on Keyline plowing (P.A. Yeomans), contour swales, and perennial food-forest guilds; swales require geotechnical slope checks on unstable clay hillsides.",
+      "conserved_genes": [
+        "SYN-004",
+        "SYN-006",
+        "SYN-008"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-005",
+        "TRT-ECO-001",
+        "TRT-BLT-006"
+      ],
+      "alleles": [
+        {
+          "id": "eco002-keyline-contour",
+          "name": "Keyline Subsoiling & Vegetated Contour Swales",
+          "legal_or_ecological_fit": "Sloped farms and valley parcels safe for infiltration (verified against landslide risk).",
+          "precedent": "Yeomans Keyline hydrology & dryland infiltration earthworks."
+        },
+        {
+          "id": "eco002-courtyard-guild",
+          "name": "Micro-Climate Courtyard & Edible Guild",
+          "legal_or_ecological_fit": "Small residential lots and peri-urban edges maximizing shade and greywater reuse.",
+          "precedent": "Urban household greywater-mulch basin guilds."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One rainy season verification check (180–365 days).",
+        "unwind_steps": [
+          "Inspect spillways and level sills so abandoned earthworks cannot breach catastrophically.",
+          "Mark buried pipe/greywater connections clearly for successor caretakers."
+        ],
+        "receipt_requirement": "Geotechnical / Spillway Safety Inspection Receipt."
+      },
+      "mediabook_chapters": [
+        4,
+        14
+      ]
+    },
+    {
+      "id": "TRT-ECO-003",
+      "library_slug": "holistic-management",
+      "title": "Holistic Management & Planned Brittle-Grassland Grazing",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Coordinate high-density herd impact with long vegetative recovery strictly in brittle, seasonal grasslands backed by soil monitoring.",
+      "claim_status": "contested",
+      "operational_status": "specified",
+      "evidence_note": "Contested-boundary evidence: documented vegetation-cover and infiltration gains exist in brittle seasonal drylands (Dimbangombe, Las Pilas), while peer-reviewed Patagonia comparisons show modest differences vs continuous grazing and broad global rangeland carbon-sequestration claims remain contested.",
+      "conserved_genes": [
+        "SYN-008",
+        "SYN-025",
+        "SYN-026"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-INT-003"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "brittle-dryland",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban",
+        "humid-forest",
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-001",
+            "TRT-FIN-001"
+          ],
+          "reason": "Requires transparent ecological baseline tracking with explicit soil-core measurement and not-estimated limits rather than unverified carbon claims."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-004",
+        "TRT-ECO-005",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "eco003-mobile-paddock",
+          "name": "Short-Duration Rotational Paddock Grazing",
+          "legal_or_ecological_fit": "Brittle seasonal grasslands with native or adapted herds and full rest periods.",
+          "precedent": "Las Pilas & Dimbangombe long-recovery dryland grazing programs."
+        },
+        {
+          "id": "eco003-silvopasture",
+          "name": "Multi-Species Silvopasture Integration",
+          "legal_or_ecological_fit": "Temperate-to-semi-arid transitional pastures coupling fodder trees with shade.",
+          "precedent": "Adaptive multi-paddock silvopasture ranches under independent soil monitoring."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Full paddock recovery cycle (90–365 days depending on rainfall).",
+        "unwind_steps": [
+          "Destock or relocate livestock gently without overgrazing recovering paddocks.",
+          "Remove temporary mobile fencing and restore water-point access for wildlife.",
+          "Publish final bare-ground, litter, and soil-cover transects honestly (including null results)."
+        ],
+        "receipt_requirement": "Signed Pasture Recovery & Monitoring Archive Receipt."
+      },
+      "mediabook_chapters": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "TRT-ECO-004",
+      "library_slug": "landscape-restoration",
+      "title": "Degraded Basin & Riparian Restoration",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Heal compacted, eroded, and denuded riverbanks and basins using pioneer natives, erosion checks, and multi-decade stewardship.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Las Gaviotas (Colombia), Loess Plateau watershed recovery, and Costa Rican payment-for-ecosystem-services forest rebound.",
+      "conserved_genes": [
+        "SYN-002",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-002"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "peri-urban"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-GOV-004"
+          ],
+          "reason": "Decades-long restoration requires protected tenure or basin governance so short-term turnover cannot clear recovering canopy."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-005",
+        "TRT-ECO-006"
+      ],
+      "alleles": [
+        {
+          "id": "eco004-pioneer-nurse",
+          "name": "Pioneer Nurse-Crop & Assisted Natural Regeneration",
+          "legal_or_ecological_fit": "Acidic savannas or logged basins needing shade and windbreak before climax natives return.",
+          "precedent": "Las Gaviotas Caribbean pine nurse-canopy restoring native gallery rainforest."
+        },
+        {
+          "id": "eco004-riparian-buffer",
+          "name": "Riparian Floodplain Setback & Wetland Re-meander",
+          "legal_or_ecological_fit": "River corridors prone to flash flooding and agricultural runoff.",
+          "precedent": "Curitiba Iguaçu linear floodplain parks & European river re-wilding buffers."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "365-day hydrological review + covenant transfer verification.",
+        "unwind_steps": [
+          "Keep statutory riparian setbacks and erosion-control structures intact.",
+          "Transfer invasive-species maintenance duties and endowment funds to successor steward."
+        ],
+        "receipt_requirement": "Independent Ecological Continuity Receipt confirming zero active erosion breach."
+      },
+      "mediabook_chapters": [
+        14,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "TRT-ECO-005",
+      "library_slug": "arid-water-harvesting",
+      "title": "Arid Water-Capture & Desert-to-Forest Succession",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Turn dry, crusted landscapes toward living soil and shaded woodland using stone bunds, zai pits, sand dams, and gabion check-dams.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Documented in Burkina Faso farmer-managed zai/stone-bund regeneration, China Loess Plateau World Bank project (1994–2005), Saudi Al-Baydha gabion terraces, and Kenyan sand dams; requires ongoing storm maintenance and downstream water-rights coordination.",
+      "conserved_genes": [
+        "SYN-004",
+        "SYN-006",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-002",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "brittle-dryland",
+        "peri-urban"
+      ],
+      "excluded_ecotypes": [
+        "humid-forest",
+        "dense-urban"
+      ],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-004",
+        "TRT-ECO-001",
+        "TRT-ECO-004"
+      ],
+      "alleles": [
+        {
+          "id": "eco005-zai-bunds",
+          "name": "Zai Planting Pits & Contour Stone Bunds",
+          "legal_or_ecological_fit": "Smallholder dryland farms and community plots capturing episodic monsoon sheets.",
+          "precedent": "Yacouba Sawadogo & West African Sahel farmer-managed natural regeneration."
+        },
+        {
+          "id": "eco005-gabion-terrace",
+          "name": "Gabion Check-Dams, Rock Terraces & Sand Dams",
+          "legal_or_ecological_fit": "Seasonal arroyos and degraded rocky basins rebuilding alluvial groundwater lenses.",
+          "precedent": "Al-Baydha dryland watershed terraces & Kenyan seasonal sand-dam cooperatives."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full monsoon/rainy cycle (365 days) with spillway inspection.",
+        "unwind_steps": [
+          "Verify check-dams and stone bunds remain structurally stable during peak flash-flood events.",
+          "Coordinate with downstream water-rights holders before altering diversion channels."
+        ],
+        "receipt_requirement": "Signed Dryland Structural Integrity & Downstream-Flow Receipt."
+      },
+      "mediabook_chapters": [
+        5,
+        14,
+        20
+      ]
+    },
+    {
+      "id": "TRT-ECO-006",
+      "library_slug": "biodiversity-corridors",
+      "title": "Expanding Reserve Corridors & Cultural Fire Mosaic",
+      "cluster": "Land & Ecology",
+      "capability_summary": "Cluster compact human settlements inside expanding connected nature reserves steered by low-intensity seasonal fire stewardship.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in West Arnhem Land Fire Abatement (WALFA), Karuk/Yurok cultural burning, Costa Rica Paseo del Jaguar, and Yellowstone-to-Yukon corridor science.",
+      "conserved_genes": [
+        "SYN-013",
+        "SYN-016",
+        "SYN-019",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-LEG-001"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "peri-urban"
+      ],
+      "excluded_ecotypes": [
+        "dense-urban",
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-GOV-002"
+          ],
+          "reason": "Multi-parcel wildlife corridors require enduring land covenants and local stewardship consent."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-ECO-004",
+        "TRT-CUL-003"
+      ],
+      "alleles": [
+        {
+          "id": "eco006-connectivity-easement",
+          "name": "Linked Wildlife Easement & Compact Footprint",
+          "legal_or_ecological_fit": "Fragmented valleys connecting habitat patches around clustered villages.",
+          "precedent": "Yellowstone-to-Yukon & Mesoamerican Biological Corridor easements."
+        },
+        {
+          "id": "eco006-cultural-fire",
+          "name": "Early-Dry-Season Cultural Mosaic Burning",
+          "legal_or_ecological_fit": "Fire-adapted savannas and dry forests trained under Indigenous and fire-authority co-management.",
+          "precedent": "West Arnhem Land (WALFA) early-season savanna burning reducing late-season megafires."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "365-day seasonal migration and fire-fuel load review.",
+        "unwind_steps": [
+          "Transfer active fuel-load management agreements to regional fire/habitat stewards.",
+          "Maintain corridor connectivity covenants against sudden road or fence fragmentation."
+        ],
+        "receipt_requirement": "Signed Corridor & Wildfire-Buffer Continuity Receipt."
+      },
+      "mediabook_chapters": [
+        14,
+        20,
+        22
+      ]
+    },
+    {
+      "id": "TRT-CUL-001",
+      "library_slug": "hope-tourism",
+      "title": "Carrying-Capacity Regenerative Hospitality",
+      "cluster": "Living Culture",
+      "capability_summary": "Cap visitor volume inside local ecological and housing ceilings while routing spend directly to local makers and land care.",
+      "claim_status": "proposal",
+      "operational_status": "specified",
+      "evidence_note": "Informed by Bhutan high-value low-volume precedent and offline hospitality benchmark RS-003; uncoupled tourism triggers displacement unless paired with stewardship tenure locks.",
+      "conserved_genes": [
+        "SYN-007",
+        "SYN-011",
+        "SYN-016"
+      ],
+      "domain_organs": [
+        "DOM-DEV-003",
+        "DOM-SOC-003",
+        "DOM-FIN-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "dense-urban"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-001",
+            "TRT-GOV-005",
+            "TRT-GOV-006"
+          ],
+          "reason": "Hospitality revenue must sit atop non-speculative housing, a Stewardship Trust, or host-town reciprocity locks to prevent local displacement."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-CUL-003",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "cul001-direct-cap",
+          "name": "Pre-Arrival Carrying-Capacity Direct Booking",
+          "legal_or_ecological_fit": "Small coastal, forest, and rural hospitality operators enforcing hard seasonal headcount caps.",
+          "precedent": "RS-003 zero-custody vendor-direct booking with marine and curfew locks."
+        },
+        {
+          "id": "cul001-conservation-levy",
+          "name": "Transparent Conservation & Upkeep Fee Pool",
+          "legal_or_ecological_fit": "Bioregional gateways funding trail, reef, and aquifer maintenance from visitor arrivals.",
+          "precedent": "Bhutan Sustainable Development Fee adapted with open local ledger visibility."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Fulfill all confirmed seasonal bookings (60–180 days).",
+        "unwind_steps": [
+          "Refund or complete prepaid stays without vendor or guest loss.",
+          "Transition hospitality workforce into maintenance or cooperative trades.",
+          "Maintain pre-existing ecological access caps even after commercial operations halt."
+        ],
+        "receipt_requirement": "Signed Guest & Vendor Zero-Arrears Closure Receipt."
+      },
+      "mediabook_chapters": [
+        5,
+        16
+      ]
+    },
+    {
+      "id": "TRT-CUL-002",
+      "library_slug": "arts-creative-economy",
+      "title": "Civic Atelier & Patronage Commons",
+      "cluster": "Living Culture",
+      "capability_summary": "Maintain permanently affordable studios, fabrication labs, and public arts infrastructure anchoring local identity and craft dignity.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in cooperative studio trusts and municipal cultural districts; history shows gentrification quickly consumes arts quarters lacking tenure protection.",
+      "conserved_genes": [
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-001",
+            "TRT-GOV-005",
+            "TRT-GOV-006"
+          ],
+          "reason": "Creative vitality raises adjacent land prices; tenure locks protect the artisans who built the quarter from displacement."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-CUL-003",
+        "TRT-BLT-002"
+      ],
+      "alleles": [
+        {
+          "id": "cul002-studio-trust",
+          "name": "Asset-Locked Cultural Studio Trust",
+          "legal_or_ecological_fit": "Urban warehouses and historic districts preserving maker space at cost-covering rent.",
+          "precedent": "Nonprofit cultural land trusts & cooperative live-work ateliers."
+        },
+        {
+          "id": "cul002-guild-residency",
+          "name": "Cross-Subsidized Craft & Makerspace Commons",
+          "legal_or_ecological_fit": "Town centers and pop-up cohorts mixing commercial fabrication with free youth hours.",
+          "precedent": "Public fab-labs & municipal craft workshops."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day resident artist and tool-library transition notice.",
+        "unwind_steps": [
+          "Honor existing studio leases and deposit returns.",
+          "Transfer communal kilns, presses, and looms to local schools or successor guilds."
+        ],
+        "receipt_requirement": "Signed Tool-Commons & Archive Transfer Receipt."
+      },
+      "mediabook_chapters": [
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "TRT-CUL-003",
+      "library_slug": "cultural-preservation",
+      "title": "Living Heritage & Ecological Memory",
+      "cluster": "Living Culture",
+      "capability_summary": "Protect languages, craft lineages, songs, and place-based ecological knowledge as active civic infrastructure under community consent.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in living language-nest schools, Indigenous ecological memory archives, and artisanal apprenticeship traditions.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-INT-004",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-006",
+        "TRT-CUL-004",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "cul003-language-nest",
+          "name": "Intergenerational Language & Craft Nest",
+          "legal_or_ecological_fit": "Neighborhoods and Indigenous communities transmitting living languages through elders and children.",
+          "precedent": "Kohanga Reo language nests & master-apprentice craft stipends."
+        },
+        {
+          "id": "cul003-sovereign-archive",
+          "name": "Consent-Tiered Sovereign Heritage Archive",
+          "legal_or_ecological_fit": "Communities preserving oral history and land lore without exposing sacred knowledge publicly.",
+          "precedent": "Three-tier memory model (private/community/public) in Open Memory spec."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "180-day custodian consultation + community consent review.",
+        "unwind_steps": [
+          "Return custody of all restricted/sacred recordings exclusively to lineage holders.",
+          "Keep public CC BY-SA educational records readable offline."
+        ],
+        "receipt_requirement": "Signed Cultural Custody Return Receipt."
+      },
+      "mediabook_chapters": [
+        2,
+        13,
+        21
+      ]
+    },
+    {
+      "id": "TRT-CUL-004",
+      "library_slug": "community-rituals",
+      "title": "Seasonal Stewardship & Convivial Rhythm",
+      "cluster": "Living Culture",
+      "capability_summary": "Anchor annual civic life in shared seasonal workdays, harvest feasts, reflection assemblies, and grief/welcome rites.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Anthropological and historical commons records show shared seasonal rhythms maintain trust across generations without bureaucratic policing.",
+      "conserved_genes": [
+        "SYN-015",
+        "SYN-018",
+        "SYN-026"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-SOC-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-003",
+        "TRT-HUM-005",
+        "TRT-GOV-006"
+      ],
+      "alleles": [
+        {
+          "id": "cul004-workday-feast",
+          "name": "Seasonal Ditch/Garden Workday & Shared Table",
+          "legal_or_ecological_fit": "Villages, courtyards, and urban blocks coupling practical upkeep with convivial celebration.",
+          "precedent": "Acequia limpia annual canal-cleaning festival & Japanese yui mutual-aid cycles."
+        },
+        {
+          "id": "cul004-civic-sabbath",
+          "name": "Protected Rest, Welcome & Grief-Holding Calendar",
+          "legal_or_ecological_fit": "Cohorts and cities preventing builder burnout through non-productive communal time.",
+          "precedent": "Regular seasonal assembly and transition rites honoring lifecycle roles."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One seasonal quarter (90 days).",
+        "unwind_steps": [
+          "Offer transparent closing gathering acknowledging completed work and open grief.",
+          "Reassign any physical maintenance workdays into paid Tier-2 budget lines."
+        ],
+        "receipt_requirement": "Simple Steward Log noting replaced maintenance coverage."
+      },
+      "mediabook_chapters": [
+        13,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "TRT-BLT-001",
+      "library_slug": "housing",
+      "title": "Non-Market & Stewardship-Anchored Housing",
+      "cluster": "Built Environment",
+      "capability_summary": "Decouple underlying residential land from speculative resale so dwellings stay cost-covering, durable, and resident-stewarded across generations.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven at massive urban scale by Vienna limited-profit associations (~420,000 apartments), Zurich cost-rent cooperatives (Kostenmiete), Uruguay FUCVAM, and Burlington Champlain Housing Trust.",
+      "conserved_genes": [
+        "SYN-010",
+        "SYN-011",
+        "SYN-012",
+        "SYN-018"
+      ],
+      "domain_organs": [
+        "DOM-LEG-001",
+        "DOM-FIN-002",
+        "DOM-FIN-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland",
+        "humid-forest"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-005",
+        "TRT-FIN-008",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "blt001-vienna-costrent",
+          "name": "Limited-Profit Cost-Rent Revolving Association",
+          "legal_or_ecological_fit": "Cities and districts recycling repaid construction loans into perpetual low-energy apartments.",
+          "precedent": "Vienna Gemeinnützige Bauvereinigungen & Zurich Kostenmiete."
+        },
+        {
+          "id": "blt001-clt-resale",
+          "name": "Stewardship Ground-Lease + Shared-Equity Formula",
+          "legal_or_ecological_fit": "Mixed-income neighborhoods preserving household equity while stopping land-flip spikes.",
+          "precedent": "Champlain Housing Trust (Burlington) & TRUST South L.A."
+        },
+        {
+          "id": "blt001-tenant-syndicate",
+          "name": "Dual-Key Non-Speculative Tenant Syndicate",
+          "legal_or_ecological_fit": "Resident groups self-organizing buyouts with federated anti-privatization veto.",
+          "precedent": "Mietshäuser Syndikat (Germany) & FUCVAM mutual-aid cooperatives (Uruguay)."
+        },
+        {
+          "id": "blt001-pioneer-colease",
+          "name": "Scale-1 Pioneer Co-Lease & 30-Day Exit Pact",
+          "legal_or_ecological_fit": "Early 5–20 person houses and residencies leasing before acquiring underlying land.",
+          "precedent": "Transparent cost-split house charter protecting member deposit and exit dignity."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day resident notice + independent legal/housing review.",
+        "unwind_steps": [
+          "Honor all active leases and shared-equity resale formulas without forced eviction.",
+          "Transfer underlying land and anti-speculation covenant to successor housing trust.",
+          "Refund resident equity shares strictly via funded sinking/FIFO schedule."
+        ],
+        "receipt_requirement": "Notarized Housing-Continuity Deed signed by Role-3 resident assembly."
+      },
+      "mediabook_chapters": [
+        4,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "TRT-BLT-002",
+      "library_slug": "public-architecture",
+      "title": "Neuroarchitectural Third Spaces & Canopy Plazas",
+      "cluster": "Built Environment",
+      "capability_summary": "Design human-scale streets, colonnades, acoustic sanctuaries, and shaded plazas tuned to nervous-system calm, daylight, and neighborly presence.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Draws on Christopher Alexander pattern language, biophilic/fractal neuroarchitecture research, and traditional courtyard urbanism.",
+      "conserved_genes": [
+        "SYN-004",
+        "SYN-018"
+      ],
+      "domain_organs": [
+        "DOM-DEV-001",
+        "DOM-DEV-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-001",
+            "TRT-GOV-005",
+            "TRT-GOV-006"
+          ],
+          "reason": "Public realm beauty drives adjacent rent pressure unless buffered by non-speculative housing or stewardship tenure."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-003",
+        "TRT-CUL-002",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "blt002-shaded-courtyard",
+          "name": "Passive-Cooling Courtyard & Colonnade Typology",
+          "legal_or_ecological_fit": "Warm, arid, and tropical towns replacing glass boxes with deep shade and airflow.",
+          "precedent": "Vernacular Mediterranean, Mesoamerican, and Courtyard urbanism."
+        },
+        {
+          "id": "blt002-fractal-civic",
+          "name": "Adaptive-Reuse Civic Commons & Library Plaza",
+          "legal_or_ecological_fit": "Existing downtowns retrofitting vacant lots/garages into quiet libraries and play courts.",
+          "precedent": "Medellín Library Parks & neighborhood third-space conversions."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day public accessibility notice + structural maintenance check.",
+        "unwind_steps": [
+          "Preserve universal accessibility and fire-code egress.",
+          "Reassign shade-tree irrigation and cleaning to municipal or neighbor upkeep pool."
+        ],
+        "receipt_requirement": "Signed Civic-Space Stewardship Handover Note."
+      },
+      "mediabook_chapters": [
+        3,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "TRT-BLT-003",
+      "library_slug": "mobility",
+      "title": "Shielded Rainwater Streets & Human-Scale Transit",
+      "cluster": "Built Environment",
+      "capability_summary": "Reclaim surplus asphalt into shaded pedestrian corridors, bioswales, and human-scale transit while preserving >= 3.5 m emergency-vehicle clearway.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Barcelona Superblocks, Utrecht canal reclamation, Curitiba BRT, and DOM-DEV-005 exploratory 3-lane street retrofits (mandatory fire-marshal sign-off).",
+      "conserved_genes": [
+        "SYN-008",
+        "SYN-016",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-005",
+        "DOM-DEV-003"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin",
+        "brittle-dryland"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-001",
+            "TRT-GOV-005"
+          ],
+          "reason": "Street reclamation lifts adjacent property desirability; pair with non-market housing to prevent renter displacement."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-BLT-006",
+        "TRT-BLT-002"
+      ],
+      "alleles": [
+        {
+          "id": "blt003-superblock-tactical",
+          "name": "Tactical Trial Superblock & Modular Bioswales",
+          "legal_or_ecological_fit": "Pilot neighborhoods testing calmed traffic and shade with reversible planters before excavation.",
+          "precedent": "Barcelona Superblock pilots preserving >= 3.5 m emergency access."
+        },
+        {
+          "id": "blt003-three-lane-retrofit",
+          "name": "Permanent 3-Lane Asphalt-to-Bioswale Reclamation",
+          "legal_or_ecological_fit": "Oversized arterial corridors converting spare lanes into tree-lined swales and transit.",
+          "precedent": "Utrecht Catharijnesingel & DOM-DEV-005 arid-town cross-sections."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "120-day municipal traffic & fire-safety review.",
+        "unwind_steps": [
+          "Maintain emergency-vehicle turning radii throughout any reconfiguration.",
+          "Preserve established tree roots and stormwater swales wherever possible."
+        ],
+        "receipt_requirement": "Stamped Municipal Mobility & Emergency-Access Sign-Off."
+      },
+      "mediabook_chapters": [
+        15
+      ]
+    },
+    {
+      "id": "TRT-BLT-004",
+      "library_slug": "regenerative-nodes",
+      "title": "Anchor-Institution & Neighborhood Procurement Loops",
+      "cluster": "Built Environment",
+      "capability_summary": "Redirect recurring purchasing by hospitals, universities, kitchens, and housing trusts toward local worker cooperatives and circular producers.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by the Cleveland Model (Evergreen Cooperatives), Preston Model (UK), and municipal public-food procurement mandates.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-010",
+        "SYN-013"
+      ],
+      "domain_organs": [
+        "DOM-FIN-001",
+        "DOM-MYC-001"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-FIN-002",
+            "TRT-GOV-001"
+          ],
+          "reason": "Anchor procurement needs cooperative suppliers and honest multi-capital scorecards to keep spending rooted locally."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-FIN-003",
+        "TRT-FIN-005",
+        "TRT-HUM-003"
+      ],
+      "alleles": [
+        {
+          "id": "blt004-anchor-compact",
+          "name": "Institutional Anchor Purchasing Compact",
+          "legal_or_ecological_fit": "Cities with stable universities, clinics, or municipalities committing multi-year local bids.",
+          "precedent": "Preston Model & Cleveland Evergreen laundry/solar/greenhouse cooperatives."
+        },
+        {
+          "id": "blt004-commons-buyer",
+          "name": "Federated Neighborhood Bulk-Buying Union",
+          "legal_or_ecological_fit": "Scale-1 houses and cafes pooling demand for regional farms and timber mills.",
+          "precedent": "Consumer-producer CSA & regional grain/timber hubs."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90–180 days aligned to supplier crop and contract cycles.",
+        "unwind_steps": [
+          "Honor committed purchase minimums so local cooperatives avoid stranded inventory.",
+          "Release anonymized demand specs openly so other buyers may step in."
+        ],
+        "receipt_requirement": "Signed Procurement Wind-Down Notice to supplying cooperatives."
+      },
+      "mediabook_chapters": [
+        8,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "TRT-BLT-005",
+      "library_slug": "energy",
+      "title": "Microgrids, District Thermal Coupling & Solar Income",
+      "cluster": "Built Environment",
+      "capability_summary": "Couple passive-envelope efficiency, distributed solar/storage, and shared district heat/cooling sized to honest seasonal loads.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Samso Island, Feldheim, and passive-solar urban district retrofits; always budgets battery replacement and maintenance reserves explicitly.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-023",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-003",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-006",
+        "TRT-FIN-005"
+      ],
+      "alleles": [
+        {
+          "id": "blt005-parcel-solar",
+          "name": "Scale-1 Passive Envelope + Solar-Battery Baseload",
+          "legal_or_ecological_fit": "Off-grid or weak-grid homes, clinics, and studios targeting autonomous critical loads.",
+          "precedent": "EXP-DEV-001 dry-year solar/storage sizing with stamped electrical sign-off."
+        },
+        {
+          "id": "blt005-thermal-loop",
+          "name": "Ambient District Heating / Cooling Loop",
+          "legal_or_ecological_fit": "Clustered blocks coupling heat pumps, waste data-center heat, and geothermal bores.",
+          "precedent": "Nordic & German fifth-generation ambient thermal networks."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 120-day grid/utility transfer + winter/summer peak safety buffer.",
+        "unwind_steps": [
+          "Transfer battery/panel recycling bonds and fire-safety schematics to successor operator.",
+          "Maintain backup power for vulnerable residents and medical refrigeration."
+        ],
+        "receipt_requirement": "Licensed Electrical & Battery-Stewardship Decommission Receipt."
+      },
+      "mediabook_chapters": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "TRT-BLT-006",
+      "library_slug": "water-systems",
+      "title": "Permeable Sponge Infrastructure & Living Machines",
+      "cluster": "Built Environment",
+      "capability_summary": "Integrate rainwater cisterns, bioswales, permeable paving, and ecological greywater treatment directly into human settlement geometry.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven across Singapore ABC Waters, Portland Green Streets, sponge-city retrofits, and biological reedbed greywater systems (requiring local health-code testing).",
+      "conserved_genes": [
+        "SYN-004",
+        "SYN-007",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-002",
+        "DOM-DEV-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-GOV-004",
+        "TRT-BLT-003",
+        "TRT-ECO-002"
+      ],
+      "alleles": [
+        {
+          "id": "blt006-cistern-reedbed",
+          "name": "Roof Cistern + Constructed Reedbed Loop",
+          "legal_or_ecological_fit": "Scale-1 homes, clusters, and rural sites targeting >= 90-day arid storage buffer.",
+          "precedent": "Closed-loop domestic rainwater and biological filtration wetlands."
+        },
+        {
+          "id": "blt006-sponge-street",
+          "name": "Municipal Sponge Streets & Retention Plazas",
+          "legal_or_ecological_fit": "Flood-prone urban districts turning stormwater peaks into aquifer recharge.",
+          "precedent": "Copenhagen cloudburst plazas & Portland Green Streets bioswales."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "One full seasonal rain/dry cycle (180–365 days).",
+        "unwind_steps": [
+          "Bypass biological greywater lines cleanly to certified municipal or septic systems.",
+          "Clear sludge/sediment traps and verify zero mosquito-breeding or contamination risk."
+        ],
+        "receipt_requirement": "Signed Water-Quality & Public-Health Disconnect Receipt."
+      },
+      "mediabook_chapters": [
+        4,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "TRT-BLT-007",
+      "library_slug": "digital-infrastructure",
+      "title": "Local-First Mesh & Sovereign Data Commons",
+      "cluster": "Built Environment",
+      "capability_summary": "Operate resilient local-first networks, open protocols, and community-owned fiber/data vaults keeping contributor memory private by default.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Guifi.net (Catalonia), NYC Mesh, and cryptographic local-first software principles.",
+      "conserved_genes": [
+        "SYN-013",
+        "SYN-024",
+        "SYN-027"
+      ],
+      "domain_organs": [
+        "DOM-MYC-001",
+        "DOM-INT-004"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-BLT-008",
+        "TRT-FIN-004"
+      ],
+      "alleles": [
+        {
+          "id": "blt007-community-mesh",
+          "name": "Cooperative Rooftop Mesh / Municipal Fiber",
+          "legal_or_ecological_fit": "Neighborhoods and rural valleys bridging connectivity gaps without extractive ISPs.",
+          "precedent": "Guifi.net open commons telecom & NYC Mesh community nodes."
+        },
+        {
+          "id": "blt007-local-vault",
+          "name": "Local-First Encrypted Open Memory Vault",
+          "legal_or_ecological_fit": "Research teams and communities keeping records portable offline across devices.",
+          "precedent": "Three-tier privacy-routing specification (DOM-INT-004)."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "90-day member data-export window.",
+        "unwind_steps": [
+          "Provide encrypted, open-format archives to every contributing member and community.",
+          "Decommission rooftop hardware safely with zero abandoned e-waste."
+        ],
+        "receipt_requirement": "Signed Data-Portability & Hardware-Clearance Receipt."
+      },
+      "mediabook_chapters": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "TRT-BLT-008",
+      "library_slug": "reciprocal-machine-intelligence",
+      "title": "Viability-Bounded Machine Intelligence & Open Memory",
+      "cluster": "Built Environment",
+      "capability_summary": "Evaluate candidate machine intelligence tools bounded by non-scalar Six-Capital viability kernels, Silence Gates, and private contributor memory.",
+      "claim_status": "proposal",
+      "operational_status": "in-development",
+      "evidence_note": "In active R&D (syntrophic.ai/intelligence); zero live external user trials or deployed autonomous governance. Informed by Aubin viability theory (1991), Beer algedonic cybernetics (1972), and offline benchmark RS-002.",
+      "conserved_genes": [
+        "SYN-009",
+        "SYN-015",
+        "SYN-016",
+        "SYN-017"
+      ],
+      "domain_organs": [
+        "DOM-INT-001",
+        "DOM-INT-002",
+        "DOM-INT-003",
+        "DOM-INT-004",
+        "DOM-INT-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-007"
+          ],
+          "reason": "Sovereign data and local-first storage must precede machine intelligence coupling so contributor memory cannot be captured."
+        },
+        {
+          "any_of": [
+            "TRT-GOV-002"
+          ],
+          "reason": "Machine intelligence proposals remain strictly subordinate to consequence-bearing human assemblies (Agent Rule, Seam 1)."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-GOV-001",
+        "TRT-HUM-001",
+        "TRT-FIN-004"
+      ],
+      "alleles": [
+        {
+          "id": "blt008-offline-bench",
+          "name": "Offline Viability & Silence-Gate Lab Bench (R&D)",
+          "legal_or_ecological_fit": "Research teams evaluating competing coupling models without live community authority.",
+          "precedent": "RS-002 Void-Gate offline benchmark & DOM-INT-003 instrumentation_quest."
+        },
+        {
+          "id": "blt008-socratic-tutor",
+          "name": "Glass-Box Socratic Reasoning Assistant (R&D)",
+          "legal_or_ecological_fit": "Apprenticeships and civic councils checking assumptions and explicit not-estimated bounds.",
+          "precedent": "DOM-INT-005 anti-deskilling specification requiring confidence intervals."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Immediate kill-switch for automated recommendations + 30-day archive review.",
+        "unwind_steps": [
+          "Halt inference hooks instantly; deterministic systems of record remain wholly operable offline.",
+          "Purge personal embeddings per private-by-default tier revocation.",
+          "Publish negative-knowledge evaluation report on why the model was silenced."
+        ],
+        "receipt_requirement": "Signed Model-Disengagement & Memory-Revocation Receipt."
+      },
+      "mediabook_chapters": [
+        18,
+        19
+      ]
+    },
+    {
+      "id": "TRT-HUM-001",
+      "library_slug": "education",
+      "title": "School-First Polytechnic & Socratic Mastery",
+      "cluster": "Human Development",
+      "capability_summary": "Anchor every neighborhood and venture in lifelong technical craft, ecological literacy, open-book finance, and Socratic inquiry.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Anchored in RS-004 historical lineage: Mondragón technical school (1943 before 1956 ULGOR), Nordic Folk High Schools (1844), Colombia Escuela Nueva (1975), and Barefoot College (1972).",
+      "conserved_genes": [
+        "SYN-009",
+        "SYN-012",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-SOC-001",
+        "DOM-INT-005"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-FIN-007",
+        "TRT-HUM-004",
+        "TRT-BLT-008"
+      ],
+      "alleles": [
+        {
+          "id": "hum001-study-circle",
+          "name": "Scale-0/1 Guild Study & Apprenticeship Circle",
+          "legal_or_ecological_fit": "Pioneer houses, cohorts, and workshops building shared hydrology, bookkeeping, and repair skills.",
+          "precedent": "Nordic Folk High Schools & Mondragón founding study circles."
+        },
+        {
+          "id": "hum001-polytechnic",
+          "name": "Bioregional Polytechnic & Solar Engineering Campus",
+          "legal_or_ecological_fit": "District constellations training local youth and elders without forcing urban out-migration.",
+          "precedent": "Barefoot College (Tilonia, 1972) & Escuela Nueva rural cooperatives."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "End of current academic/apprenticeship term (minimum 90 days).",
+        "unwind_steps": [
+          "Honor student credential portability and mentoring commitments through term completion.",
+          "Release curriculum materials under CC BY-SA 4.0 Open Scientific Memory."
+        ],
+        "receipt_requirement": "Signed Academic-Continuity & Open-Curriculum Receipt."
+      },
+      "mediabook_chapters": [
+        9,
+        10,
+        18
+      ]
+    },
+    {
+      "id": "TRT-HUM-002",
+      "library_slug": "health-biotech",
+      "title": "Preventive Community Clinics & Open Diagnostics",
+      "cluster": "Human Development",
+      "capability_summary": "Shift primary health upstream into neighborhood prevention, clean water/food access, cooperative clinics, and open-protocol diagnostics.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Draws on Costa Rican EBAIS neighborhood primary-care teams, rural community health worker networks, and open-source biomedical diagnostic precedents.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-INT-004"
+      ],
+      "min_scale": "scale-2",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [
+        "visiting-cohort"
+      ],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-GOV-005",
+            "TRT-FIN-002"
+          ],
+          "reason": "Clinical continuity and patient privacy require cooperative or fiduciary governance insulated from short-term profit extraction."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-HUM-003",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "hum002-primary-team",
+          "name": "Neighborhood Primary-Care Team (EBAIS Model)",
+          "legal_or_ecological_fit": "Urban districts and rural towns coupling prevention, mental health, and home visits.",
+          "precedent": "Costa Rica EBAIS universal neighborhood primary care."
+        },
+        {
+          "id": "hum002-coop-clinic",
+          "name": "Member-Owned Health & Open-Diagnostic Co-op",
+          "legal_or_ecological_fit": "Federated communities funding transparent primary clinics with licensed clinicians.",
+          "precedent": "Community-governed cooperative clinics & rural telemedicine posts."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 180-day licensed clinical handover notice.",
+        "unwind_steps": [
+          "Transfer every active patient care plan and private record securely to licensed providers.",
+          "Dispose of medical materials and lab reagents strictly per public-health statute."
+        ],
+        "receipt_requirement": "Licensed Clinical Continuity & Patient-Record Custody Receipt."
+      },
+      "mediabook_chapters": [
+        12,
+        18
+      ]
+    },
+    {
+      "id": "TRT-HUM-003",
+      "library_slug": "food-systems",
+      "title": "Bioregional Food Webs & Commons Kitchens",
+      "cluster": "Human Development",
+      "capability_summary": "Couple local producers, storage hubs, school meals, and neighborhood kitchens so fresh nourishment circulates within reach of every household.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Belo Horizonte food-security restaurants, Japanese Teikei co-ops, and regional farm-to-school procurement networks.",
+      "conserved_genes": [
+        "SYN-006",
+        "SYN-018",
+        "SYN-025"
+      ],
+      "domain_organs": [
+        "DOM-DEV-004",
+        "DOM-FIN-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin",
+        "visiting-cohort"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [],
+      "epistatic_synergies": [
+        "TRT-ECO-001",
+        "TRT-ECO-003",
+        "TRT-FIN-005"
+      ],
+      "alleles": [
+        {
+          "id": "hum003-commons-kitchen",
+          "name": "Neighborhood Commons Kitchen & Harvest Pantry",
+          "legal_or_ecological_fit": "Residential blocks, cohorts, and towns lowering per-meal cost and social isolation.",
+          "precedent": "Belo Horizonte municipal popular restaurants & co-housing dinner rotations."
+        },
+        {
+          "id": "hum003-bioregional-hub",
+          "name": "Farmer-Owned Cold-Chain & School-Meal Hub",
+          "legal_or_ecological_fit": "Valleys connecting diverse farms to hospitals, schools, and local grocers.",
+          "precedent": "Teikei direct farmer-consumer partnerships & regional food hubs."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "60–120 days covering planted farm-to-table commitments.",
+        "unwind_steps": [
+          "Honor farmer harvest purchase contracts or reroute supply to partner food banks.",
+          "Sanitize and reassign commercial kitchen and cold-storage assets."
+        ],
+        "receipt_requirement": "Signed Grower-Settlement & Food-Safety Transition Receipt."
+      },
+      "mediabook_chapters": [
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "TRT-HUM-004",
+      "library_slug": "childcare-early-learning",
+      "title": "Neighborhood Early-Childhood Ateliers",
+      "cluster": "Human Development",
+      "capability_summary": "Treat the first six years as core civic infrastructure through light-filled, play-rich cooperative ateliers embedded near homes and gardens.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Proven by Reggio Emilia municipal early-learning schools (Italy), Nordic forest kindergartens, and parent-teacher cooperative nurseries.",
+      "conserved_genes": [
+        "SYN-016",
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-SOC-001",
+        "DOM-SOC-002"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-001",
+            "TRT-GOV-005",
+            "TRT-FIN-002"
+          ],
+          "reason": "Early-childhood care requires stable, non-extractive tenancy and paid educator wages insulated from market volatility."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-HUM-001",
+        "TRT-HUM-005"
+      ],
+      "alleles": [
+        {
+          "id": "hum004-reggio-atelier",
+          "name": "Municipal / Cooperative Reggio Atelier",
+          "legal_or_ecological_fit": "Urban courtyards and town centers coupling studio play with shared family governance.",
+          "precedent": "Reggio Emilia infant-toddler centers & parent-cooperative preschools."
+        },
+        {
+          "id": "hum004-forest-kindergarten",
+          "name": "Outdoor Nature & Garden Kindergarten",
+          "legal_or_ecological_fit": "Peri-urban, forest, and rural valley settlements with safe sheltered base cabins.",
+          "precedent": "Nordic/German Waldkindergarten outdoor early-learning networks."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Full school year or minimum 120-day family placement notice.",
+        "unwind_steps": [
+          "Secure continuous licensed care placements for every enrolled child.",
+          "Maintain educator severance and child-safety compliance records."
+        ],
+        "receipt_requirement": "Signed Family-Placement & Child-Safety Continuity Receipt."
+      },
+      "mediabook_chapters": [
+        9,
+        12,
+        21
+      ]
+    },
+    {
+      "id": "TRT-HUM-005",
+      "library_slug": "multigenerational-living",
+      "title": "Lifecycle Role Complementarity & Elder Courtyards",
+      "cluster": "Human Development",
+      "capability_summary": "Weave children, working builders, caregivers, people in recovery, and elders into shared architecture where belonging outlasts wage output.",
+      "claim_status": "established",
+      "operational_status": "specified",
+      "evidence_note": "Grounded in Dutch Humanitas student-elder housing, European multigenerational Mehrgenerationenhäuser, and Japanese shared courtyard care.",
+      "conserved_genes": [
+        "SYN-018",
+        "SYN-019"
+      ],
+      "domain_organs": [
+        "DOM-SOC-002",
+        "DOM-LEG-001"
+      ],
+      "min_scale": "scale-1",
+      "ecotype_receptors": [
+        "dense-urban",
+        "peri-urban",
+        "brittle-dryland",
+        "humid-forest",
+        "temperate-basin"
+      ],
+      "excluded_ecotypes": [],
+      "promoters": [
+        {
+          "any_of": [
+            "TRT-BLT-001"
+          ],
+          "reason": "Intergenerational belonging depends on stable, non-speculative housing tenure across decades."
+        }
+      ],
+      "epistatic_synergies": [
+        "TRT-HUM-004",
+        "TRT-CUL-004",
+        "TRT-HUM-002"
+      ],
+      "alleles": [
+        {
+          "id": "hum005-courtyard-mix",
+          "name": "Mixed-Age Courtyard & Accessible Cluster",
+          "legal_or_ecological_fit": "Urban apartment blocks and co-housing clusters mixing barrier-free elder units with family homes.",
+          "precedent": "German Mehrgenerationenhäuser & Vienna intergenerational housing tenders."
+        },
+        {
+          "id": "hum005-care-reciprocity",
+          "name": "Cross-Generation Mentorship & Neighbor-Care Compact",
+          "legal_or_ecological_fit": "Towns and existing residences pairing student/apprentice rent reduction with elder presence.",
+          "precedent": "Humanitas Deventer intergenerational residence model."
+        }
+      ],
+      "silencing_protocol": {
+        "cooling_clock": "Minimum 365-day housing & care transition window.",
+        "unwind_steps": [
+          "Guarantee zero displacement of elders, disabled residents, or families with young children.",
+          "Arrange equivalent accessible care and housing before closing shared programs."
+        ],
+        "receipt_requirement": "Signed Resident-Dignity & Accessible-Care Handover Receipt."
+      },
+      "mediabook_chapters": [
+        12,
+        21,
+        22
+      ]
+    }
+  ],
+  "phenotype_seeds": [
+    {
+      "id": "urban-cost-rent-cooperative",
+      "title": "Urban Non-Market Housing & Guild Block",
+      "ecotype": "dense-urban",
+      "scale": "scale-2",
+      "summary": "Vienna/Zurich-lineage cooperative urban block pairing permanent cost-rent housing, shielded rainwater streets, mutual credit, early-childhood ateliers, and intergenerational care.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-civic-dashboard",
+        "TRT-GOV-002": "gov002-sortition-assembly",
+        "TRT-GOV-003": "gov003-independent-panel",
+        "TRT-GOV-005": "gov005-civil-foundation",
+        "TRT-FIN-002": "fin002-worker-coop",
+        "TRT-FIN-003": "fin003-b2b-circuit",
+        "TRT-FIN-005": "fin005-organic-loop",
+        "TRT-FIN-008": "fin008-pool-waterfall",
+        "TRT-CUL-002": "cul002-studio-trust",
+        "TRT-CUL-004": "cul004-workday-feast",
+        "TRT-BLT-001": "blt001-vienna-costrent",
+        "TRT-BLT-002": "blt002-fractal-civic",
+        "TRT-BLT-003": "blt003-superblock-tactical",
+        "TRT-BLT-004": "blt004-anchor-compact",
+        "TRT-BLT-006": "blt006-sponge-street",
+        "TRT-HUM-001": "hum001-study-circle",
+        "TRT-HUM-003": "hum003-commons-kitchen",
+        "TRT-HUM-004": "hum004-reggio-atelier",
+        "TRT-HUM-005": "hum005-courtyard-mix"
+      },
+      "spores": [
+        "TRT-BLT-007"
+      ]
+    },
+    {
+      "id": "arid-desert-to-forest-trust",
+      "title": "Arid-to-Forest Grazing & Water-Capture Basin",
+      "ecotype": "brittle-dryland",
+      "scale": "scale-2",
+      "summary": "Seasonal dryland stewardship basin combining stone bunds, gabion check-dams, acequia water rotation, carefully monitored Holistic Management grazing, and stewardship-trust housing.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-004": "gov004-acequia-rotational",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-FIN-001": "fin001-parcel-budget",
+        "TRT-FIN-008": "fin008-pool-waterfall",
+        "TRT-ECO-001": "eco001-mediterranean-dry",
+        "TRT-ECO-002": "eco002-keyline-contour",
+        "TRT-ECO-003": "eco003-mobile-paddock",
+        "TRT-ECO-004": "eco004-riparian-buffer",
+        "TRT-ECO-005": "eco005-gabion-terrace",
+        "TRT-ECO-006": "eco006-cultural-fire",
+        "TRT-CUL-001": "cul001-direct-cap",
+        "TRT-BLT-001": "blt001-clt-resale",
+        "TRT-BLT-005": "blt005-parcel-solar",
+        "TRT-BLT-006": "blt006-cistern-reedbed",
+        "TRT-HUM-001": "hum001-polytechnic",
+        "TRT-HUM-003": "hum003-bioregional-hub"
+      },
+      "spores": [
+        "TRT-FIN-003"
+      ]
+    },
+    {
+      "id": "humid-syntropic-commons",
+      "title": "Humid Syntropic Agroforestry & Bioregional Mesh",
+      "ecotype": "humid-forest",
+      "scale": "scale-2",
+      "summary": "Tropical multi-strata agroforestry commons paired with nurse-crop restoration, expanding wildlife corridors, renewable microgrids, and cooperative processing (planned dryland grazing intentionally dormant).",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-future-proxy",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-004": "gov004-aquifer-budget",
+        "TRT-GOV-005": "gov005-customary-endowment",
+        "TRT-FIN-001": "fin001-parcel-budget",
+        "TRT-FIN-002": "fin002-multistakeholder",
+        "TRT-FIN-005": "fin005-organic-loop",
+        "TRT-FIN-006": "fin006-village-micro",
+        "TRT-FIN-008": "fin008-pool-waterfall",
+        "TRT-ECO-001": "eco001-tropical-strata",
+        "TRT-ECO-002": "eco002-courtyard-guild",
+        "TRT-ECO-004": "eco004-pioneer-nurse",
+        "TRT-ECO-006": "eco006-connectivity-easement",
+        "TRT-CUL-001": "cul001-conservation-levy",
+        "TRT-CUL-003": "cul003-language-nest",
+        "TRT-CUL-004": "cul004-workday-feast",
+        "TRT-BLT-001": "blt001-tenant-syndicate",
+        "TRT-BLT-005": "blt005-parcel-solar",
+        "TRT-BLT-006": "blt006-cistern-reedbed",
+        "TRT-HUM-001": "hum001-polytechnic",
+        "TRT-HUM-003": "hum003-bioregional-hub",
+        "TRT-HUM-004": "hum004-forest-kindergarten"
+      },
+      "spores": [
+        "TRT-BLT-007"
+      ]
+    },
+    {
+      "id": "popup-startup-society",
+      "title": "Pop-Up Startup Society & Societal Sandbox",
+      "ecotype": "visiting-cohort",
+      "scale": "scale-1",
+      "summary": "Temporary 30-to-90-day societal experiment testing governance, learning, and convivial rituals inside an existing host town — bonded by a residual endowment with zero premature excavation.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-006": "gov006-offseason-lease",
+        "TRT-CUL-002": "cul002-guild-residency",
+        "TRT-CUL-003": "cul003-sovereign-archive",
+        "TRT-CUL-004": "cul004-civic-sabbath",
+        "TRT-BLT-007": "blt007-local-vault",
+        "TRT-HUM-001": "hum001-study-circle",
+        "TRT-HUM-003": "hum003-commons-kitchen"
+      },
+      "spores": [
+        "TRT-BLT-008"
+      ]
+    },
+    {
+      "id": "selective-science-residency",
+      "title": "Selective Science & Machine Intelligence Lab Residency",
+      "ecotype": "peri-urban",
+      "scale": "scale-1",
+      "summary": "Focused research cohort studying living systems, detached-signature ledgers, and viability-bounded machine intelligence R&D atop sovereign local-first infrastructure and Scale-1 co-lease housing.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-GOV-005": "gov005-common-law-trust",
+        "TRT-FIN-001": "fin001-parcel-budget",
+        "TRT-FIN-008": "fin008-vendor-direct",
+        "TRT-BLT-001": "blt001-pioneer-colease",
+        "TRT-BLT-005": "blt005-parcel-solar",
+        "TRT-BLT-007": "blt007-local-vault",
+        "TRT-HUM-001": "hum001-study-circle",
+        "TRT-HUM-003": "hum003-commons-kitchen"
+      },
+      "spores": [
+        "TRT-BLT-008"
+      ]
+    },
+    {
+      "id": "minimal-scale1-pioneer",
+      "title": "Minimal Scale-1 Pioneer Micro-Nucleus",
+      "ecotype": "peri-urban",
+      "scale": "scale-1",
+      "summary": "Lightest viable Day-1 starting zygote: one house, studio, or workshop obeying the 4 DNA rules while expressing only open accounting, consent circles, repair, pioneer co-lease, and learning.",
+      "expressed": {
+        "TRT-GOV-001": "gov001-open-ledger",
+        "TRT-GOV-002": "gov002-circle-consent",
+        "TRT-GOV-003": "gov003-peer-circle",
+        "TRT-BLT-001": "blt001-pioneer-colease",
+        "TRT-HUM-001": "hum001-study-circle"
+      },
+      "spores": []
+    }
+  ]
+}
