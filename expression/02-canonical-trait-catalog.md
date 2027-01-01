@@ -33,7 +33,7 @@ Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Con
   - *Alleles (3):* Scale-1 Sociocratic Consent Circle · Mixed Sortition & Delegate Civic Council · Fixed-Term Council with Intergenerational Proxy
   - *Promoters:* None (eligible as a root trait)
   - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `brittle-dryland`, `humid-forest`, `temperate-basin`, `visiting-cohort`, `marine-coastal`
-  - *Visual Plate:* `/plates/plate-leg-01-stewardship-assembly.png`
+  - *Visual Plate:* `/plates/plate-tk-10-stewardship-civic-assembly.png`
   - *Silencing Cooling Clock:* 60-day member notice window + completion of pending recall or appeal hearings.
   - *Mediabook Chapters:* Ch. 10, Ch. 11, Ch. 17
 
@@ -53,7 +53,7 @@ Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Con
   - *Alleles (2):* Rotational Ditch Association (Acequia Model) · Metered Aquifer Recharge Budget Board
   - *Promoters:* any of `TRT-GOV-002`
   - *Ecotype Receptors:* `brittle-dryland`, `temperate-basin`, `peri-urban`, `humid-forest`
-  - *Visual Plate:* `/plates/plate-hom-03-iso-hydraulic-cascade.png`
+  - *Visual Plate:* `/plates/plate-tk-11-aquifer-tribunal-acequia.png`
   - *Silencing Cooling Clock:* One full hydrological water year (365 days) spanning wet and dry seasons.
   - *Mediabook Chapters:* Ch. 14, Ch. 17, Ch. 20
 
@@ -135,7 +135,7 @@ Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Con
   - *Alleles (2):* Business-to-Business Trade Circuit · Second-Degree Cooperative Clearing Pool
   - *Promoters:* any of `TRT-FIN-008` / `TRT-GOV-001` / `TRT-FIN-002`
   - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `brittle-dryland`, `marine-coastal` · *Excluded:* `visiting-cohort`
-  - *Visual Plate:* `/plates/plate-fin-01-canopy-market.png`
+  - *Visual Plate:* `/plates/plate-tk-12-mutual-credit-clearing-hall.png`
   - *Silencing Cooling Clock:* Minimum 180-day managed wind-down with new debit issuance frozen.
   - *Mediabook Chapters:* Ch. 16, Ch. 20
 
@@ -257,7 +257,7 @@ Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Con
   - *Alleles (2):* Pioneer Nurse-Crop & Assisted Natural Regeneration · Riparian Floodplain Setback & Wetland Re-meander
   - *Promoters:* any of `TRT-GOV-005` / `TRT-GOV-004`
   - *Ecotype Receptors:* `brittle-dryland`, `humid-forest`, `temperate-basin`, `peri-urban`, `marine-coastal` · *Excluded:* `visiting-cohort`
-  - *Visual Plate:* `/plates/plate-prc-01-jungle-watershed.png`
+  - *Visual Plate:* `/plates/plate-tk-13-riparian-basin-restoration.png`
   - *Silencing Cooling Clock:* 365-day hydrological review + covenant transfer verification.
   - *Mediabook Chapters:* Ch. 14, Ch. 20, Ch. 21
 
@@ -391,7 +391,7 @@ Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Con
   - *Alleles (4):* Limited-Profit Cost-Rent Revolving Association · Stewardship Ground-Lease + Shared-Equity Formula · Dual-Key Non-Speculative Tenant Syndicate · Scale-1 Pioneer Co-Lease & 30-Day Exit Pact
   - *Promoters:* None (eligible as a root trait)
   - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin`, `brittle-dryland`, `humid-forest`, `marine-coastal`
-  - *Visual Plate:* `/plates/plate-hom-02-iso-courtyard-cluster.png`
+  - *Visual Plate:* `/plates/plate-tk-15-cooperative-courtyard-housing.png`
   - *Silencing Cooling Clock:* Minimum 365-day resident notice + independent legal/housing review.
   - *Mediabook Chapters:* Ch. 04, Ch. 15, Ch. 16
 
@@ -421,7 +421,7 @@ Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Con
   - *Alleles (2):* Institutional Anchor Purchasing Compact · Federated Neighborhood Bulk-Buying Union
   - *Promoters:* any of `TRT-FIN-002` / `TRT-GOV-001`
   - *Ecotype Receptors:* `dense-urban`, `peri-urban`, `temperate-basin` · *Excluded:* `visiting-cohort`
-  - *Visual Plate:* `/plates/plate-dev-01-shielded-street.png`
+  - *Visual Plate:* `/plates/plate-tk-14-local-procurement-corridor.png`
   - *Silencing Cooling Clock:* 90–180 days aligned to supplier crop and contract cycles.
   - *Mediabook Chapters:* Ch. 08, Ch. 15, Ch. 16
 

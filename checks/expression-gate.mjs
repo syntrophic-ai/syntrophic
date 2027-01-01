@@ -93,6 +93,25 @@ if (traits.length < 54) {
   errors.push(`[EXPRESSION-COUNT] Expected >= 54 trait loci, found ${traits.length}`);
 }
 
+const BANNED_NON_ISOMETRIC_PLATES = new Set([
+  'plate-leg-01-stewardship-assembly.png',
+  'plate-fin-01-canopy-market.png',
+  'plate-dev-01-shielded-street.png',
+  'plate-prc-01-jungle-watershed.png',
+  'plate-mb-02-canyon-amphitheater.png',
+  'plate-hom-02-iso-courtyard-cluster.png',
+  'plate-hom-03-iso-hydraulic-cascade.png',
+  'memento-monograph-stamp.png',
+  'memento-cobalt-seedhead-banner.png',
+]);
+
+for (const [cluster, src] of Object.entries(data.cluster_plates || {})) {
+  const fname = path.basename(src || '');
+  if (BANNED_NON_ISOMETRIC_PLATES.has(fname)) {
+    errors.push(`[EXPRESSION-NON-ISOMETRIC-PLATE] cluster_plates['${cluster}'] uses non-isometric plate '${fname}'`);
+  }
+}
+
 const byId = new Map();
 const slugs = new Set();
 const coveredChapters = new Set();
@@ -128,6 +147,14 @@ for (const t of traits) {
   }
   if (!/^\/plates\/plate-[a-z0-9-]+\.png$/.test(t.plate_src || '') || !t.plate_alt || !t.plate_caption) {
     errors.push(`[EXPRESSION-PLATE-MISSING] ${t.id} must declare valid plate_src, plate_alt, and plate_caption`);
+  } else {
+    const plateBase = path.basename(t.plate_src);
+    if (BANNED_NON_ISOMETRIC_PLATES.has(plateBase)) {
+      errors.push(`[EXPRESSION-NON-ISOMETRIC-PLATE] ${t.id} uses non-isometric plate '${plateBase}'`);
+    }
+    if (/\b(dither|dithered|pixel|pixelated)\b/i.test(t.plate_alt)) {
+      errors.push(`[EXPRESSION-NON-ISOMETRIC-PLATE] ${t.id} plate_alt references dither or pixel art`);
+    }
   }
   if (!Array.isArray(t.ecotype_receptors) || t.ecotype_receptors.length === 0) {
     errors.push(`[EXPRESSION-ECOTYPE] ${t.id} must declare >= 1 ecotype_receptors`);

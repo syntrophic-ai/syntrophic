@@ -17,8 +17,8 @@
     "silenced"
   ],
   "cluster_plates": {
-    "Governance & Coordination": "/plates/plate-leg-01-stewardship-assembly.png",
-    "Economy & Finance": "/plates/plate-fin-01-canopy-market.png",
+    "Governance & Coordination": "/plates/plate-tk-10-stewardship-civic-assembly.png",
+    "Economy & Finance": "/plates/plate-tk-12-mutual-credit-clearing-hall.png",
     "Land & Ecology": "/plates/plate-tk-01-arid-gabion-grazing.png",
     "Living Culture": "/plates/plate-mb-ch13-diverse-courtyard-mosaic.png",
     "Built Environment": "/plates/plate-tk-05-biobased-timber-earth.png",
@@ -212,9 +212,9 @@
         11,
         17
       ],
-      "plate_src": "/plates/plate-leg-01-stewardship-assembly.png",
-      "plate_alt": "30-degree isometric stewardship assembly courtyard seated around shared charter books",
-      "plate_caption": "PLATE GOV-02 · CONSEQUENCE-BEARING ASSEMBLY"
+      "plate_src": "/plates/plate-tk-10-stewardship-civic-assembly.png",
+      "plate_alt": "30-degree isometric timber-and-stone civic assembly pavilion seated around a shared valley relief model",
+      "plate_caption": "PLATE TK-10 · CONSEQUENCE-BEARING CIVIC ASSEMBLY"
     },
     {
       "id": "TRT-GOV-003",
@@ -349,9 +349,9 @@
         17,
         20
       ],
-      "plate_src": "/plates/plate-hom-03-iso-hydraulic-cascade.png",
-      "plate_alt": "Unboxed isometric cross-section of stepped water-retention basins and rotational canals",
-      "plate_caption": "PLATE GOV-04 · SHARED BASIN HYDRAULICS"
+      "plate_src": "/plates/plate-tk-11-aquifer-tribunal-acequia.png",
+      "plate_alt": "30-degree isometric stone acequia canal bifurcation, proportional sluice gatehouse, and subsurface aquifer cutaway",
+      "plate_caption": "PLATE TK-11 · WATERSHED & AQUIFER TRIBUNAL"
     },
     {
       "id": "TRT-GOV-005",
@@ -697,9 +697,9 @@
         16,
         20
       ],
-      "plate_src": "/plates/plate-fin-01-canopy-market.png",
-      "plate_alt": "30-degree isometric neighborhood market canopy clearing local cooperative trade",
-      "plate_caption": "PLATE FIN-03 · MUTUAL-CREDIT CLEARING COURT"
+      "plate_src": "/plates/plate-tk-12-mutual-credit-clearing-hall.png",
+      "plate_alt": "30-degree isometric timber-truss cooperative clearinghouse and covered market colonnade around a central clearing desk",
+      "plate_caption": "PLATE TK-12 · MUTUAL-CREDIT CLEARING HALL"
     },
     {
       "id": "TRT-FIN-004",
@@ -1335,9 +1335,9 @@
         20,
         21
       ],
-      "plate_src": "/plates/plate-prc-01-jungle-watershed.png",
-      "plate_alt": "Ordered-dither Bone and Cobalt river basin restoration canopy and stepped channel hydrology",
-      "plate_caption": "PLATE ECO-04 · RIPARIAN BASIN RESTORATION"
+      "plate_src": "/plates/plate-tk-13-riparian-basin-restoration.png",
+      "plate_alt": "30-degree isometric healing river valley with brushwood check-dams, wetland pools, and multi-strata riparian forest",
+      "plate_caption": "PLATE TK-13 · RIPARIAN BASIN RESTORATION"
     },
     {
       "id": "TRT-ECO-005",
@@ -1832,9 +1832,9 @@
         15,
         16
       ],
-      "plate_src": "/plates/plate-hom-02-iso-courtyard-cluster.png",
-      "plate_alt": "30-degree isometric six-home cooperative courtyard cluster coupled to gardens and cistern",
-      "plate_caption": "PLATE BLT-01 · NON-MARKET COURTYARD HOUSING"
+      "plate_src": "/plates/plate-tk-15-cooperative-courtyard-housing.png",
+      "plate_alt": "30-degree isometric six-home non-market cooperative courtyard cluster coupled to shared gardens and rainwater cistern",
+      "plate_caption": "PLATE TK-15 · NON-MARKET COURTYARD HOUSING"
     },
     {
       "id": "TRT-BLT-002",
@@ -2047,9 +2047,9 @@
         15,
         16
       ],
-      "plate_src": "/plates/plate-dev-01-shielded-street.png",
-      "plate_alt": "Ordered-dither 30-degree isometric street linking local workshops and neighborhood procurement",
-      "plate_caption": "PLATE BLT-04 · ANCHOR PROCUREMENT CORRIDOR"
+      "plate_src": "/plates/plate-tk-14-local-procurement-corridor.png",
+      "plate_alt": "30-degree isometric civic procurement street linking cooperative workshops to a neighborhood clinic and school commons",
+      "plate_caption": "PLATE TK-14 · ANCHOR PROCUREMENT CORRIDOR"
     },
     {
       "id": "TRT-BLT-005",
