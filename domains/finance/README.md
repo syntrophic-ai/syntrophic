@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-finance CHARTER & README (living/decisions/0002)
+  source: consolidated from synome-finance CHARTER & README (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem
@@ -9,7 +9,7 @@ provenance:
 
 # Domain: Finance — Ontological Primitives & Conservation Invariants
 
-> **Disclosure:** All specifications in `domains/finance/` describe **proposed economic and accounting primitives** (`claim-status: proposal`, `operational-status: specified`). Syntrophic holds zero live custodial funds and executes zero live fractional settlements today. This is not investment, securities, or tax advice.
+> **Disclosure:** All specifications in `domains/finance/` describe **proposed economic and accounting primitives** (`claim-status: proposal`, `operational-status: specified`). Synome holds zero live custodial funds and executes zero live fractional settlements today. This is not investment, securities, or tax advice.
 
 Anchored upstream in [`../../01-NUCLEUS.md`](../../01-NUCLEUS.md), [`../../02-GRAMMAR.md`](../../02-GRAMMAR.md), [`../../03-INTERSECTIONS.md`](../../03-INTERSECTIONS.md), and [`../../VOCABULARY.md`](../../VOCABULARY.md).
 

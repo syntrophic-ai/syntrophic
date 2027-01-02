@@ -1,7 +1,7 @@
 # TRT-CAND-006 — Acoustic Earthbag & Rammed-Shell Windbreak Domes
 # Format: Valid YAML 1.2 (JSON-superset body with leading # metadata headers).
 # provenance:
-#   source: Syntrophic Open Lab Frontier Spore Queue (living/decisions/0009)
+#   source: Synome Open Lab Frontier Spore Queue (living/decisions/0009)
 #   claim-status: proposal
 #   operational-status: specified
 #   pace-layer: 4-living-signal
@@ -12,7 +12,7 @@
   "cluster": "Built Environment",
   "title": "Acoustic Earthbag & Rammed-Shell Windbreak Domes",
   "capability_summary": "Raise wind-deflecting, high-thermal-mass emergency shelters and Hope Sanctuary outposts using local excavated subsoil packed in natural-fiber or stabilized earth tubes plastered with breathable lime.",
-  "proposed_by": "Syntrophic Open Lab Frontier Queue",
+  "proposed_by": "Synome Open Lab Frontier Queue",
   "created_on": "2027-01-01",
   "expires_on_domain_clock": "2027-12-31",
   "corroborations_count": 1,

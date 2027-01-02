@@ -7,9 +7,9 @@ provenance:
   last-reviewed: 2026-12-29
 -->
 
-# Profile — `syntrophic-finance`
+# Profile — `synome-finance`
 
-- **Canonical Location:** [`domains/finance/`](../domains/finance/README.md) inside `syntrophic-ai/syntrophic` *(prior standalone repo archived with v0.1 prototype frozen on `realisation-v0-parked`)*
+- **Canonical Location:** [`domains/finance/`](../domains/finance/README.md) inside `synome-org/synome` *(prior standalone repo archived with v0.1 prototype frozen on `realisation-v0-parked`)*
 - **Operational Status:** `specified` (`CC BY-SA 4.0`)
 - **One Irreducible Commitment:** Maintenance-first Two-Layer Coupled Capital waterfalls, Scale-1 zero-custody direct settlement, compliant fractional fiduciary conservation axioms, and cost-covering mutual-credit invariants (`SYN-006`, `SYN-010`, `SYN-011`, `SYN-024`–`SYN-026`, `SYN-028`).
 - **Explicit Non-Goals:** Zero live custodial funds, no unmeasured multipliers or guaranteed returns, no legal deed drafting ([`legal.md`](legal.md)), and no physical site balances ([`development.md`](development.md)).

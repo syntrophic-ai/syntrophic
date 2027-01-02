@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-development specs/02 & uncoupled-burden / basin-cap audit (living/decisions/0002, 0003)
+  source: consolidated from synome-development specs/02 & uncoupled-burden / basin-cap audit (living/decisions/0002, 0003)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem

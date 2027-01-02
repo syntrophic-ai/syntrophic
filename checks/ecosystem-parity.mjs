@@ -69,9 +69,9 @@ for (const repoName of ARCHIVED_SIBLINGS) {
         `[PARITY-ARCHIVAL-STATUS] ${repoName}/README.md: archived standalone repo must declare 'operational-status: archival'`
       );
     }
-    if (!readme.includes('syntrophic-ai/syntrophic')) {
+    if (!readme.includes('synome-org/synome') && !readme.includes('syntrophic-ai/syntrophic')) {
       errors.push(
-        `[PARITY-UPSTREAM-LINK] ${repoName}/README.md: missing pointer link to syntrophic-ai/syntrophic`
+        `[PARITY-UPSTREAM-LINK] ${repoName}/README.md: missing pointer link to synome-org/synome (or legacy syntrophic-ai/syntrophic)`
       );
     }
   }
@@ -100,9 +100,9 @@ if (!fs.existsSync(saiDir)) {
           `[PARITY-PILLAR-STATUS] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' must have status '${expectedStatus}'`
         );
       }
-      if (!/repoUrl:\s*'https:\/\/github\.com\/syntrophic-ai\/syntrophic/.test(block)) {
+      if (!/repoUrl:\s*'https:\/\/github\.com\/(?:synome-org\/synome|syntrophic-ai\/syntrophic)/.test(block)) {
         errors.push(
-          `[PARITY-PILLAR-URL] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' repoUrl must point under github.com/syntrophic-ai/syntrophic`
+          `[PARITY-PILLAR-URL] Syntrophic-AI/src/lib/pillars.ts: pillar '${id}' repoUrl must point under github.com/synome-org/synome or legacy github.com/syntrophic-ai/syntrophic`
         );
       }
       if (/repoSlug:\s*'syntrophic-ai\/Syntrophic-AI'/.test(block)) {
@@ -186,7 +186,7 @@ if (!fs.existsSync(saiDir)) {
   const countryNeutralChecks = [
     path.join(root, '01-NUCLEUS.md'),
     path.join(root, 'domains', 'legal', '01-four-role-legal-stack.md'),
-    path.join(root, 'papers', 'syntrophic-nucleus-whitepaper.md'),
+    path.join(root, 'papers', 'synome-nucleus-whitepaper.md'),
     path.join(saiDir, 'src', 'syntrophic-legal', 'data.ts'),
     path.join(saiDir, 'src', 'whitepaper', 'nucleus-data.ts'),
   ];

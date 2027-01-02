@@ -16,7 +16,7 @@ provenance:
 
 - **Ring:** `3-spore` *(permissionless Scale-1 field tool prototype — zero committee gatekeeping)*
 - **Anchors To:** `SYN-008`, `SYN-012`, `SYN-023`, `DOM-DEV-001`, `DOM-DEV-002`, `DOM-INT-003`
-- **Public Surface:** [`syntrophic.ai/future-prototypes`](https://syntrophic.ai/future-prototypes)
+- **Public Surface:** [`synome.org/future-prototypes`](https://synome.org/future-prototypes)
 - **Ecotype Scope:** Scale-1 residential, agroforestry, or small-hospitality parcels (`5–40` households)
 
 ## 1. Purpose: Day-1 Parcel Triage Before Municipal Retrofits

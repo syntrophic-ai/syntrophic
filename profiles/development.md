@@ -7,9 +7,9 @@ provenance:
   last-reviewed: 2026-12-29
 -->
 
-# Profile — `syntrophic-development`
+# Profile — `synome-development`
 
-- **Canonical Location:** [`domains/development/`](../domains/development/README.md) inside `syntrophic-ai/syntrophic` *(prior standalone repo archived with v0.1 prototype frozen on `realisation-v0-parked`)*
+- **Canonical Location:** [`domains/development/`](../domains/development/README.md) inside `synome-org/synome` *(prior standalone repo archived with v0.1 prototype frozen on `realisation-v0-parked`)*
 - **Operational Status:** `specified` (`CC BY-SA 4.0`)
 - **One Irreducible Commitment:** Physical settlement & agroforestry staging, conserved Six-Capital stock-flow invariants, Silence-Gate coupling primitives, and exploratory retrofit cross-sections (`SYN-004`, `SYN-007`, `SYN-008`, `SYN-012`, `SYN-022`, `SYN-023`, `SYN-025`).
 - **Explicit Non-Goals:** No legal deed drafting ([`legal.md`](legal.md)), no fiduciary/waterfall math ([`finance.md`](finance.md)), and no runtime SDK packages in this monograph.

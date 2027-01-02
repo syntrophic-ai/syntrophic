@@ -11,7 +11,7 @@ provenance:
 
 A foundational document dies in one of two ways: it freezes into brittle dogma unable to hear material reality, or it hides behind "continuous evolution" as **semantic immunity**—redefining words after every failure so nothing can ever be tested.
 
-This document is the immune and nervous system of the central literature. It ensures Syntrophic speaks with **confident builder techno-optimism** while remaining fiercely answerable to physics, economics, law, ecology, and lived human consequence.
+This document is the immune and nervous system of the central literature. It ensures Synome speaks with **confident builder techno-optimism** while remaining fiercely answerable to physics, economics, law, ecology, and lived human consequence.
 
 ---
 
@@ -26,7 +26,7 @@ We write boldly about the world we are building—without defensive apologies an
 | `contested` | Credible primary sources dispute the mechanism, magnitude, or generality (e.g., physical retrocausality, broad rangeland carbon claims). | Name the boundary openly; never lean on a contested claim as load-bearing proof. |
 | `inference` | A reasoned conclusion drawn from evidence that does not itself state the conclusion. | Signal the reasoning step transparently. |
 | `analogy` | A bounded structural comparison that sharpens perception across domains (e.g., mycelial topology, laser coherence). | State the structural lesson borrowed and where the comparison stops. |
-| `proposal` | A constitutional principle, institutional design, legal architecture, or software specification authored by Syntrophic. | Present affirmatively as our design commitment, paired with explicit operational status and falsifiable tests. |
+| `proposal` | A constitutional principle, institutional design, legal architecture, or software specification authored by Synome. | Present affirmatively as our design commitment, paired with explicit operational status and falsifiable tests. |
 | `speculation` | Exploratory horizon hypotheses lacking sufficient evidence for inference. | Label visibly as exploratory; keep out of load-bearing chains. |
 
 ### Axis B — Operational Reality Status (What Exists in Material Reality)
@@ -45,14 +45,14 @@ We write boldly about the world we are building—without defensive apologies an
 
 ## 2. Naming, Thermodynamics & Bounded Analogy Law
 
-1. **`Syntropy`, `Syntrophy`, and `Syntrophic`:**
+1. **`Syntropy`, `Syntrophy`, and `Synome`:**
    - **Syntropy** (*syn-tropos*) names convergent future-pull / anticipatory direction (`SYN-005`).
    - **Syntrophy** (*syn-trophē*) names cross-feeding metabolic pull (`SYN-006`).
    - **`syntrophic`** is our canonical ecosystem adjective. **`syntropic`** is never a stylistic synonym for `syntrophic`; use `syntropic` *only* when referring specifically to Ernst Götsch's *syntropic agroforestry* or historical physics papers.
 2. **Thermodynamic Precision:** Open living systems maintain order through continuous energy throughput while radiating low-grade heat to space `[established: Prigogine]`. Never confuse thermodynamic heat dissipation with dumping socioeconomic or ecological harm onto neighboring communities, and never offer physics or microbiology as automatic proof that a human social design is just (*"People are not photons"*).
 3. **No Unmeasured Multipliers & No Circular Self-Echo:**
    - Unmeasured value multipliers (such as the retired `2.8x` / `1.8x` / `1.15x` figures) are permanently barred in every form. Compounding may be described only by naming the concrete feedback mechanism, unit, timescale, and saturation limit.
-   - **Anti-Echo Rule:** Ten Syntrophic repositories or notes repeating the same claim equal **one internal hypothesis, zero independent corroboration**. Empirical precedents must pass **The Vienna Test**: *named place + named organization + dated, primary-source checkable outcome + honest boundary limits*.
+   - **Anti-Echo Rule:** Ten Synome repositories or notes repeating the same claim equal **one internal hypothesis, zero independent corroboration**. Empirical precedents must pass **The Vienna Test**: *named place + named organization + dated, primary-source checkable outcome + honest boundary limits*.
 
 ---
 

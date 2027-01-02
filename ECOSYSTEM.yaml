@@ -1,4 +1,4 @@
-# ECOSYSTEM.yaml — Single Machine-Readable Source of Truth for the Syntrophic Monograph & Ecosystem
+# ECOSYSTEM.yaml — Single Machine-Readable Source of Truth for the Synome Monograph & Ecosystem
 # provenance:
 #   source: Pilot Launch 1 unified monograph consolidation (living/decisions/0001, 0002)
 #   claim-status: proposal
@@ -7,103 +7,103 @@
 #   last-reviewed: 2026-12-29
 
 schema_version: "2.4.0"
-last_reviewed: "2027-01-01"
+last_reviewed: "2027-01-02"
 next_disturbance_audit: "2027-06-20"
 disturbance_audit_cadence_days: 183
 stewardship_stage: "stage-1-founding-stewardship"
 
 nucleus:
-  id: "syntrophic"
-  repo: "syntrophic-ai/syntrophic"
+  id: "synome"
+  repo: "synome-org/synome"
   commitment: "Hold the Three-Ring Antifragile Monograph & Genetic Expression Toolkit: conserved 28-gene Genome (01-05, <7,500 words), six Formal Domain Organs (domains/*), 72 Expressible Societal Trait Loci across 11 ecotypes + 8 frontier Candidate Spores (expression/), and bonded Ring-3 Frontier Spores (living/experiments/*)."
   claim_status: "proposal"
   operational_status: "specified"
   license: "CC-BY-SA-4.0"
 
 genetic_toolkit:
-  id: "syntrophic-expression-toolkit"
-  repo: "syntrophic-ai/syntrophic"
+  id: "synome-expression-toolkit"
+  repo: "synome-org/synome"
   expression_path: "expression"
   catalog_file: "expression/TRAITS.yaml"
   candidate_proposals_path: "expression/proposals"
-  public_workbench: "https://syntrophic.ai/library/toolkit"
+  public_workbench: "https://synome.org/library/toolkit"
   locus_count: 72
   commitment: "Specify 72 expressible regenerative trait loci (TRT-*), 11 bioregional ecotypes (including cold-alpine, island-archipelago, suburban-sprawl-retrofit, and harsh-frontier-sanctuary), 189 country-agnostic alleles, regulatory promoters, controlled silencing unwinds, and 8 active TRT-CAND-* frontier spores prefixed by the Hope Sanctuaries & mutualistic development preface."
   claim_status: "proposal"
   operational_status: "specified"
 
 domain_pillars:
-  - id: "syntrophic-development"
-    repo: "syntrophic-ai/syntrophic"
+  - id: "synome-development"
+    repo: "synome-org/synome"
     domain_path: "domains/development"
     profile: "profiles/development.md"
     commitment: "Translate biomimetic pull dynamics into regenerative land/settlement staging, conserved material balances, Silence-Gate coupling primitives, and exploratory retrofit cross-sections."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Consolidated into syntrophic/domains/development (CC BY-SA 4.0) per living/decisions/0002: formal conservation equations, Silence-Gate axioms, counterexample tables, and exploratory 3-lane street cross-sections with >=3.5 m emergency-vehicle clearway."
+    status_note: "Consolidated into synome/domains/development (CC BY-SA 4.0) per living/decisions/0002: formal conservation equations, Silence-Gate axioms, counterexample tables, and exploratory 3-lane street cross-sections with >=3.5 m emergency-vehicle clearway."
     touches_concepts: ["SYN-004", "SYN-007", "SYN-008", "SYN-012", "SYN-022", "SYN-023", "SYN-025"]
 
-  - id: "syntrophic-legal"
-    repo: "syntrophic-ai/syntrophic"
+  - id: "synome-legal"
+    repo: "synome-org/synome"
     domain_path: "domains/legal"
     profile: "profiles/legal.md"
     commitment: "Provide jurisdiction-adapted four-role stewardship risk isolation, Scale-1 charter and Return Agreement templates, Arbiter Test criteria, and Dual-Clock Institutional Act invariants."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Consolidated into syntrophic/domains/legal (CC BY-SA 4.0) per living/decisions/0002: statutory mapping matrix, risk-isolation trade-offs, Scale-1 Zero-Custody Launch Clause, model templates, and Dual-Clock / Arbiter-Test counterexample tables; requires local counsel for entity formation."
+    status_note: "Consolidated into synome/domains/legal (CC BY-SA 4.0) per living/decisions/0002: statutory mapping matrix, risk-isolation trade-offs, Scale-1 Zero-Custody Launch Clause, model templates, and Dual-Clock / Arbiter-Test counterexample tables; requires local counsel for entity formation."
     touches_concepts: ["SYN-003", "SYN-011", "SYN-012", "SYN-016", "SYN-017", "SYN-018", "SYN-024", "SYN-026", "SYN-028"]
 
-  - id: "syntrophic-finance"
-    repo: "syntrophic-ai/syntrophic"
+  - id: "synome-finance"
+    repo: "synome-org/synome"
     domain_path: "domains/finance"
     profile: "profiles/finance.md"
     commitment: "Specify maintenance-first Two-Layer Coupled Capital waterfalls, Scale-1 zero-custody direct settlement, compliant fractional fiduciary conservation axioms, and cost-covering mutual credit."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Consolidated into syntrophic/domains/finance (CC BY-SA 4.0) per living/decisions/0002: conserved 4-tier waterfall equations, split issuance-vs-transfer fiduciary axioms (RS-001), detached cryptographic envelope spec, and cost-covering mutual-credit invariants; zero live custodial funds."
+    status_note: "Consolidated into synome/domains/finance (CC BY-SA 4.0) per living/decisions/0002: conserved 4-tier waterfall equations, split issuance-vs-transfer fiduciary axioms (RS-001), detached cryptographic envelope spec, and cost-covering mutual-credit invariants; zero live custodial funds."
     touches_concepts: ["SYN-006", "SYN-010", "SYN-011", "SYN-024", "SYN-025", "SYN-026", "SYN-028"]
 
-  - id: "syntrophic-ai"
-    repo: "syntrophic-ai/syntrophic"
+  - id: "synome-intelligence"
+    repo: "synome-org/synome"
     domain_path: "domains/intelligence"
     profile: "profiles/ai.md"
-    public_runtime: "https://syntrophic.ai/intelligence"
+    public_runtime: "https://synome.org/intelligence"
     commitment: "Formalize non-scalar Aubin Viability Kernels, Hormetic Stress-Probing, calibrated Two-State Silence Gates (instrumentation_quest), 3-tier Open Memory, and Socratic Machine Intelligence invariants; evaluate competing Reciprocal Machine Intelligence runtime mechanisms in active R&D under SYN-008."
     claim_status: "proposal"
     operational_status: "in-development"
-    status_note: "Formal specification consolidated in syntrophic/domains/intelligence (CC BY-SA 4.0, specified) plus offline RS-002 Void-Gate benchmark; candidate Reciprocal Machine Intelligence runtime architectures in active R&D at syntrophic.ai/intelligence (in-development; zero live external trials)."
+    status_note: "Formal specification consolidated in synome/domains/intelligence (CC BY-SA 4.0, specified) plus offline RS-002 Void-Gate benchmark; candidate Reciprocal Machine Intelligence runtime architectures in active R&D at synome.org/intelligence (in-development; zero live external trials)."
     touches_concepts: ["SYN-004", "SYN-009", "SYN-015", "SYN-025"]
 
   - id: "mycelium"
-    repo: "syntrophic-ai/syntrophic"
+    repo: "synome-org/synome"
     domain_path: "domains/mycelium"
     profile: "profiles/protocol.md"
     commitment: "Specify transport-agnostic inter-organizational topology, verifier-relative continuation receipts, and non-obligational federation boundaries."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Consolidated into syntrophic/domains/mycelium (CC BY-SA 4.0) per living/decisions/0002, preserving ADR-0005/0007/0008 foundation-only precedent and counterexample table."
+    status_note: "Consolidated into synome/domains/mycelium (CC BY-SA 4.0) per living/decisions/0002, preserving ADR-0005/0007/0008 foundation-only precedent and counterexample table."
     touches_concepts: ["SYN-020", "SYN-021", "SYN-023", "SYN-024", "SYN-027"]
 
   - id: "human-development"
-    repo: "syntrophic-ai/syntrophic"
+    repo: "synome-org/synome"
     domain_path: "domains/societies"
     profile: "profiles/human-development.md"
-    public_runtime: "https://syntrophic.ai/human-development"
+    public_runtime: "https://synome.org/human-development"
     commitment: "Formalize Scale-0 school-first capability formation (RS-004), craft/lifecycle complementarity, Societal Spore Host-Town Endowments, graduated conflict repair, and non-ecological floor adjudication."
     claim_status: "proposal"
     operational_status: "specified"
-    status_note: "Formal specification consolidated in syntrophic/domains/societies (CC BY-SA 4.0); public curriculum and residency distinction on syntrophic.ai (/human-development, /residencies)."
+    status_note: "Formal specification consolidated in synome/domains/societies (CC BY-SA 4.0); public curriculum and residency distinction on synome.org (/human-development, /residencies)."
     touches_concepts: ["SYN-009", "SYN-012", "SYN-015", "SYN-016", "SYN-018", "SYN-019"]
 
 incubators_and_front_doors:
   - id: "research-lab-web"
-    repo: "syntrophic.ai"
+    repo: "synome.org"
     commitment: "Public Research Lab interface hosting the 236-concept Research Library, 72 expressible Practice Domains and Genetic Expression Toolkit (/library/toolkit), 22-chapter Digital Mediabook, and collaboration tracks."
     claim_status: "proposal"
     operational_status: "observed-operation"
   - id: "org-profile"
-    repo: "syntrophic-ai/.github"
-    commitment: "Thin public GitHub organization profile pointing directly to the unified syntrophic-ai/syntrophic monograph and syntrophic.ai research lab."
+    repo: "synome-org/.github"
+    commitment: "Thin public GitHub organization profile pointing directly to the unified synome-org/synome monograph and synome.org research lab."
     claim_status: "proposal"
     operational_status: "observed-operation"
 

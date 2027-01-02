@@ -9,13 +9,13 @@ provenance:
 
 # 02 — The Shared Grammar
 
-This document states the bare conceptual language of a syntrophic system—the minimal set of entities, relations, cycles, boundaries, capitals, and temporal rules shared across all Syntrophic literature and software. It cites [`01-NUCLEUS.md`](01-NUCLEUS.md) and deliberately stays in prose: wire schemas, database tables, legal clauses, and smart-contract interfaces belong in modular domain organ specifications (`domains/*`) and dedicated production runtime repositories where real operational constraints shape them.
+This document states the bare conceptual language of a syntrophic system—the minimal set of entities, relations, cycles, boundaries, capitals, and temporal rules shared across all Synome literature and software. It cites [`01-NUCLEUS.md`](01-NUCLEUS.md) and deliberately stays in prose: wire schemas, database tables, legal clauses, and smart-contract interfaces belong in modular domain organ specifications (`domains/*`) and dedicated production runtime repositories where real operational constraints shape them.
 
 ---
 
 ## 1. Five Kinds of Entity (`SYN-020`)
 
-Every Syntrophic model recognizes five primary entity kinds without privileging silicon over people or corporations over communities:
+Every Synome model recognizes five primary entity kinds without privileging silicon over people or corporations over communities:
 
 1. **Agent:** Any acting or stewarded participant—a human individual, a household, a constituted organization (cooperative, company, trust, municipality), a software/machine intelligence participant, or a formally represented ecological body (such as a watershed trust).
 2. **Resource:** Any stock, input, residual, capability, or flow—water, soil carbon, housing stock, capital, compute, craft skill, or verified knowledge. Naming something a resource implies no market price.
@@ -66,7 +66,7 @@ When value, commitments, or signals cross between participants, what crosses has
 
 ## 5. The Six-Capital Vector (`SYN-025`)
 
-To prevent single-metric extraction—where financial gain masks soil exhaustion, cultural erasure, or community burnout—Syntrophic systems evaluate flows across **six canonical capitals**:
+To prevent single-metric extraction—where financial gain masks soil exhaustion, cultural erasure, or community burnout—Synome systems evaluate flows across **six canonical capitals**:
 
 1. **Ecological (Natural):** Watersheds, soil fertility, biodiversity, carbon/nutrient cycles, biophysical regenerative capacity.
 2. **Social:** Reciprocal trust, neighborhood cohesion, mutual-aid networks, conflict-healing capacity.
@@ -81,7 +81,7 @@ Three language-level invariants govern every multi-capital statement:
 
 - **Vector, Never Aggregated:** Capitals are read simultaneously as a directional vector. Collapsing six capitals into a single composite score—or claiming fixed unmeasured multipliers—is forbidden.
 - **Absent Is Not Zero:** An unassessed capital MUST be omitted or marked `*not estimated*`, never recorded as `0`. Unmeasured and neutral are fundamentally different claims.
-- **Mandatory Scale & Epistemic Basis + Non-Harm Floor:** Every assessed figure declares its `scale` (`ordinal | normalized | absolute` with `unit`) and its `basis` (`measured | estimated | self-reported | modeled`). Under Syntrophic Zone and project certification, material harm to any capital is a non-averageable failure that financial surplus elsewhere cannot excuse.
+- **Mandatory Scale & Epistemic Basis + Non-Harm Floor:** Every assessed figure declares its `scale` (`ordinal | normalized | absolute` with `unit`) and its `basis` (`measured | estimated | self-reported | modeled`). Under Synome Zone and project certification, material harm to any capital is a non-averageable failure that financial surplus elsewhere cannot excuse.
 
 ---
 
@@ -92,4 +92,4 @@ Living and institutional systems inhabit more than one clock simultaneously:
 - **Wall Clock (`wall_clock`):** Precise UTC computational instants for event ordering, telemetry, and cryptographic logs.
 - **Legal & Ecological Clock (`domain_clock`):** Statutory/notarial business days, trust accounting periods, tidal cycles, and agricultural seasons that actually govern legal effectiveness and biological readiness. Consequential event records preserve both clocks rather than flattening law or nature into server timestamps.
 
-Finally, how do independent participants corroborate value circulation, adopt edge adaptations, and prevent greenwashing without a central censor? Through **Continuation** (`SYN-027`): a transformation yields an attributable **receipt**, and that receipt gains weight as downstream participants visibly cite and build upon it (`continues`)—letting winning `Ecotype` adaptations propagate horizontally across peers. Active Syntrophic conformance requires detached co-signatures from affected Role-3 inhabitants and an independent material witness (`SYN-024`) with zero unanswered acute **Algedonic Challenge Receipts**. Corroboration stays **verifier-relative**: every living chain retains a fresh, uncorroborated frontier, and chain topology demonstrates *real use*, never an automatic dollar valuation.
+Finally, how do independent participants corroborate value circulation, adopt edge adaptations, and prevent greenwashing without a central censor? Through **Continuation** (`SYN-027`): a transformation yields an attributable **receipt**, and that receipt gains weight as downstream participants visibly cite and build upon it (`continues`)—letting winning `Ecotype` adaptations propagate horizontally across peers. Active Synome conformance requires detached co-signatures from affected Role-3 inhabitants and an independent material witness (`SYN-024`) with zero unanswered acute **Algedonic Challenge Receipts**. Corroboration stays **verifier-relative**: every living chain retains a fresh, uncorroborated frontier, and chain topology demonstrates *real use*, never an automatic dollar valuation.

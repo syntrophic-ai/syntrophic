@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-legal CHARTER & README (living/decisions/0002)
+  source: consolidated from synome-legal CHARTER & README (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem

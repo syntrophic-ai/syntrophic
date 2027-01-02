@@ -11,5 +11,5 @@ provenance:
 
 - **Repository:** `syntrophic-ai/Syntrophic-Futures` *(private `archival` record)*
 - **Operational Status:** `archival` *(deprecated per [`living/decisions/0002`](../living/decisions/0002-unified-monograph-and-ontological-primitives.md))*
-- **Superseding Public Surface:** The 22-chapter **Syntrophic Digital Mediabook** inside `syntrophic-ai/Syntrophic-AI` (`syntrophic.ai/mediabook`).
+- **Superseding Public Surface:** The 22-chapter **Synome Digital Mediabook** inside `syntrophic-ai/Syntrophic-AI` (`synome.org/mediabook`).
 - **Provenance Value Retained:** Preserves the private `ND-167` 20-unit literary draft and 869-row primary-source `CLAIM-LEDGER.csv` for historical citation lineage only. Do not cite as an active public specification or open repository pillar.

@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-development specs/03, RS-002 & cadence-buffer audit (living/decisions/0002, 0003)
+  source: consolidated from synome-development specs/03, RS-002 & cadence-buffer audit (living/decisions/0002, 0003)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem

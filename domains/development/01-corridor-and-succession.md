@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-development specs/01 & Scale-1 parcel baseline (living/decisions/0002, 0003)
+  source: consolidated from synome-development specs/01 & Scale-1 parcel baseline (living/decisions/0002, 0003)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem
@@ -14,7 +14,7 @@ provenance:
 
 Every human settlement depends on non-negotiable physical service floors: potable water, safe sanitation, cooling shade, food resilience, accessible pedestrian and wheelchair movement, **unobstructed emergency-vehicle reach**, and durable shelter. Inherited urbanism often delivers those capabilities through high-waste mechanisms — impermeable asphalt that turns rain into flash floods, unshaded heat islands, and single-pass sewage and food supply lines.
 
-- **`DOM-DEV-001` — Polymorphic Successional Staging (`SYN-008`, `SYN-012`):** Syntrophic development holds capability floors constant while running regional `1 Capability : N Mechanisms` adaptation in ecological sequence (Ernst Götsch's *syntropic agroforestry* `[established: field methodology]`):
+- **`DOM-DEV-001` — Polymorphic Successional Staging (`SYN-008`, `SYN-012`):** Synome development holds capability floors constant while running regional `1 Capability : N Mechanisms` adaptation in ecological sequence (Ernst Götsch's *syntropic agroforestry* `[established: field methodology]`):
   1. **Stage A — Watershed & Soil Pioneer Base (Scale 1 Entry):** Contour swales, rainwater retention, greywater wetland interfaces, windbreak/nitrogen-fixing strata, and baseline monitoring.
   2. **Stage B — Productive Canopy & Shelter Micro-Nucleus (~5–40 Households / Enterprise):** Low-embodied-energy dwellings, workshop/hospitality/culinary nodes, solar microgrid + storage, and paid maintenance rosters.
   3. **Stage C — The 25-Meter Civic & Agroforestry Corridor (Scale 2 District Seam):** Shared rights-of-way combining shaded food/timber rows, bioswale flood absorption (e.g., Augustenborg), step-free accessible routes, `>= 3.5 m` emergency clearways, and subsurface utility conduits.

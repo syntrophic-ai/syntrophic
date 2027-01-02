@@ -47,6 +47,9 @@ const HISTORICAL_ADR_FILES = new Set([
   'living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md',
   'living/decisions/0005-scale-matched-language-and-consequence-standing.md',
   'living/decisions/0006-syntrophic-name-and-machine-intelligence-terminology.md',
+  'living/decisions/0007-genetic-expression-toolkit-and-societal-phenotypes.md',
+  'living/decisions/0008-comprehensive-54-locus-toolkit-and-open-growth-protocol.md',
+  'living/decisions/0009-full-spectrum-genetic-pool-and-cosmolocal-hope-sanctuaries.md',
 ]);
 
 const BANNED_UK_SPELLING =
@@ -119,9 +122,10 @@ for (const file of mdFiles) {
     }
   }
 
-  // Arm 6: Brand & terminology discipline — 'Syntrophic' (not 'Syntrophic AI') and 'machine intelligence' (not 'AI' / 'artificial intelligence')
+  // Arm 6: Brand & terminology discipline — 'Synome' (not 'Syntrophic <Pillar>' or 'Synome AI' / 'Syntrophic AI') and 'machine intelligence' (not 'AI' / 'artificial intelligence')
   if (
     !HISTORICAL_ADR_FILES.has(rel) &&
+    rel !== 'living/decisions/0010-synome-name-and-domain-realignment.md' &&
     !rel.startsWith('living/corrections/') &&
     !rel.startsWith('living/declined/')
   ) {
@@ -130,19 +134,24 @@ for (const file of mdFiles) {
       .replace(/05-AI-CONSTITUTION\.md/g, '')
       .replace(/profiles\/ai\.md/g, '')
       .replace(/syntrophic-ai\/[A-Za-z0-9._-]+/gi, '')
+      .replace(/synome-org\/[A-Za-z0-9._-]+/gi, '')
       .replace(/Syntrophic-AI/g, '')
       .replace(/syntrophic\.ai(?:\/[^\s)'"`>\]]*)?/gi, '')
+      .replace(/synome\.org(?:\/[^\s)'"`>\]]*)?/gi, '')
       .replace(/human-ai-collaboration/gi, '')
       .replace(/cooperatives-in-the-ai-age/gi, '')
       .replace(/cosmolocal-metabolism-and-the-ai-fork/gi, '');
-    const exactSynAi = cleaned.match(/\bSyntrophic\s+AI\b/i);
+    const exactSynAi = cleaned.match(/\b(?:Syntrophic|Synome)\s+AI\b/i);
+    const exactLegacyBrand = cleaned.match(
+      /\bSyntrophic\s+(?:Nucleus|Development|Legal|Finance|Intelligence|Zones|Ecosystem|Monograph|Threshold)\b/
+    );
     const exactArtInt = cleaned.match(/\bartificial intelligence\b/i);
     const exactAi = cleaned.match(/\bAI\b/);
     const exactHousekeeping = cleaned.match(/\bhousekeeping\b/i);
-    const hit = exactSynAi || exactArtInt || exactAi || exactHousekeeping;
+    const hit = exactSynAi || exactLegacyBrand || exactArtInt || exactAi || exactHousekeeping;
     if (hit) {
       errors.push(
-        `[PROSE-TERMINOLOGY] ${rel}: retired term "${hit[0]}" — use "Syntrophic" (or "Syntrophic Intelligence"), "machine intelligence", and "Conserved Genome"`
+        `[PROSE-TERMINOLOGY] ${rel}: retired term "${hit[0]}" — use "Synome" (or "Synome Intelligence"), "machine intelligence", and "Conserved Genome"`
       );
     }
   }

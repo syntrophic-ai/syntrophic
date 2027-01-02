@@ -9,7 +9,7 @@ provenance:
 
 # Societal Phenotype Charter Template
 
-> Copy, adapt with local counsel and affected inhabitants, and publish alongside your `phenotype.yaml` export from [`syntrophic.ai/library/toolkit`](https://syntrophic.ai/library/toolkit). License: **CC BY-SA 4.0**.
+> Copy, adapt with local counsel and affected inhabitants, and publish alongside your `phenotype.yaml` export from [`synome.org/library/toolkit`](https://synome.org/library/toolkit). License: **CC BY-SA 4.0**.
 
 - **Society / Initiative Name:** `<name>`
 - **Primary Bioregional Ecotype:** `<dense-urban | peri-urban | brittle-dryland | humid-forest | temperate-basin | visiting-cohort>`

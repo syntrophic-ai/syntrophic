@@ -17,9 +17,9 @@ Each concise brief maps a Ring-2 Domain Organ onto [`VOCABULARY.md`](../VOCABULA
 | [`legal.md`](legal.md) | [`domains/legal/`](../domains/legal/README.md) | `specified` | Four-role risk isolation, Arbiter Test, Dual-Clock acts, Bonded Mutation Envelopes, 3 model templates |
 | [`finance.md`](finance.md) | [`domains/finance/`](../domains/finance/README.md) | `specified` | Statutory Coupled Capital waterfall + Scale-1 pro-forma, Stewardship Pool, FIFO exit cap, mutual credit |
 | [`protocol.md`](protocol.md) | [`domains/mycelium/`](../domains/mycelium/README.md) | `specified` | Continuation receipts, horizontal `Ecotype` adoption, Algedonic Challenge Receipts, non-obligational routing |
-| [`ai.md`](ai.md) | [`domains/intelligence/`](../domains/intelligence/README.md) · [`syntrophic.ai/intelligence`](https://syntrophic.ai/intelligence) | `in-development` | Viability Kernels, Hormetic Probing, calibrated Silence Gates (`instrumentation_quest`), Open Memory & Socratic Machine Intelligence |
-| [`human-development.md`](human-development.md) | [`domains/societies/`](../domains/societies/README.md) · [`syntrophic.ai/human-development`](https://syntrophic.ai/human-development) | `specified` | Scale-0 school-first capability, Societal Spore Host-Town Endowments, graduated conflict repair & floor adjudication |
-| [`narrative.md`](narrative.md) | `Syntrophic-Futures` *(private archive)* | `archival` | Superseded publicly by the 22-chapter Digital Mediabook (`syntrophic.ai/mediabook`) |
+| [`ai.md`](ai.md) | [`domains/intelligence/`](../domains/intelligence/README.md) · [`synome.org/intelligence`](https://synome.org/intelligence) | `in-development` | Viability Kernels, Hormetic Probing, calibrated Silence Gates (`instrumentation_quest`), Open Memory & Socratic Machine Intelligence |
+| [`human-development.md`](human-development.md) | [`domains/societies/`](../domains/societies/README.md) · [`synome.org/human-development`](https://synome.org/human-development) | `specified` | Scale-0 school-first capability, Societal Spore Host-Town Endowments, graduated conflict repair & floor adjudication |
+| [`narrative.md`](narrative.md) | `Syntrophic-Futures` *(private archive)* | `archival` | Superseded publicly by the 22-chapter Digital Mediabook (`synome.org/mediabook`) |
 
 ---
 

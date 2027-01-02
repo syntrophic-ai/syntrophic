@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-legal specs/02 (living/decisions/0002)
+  source: consolidated from synome-legal specs/02 (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem

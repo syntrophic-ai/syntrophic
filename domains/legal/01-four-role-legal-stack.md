@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-legal specs/01 & research-lab risk-isolation framing (living/decisions/0002)
+  source: consolidated from synome-legal specs/01 & research-lab risk-isolation framing (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem
@@ -18,7 +18,7 @@ The **Stewardship Root** builds on one of humanity's oldest legal inventions for
 
 ## 2. Functional Roles Mapped by Legal-Tradition Family
 
-No single global legal wrapper (such as an offshore DAO LLC) satisfies land-registry law, labor protection, municipal permitting, tax transparency, and securities compliance across jurisdictions. Rather than prescribing country-specific wrappers, Syntrophic projects organize around **four functional legal roles**, compiled by licensed local counsel into the mature statutory instruments of the host country's legal tradition:
+No single global legal wrapper (such as an offshore DAO LLC) satisfies land-registry law, labor protection, municipal permitting, tax transparency, and securities compliance across jurisdictions. Rather than prescribing country-specific wrappers, Synome projects organize around **four functional legal roles**, compiled by licensed local counsel into the mature statutory instruments of the host country's legal tradition:
 
 1. **Role 1 — Stewardship Root Entity (Protected Floor & Long-Horizon Continuity):** Holds underlying land title (or permanent conservation/affordability servitude), local ecological covenants (soil, water, habitat, airshed), and non-speculative inhabitant housing/utility living floors, structured with asset-lock terms restricting speculative windfall liquidation.
 2. **Role 2 — Canopy Operating & Capital Entities (Dynamic Market Enterprise):** Operates manufacturing, clinics, research labs, housing, food systems, hospitality, craft, and technology ventures under ground leases or stewardship concessions from Role 1, raising hybrid capital and issuing compliant fractional or revenue-share positions tied to productive cashflows.

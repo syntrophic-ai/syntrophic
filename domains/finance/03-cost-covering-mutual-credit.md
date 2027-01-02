@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-finance specs/03 & cost-covering credit correction (living/decisions/0002)
+  source: consolidated from synome-finance specs/03 & cost-covering credit correction (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem

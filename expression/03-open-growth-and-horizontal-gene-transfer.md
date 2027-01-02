@@ -10,7 +10,7 @@ provenance:
 
 # 03 — Open Horizontal-Growth & Gene-Transfer Protocol
 
-Living genomes do not stay frozen on Day 1, and they do not mutate blindly without repair gates. This specification defines how independent communities, cooperatives, guardian councils, and research residencies expand Syntrophic's Genetic Expression Toolkit (`expression/TRAITS.yaml`) without creating duplicate bloat or unverified hype.
+Living genomes do not stay frozen on Day 1, and they do not mutate blindly without repair gates. This specification defines how independent communities, cooperatives, guardian councils, and research residencies expand Synome's Genetic Expression Toolkit (`expression/TRAITS.yaml`) without creating duplicate bloat or unverified hype.
 
 ---
 

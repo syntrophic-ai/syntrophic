@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-legal specs/03 & Seam 1-2/4 invariants (living/decisions/0002)
+  source: consolidated from synome-legal specs/03 & Seam 1-2/4 invariants (living/decisions/0002)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem
@@ -42,4 +42,4 @@ Every consequential Institutional Act records two independent timestamps:
 | `LEG-ACT-05` | Signature field embedded inside canonical payload object, or proof digest mismatches `SHA-256(canonicalPayload)` | `void` | `DETACHED_ENVELOPE_VIOLATION` / `PROOF_DIGEST_MISMATCH` |
 | `LEG-ACT-06` | Scale-1 zero-custody direct-settlement clause claiming platform holds supplier escrow funds or unilateral confirmation | `void` | `SCALE1_ZERO_CUSTODY_BOUNDARY_BREACH` |
 | `LEG-ACT-07` | Operational rule variance or maintenance waiver omits upfront First-Loss Remediation Bond or `expires_on_domain_clock` auto-sunset | `void` | `UNBONDED_OR_PERMANENT_VARIANCE_VOID` |
-| `LEG-ACT-08` | Entity claims active Syntrophic Conformance without Role-3 + independent witness co-signatures or while ignoring an acute Algedonic Challenge Receipt | `void` | `UNCORROBORATED_CONFORMANCE_CLAIM` |
+| `LEG-ACT-08` | Entity claims active Synome Conformance without Role-3 + independent witness co-signatures or while ignoring an acute Algedonic Challenge Receipt | `void` | `UNCORROBORATED_CONFORMANCE_CLAIM` |

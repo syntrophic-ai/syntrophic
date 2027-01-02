@@ -14,7 +14,7 @@ This directory holds **Candidate Trait Spores (`TRT-CAND-*.yaml`)** awaiting ind
 ## How to Contribute
 
 1. **First check existing loci** in [`../TRAITS.yaml`](../TRAITS.yaml). If your mechanism solves the same capability as an existing locus in a new country, climate, or legal tradition, submit a **new allele** on that locus rather than a new `TRT-CAND-*` file.
-2. **For a genuinely new capability**, copy [`TEMPLATE-trait-proposal.yaml`](TEMPLATE-trait-proposal.yaml) to `TRT-CAND-NNN-<slug>.yaml` (or export directly from [`syntrophic.ai/library/toolkit/#grow`](https://syntrophic.ai/library/toolkit/#grow)).
+2. **For a genuinely new capability**, copy [`TEMPLATE-trait-proposal.yaml`](TEMPLATE-trait-proposal.yaml) to `TRT-CAND-NNN-<slug>.yaml` (or export directly from [`synome.org/library/toolkit/#grow`](https://synome.org/library/toolkit/#grow)).
 3. **Verify mechanically** before submitting: run `./checks/check.sh` and `node ./checks/test-gates.mjs` from the repo root.
 4. **366-day auto-sunset:** Candidate spores that expire uncorroborated or hit their `falsified_if` predicate compost cleanly into Negative-Knowledge Receipts inside `living/corrections/`.
 

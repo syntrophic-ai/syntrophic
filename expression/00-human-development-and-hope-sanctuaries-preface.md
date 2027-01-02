@@ -16,7 +16,7 @@ provenance:
 
 ## 1. Beyond Shrinking Impact: Entering a Mutualistic Flow
 
-Too much of modern environmental thought begins with an apology — treating human presence itself as a wound to be minimized until we fade quietly behind a fence. Syntrophic starts from a truer, more generous observation borrowed from living ecosystems: **life does not survive by holding its breath.** It persists through **syntrophy** (`SYN-006`) — distinct organisms offering what they cannot keep into a mutualistic, life-compounding flow where one partner's surplus becomes another's footing.
+Too much of modern environmental thought begins with an apology — treating human presence itself as a wound to be minimized until we fade quietly behind a fence. Synome starts from a truer, more generous observation borrowed from living ecosystems: **life does not survive by holding its breath.** It persists through **syntrophy** (`SYN-006`) — distinct organisms offering what they cannot keep into a mutualistic, life-compounding flow where one partner's surplus becomes another's footing.
 
 Human communities carry that exact same capacity. Across centuries and continents, people have carved stone terraces that slow mountain floods into gardens, managed pine forests that grow taller after 170 years of harvest than when their stewards began, built courtyard homes that gather breeze and rainwater without an engine, and drafted trusts that keep land fertile across generations rather than draining it on a quarterly clock.
 

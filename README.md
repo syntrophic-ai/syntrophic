@@ -7,21 +7,21 @@ provenance:
   last-reviewed: 2026-12-29
 -->
 
-# syntrophic
+# synome
 
 > **Syntropy** is the pull of a future held in responsibility; **syntrophy** is the pull of relationship that turns orphaned capacity into shared nourishment.
 
-This repository is the **single canonical open research monograph** of the Syntrophic ecosystem — an independent first-principles research lab examining **`Societies × Technology × Business × Ecology`**. It holds both the compact constitutional core (`01`–`05`, strictly under `7,500` words) and the six consolidated Ring-2 domain specification suites ([`domains/`](domains/README.md)) establishing ontological primitives, formal mathematical and statutory invariants, pass/fail counterexample tables, and model legal charter templates.
+This repository is the **single canonical open research monograph** of the Synome ecosystem — an independent first-principles research lab examining **`Societies × Technology × Business × Ecology`**. It holds both the compact constitutional core (`01`–`05`, strictly under `7,500` words) and the six consolidated Ring-2 domain specification suites ([`domains/`](domains/README.md)) establishing ontological primitives, formal mathematical and statutory invariants, pass/fail counterexample tables, and model legal charter templates.
 
 Dedicated production runtime infrastructure is being built separately from these primitives and will graduate into standalone software-licensed repositories once live systems ship ([`living/decisions/0002`](living/decisions/0002-unified-monograph-and-ontological-primitives.md)).
 
 > **Start with the Public Synthesis:**
-> - **[The Architecture of the Pull — Syntrophic Nucleus Whitepaper (v1.0)](papers/syntrophic-nucleus-whitepaper.md)** · *(Web Edition: [`syntrophic.ai/whitepaper`](https://syntrophic.ai/whitepaper))*
-> - **[Open-Sourcing the Syntrophic Nucleus (Founding Announcement)](papers/founding-press-release.md)** · *(Web Dispatch: [`syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus`](https://syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus))*
+> - **[The Architecture of the Pull — Synome Nucleus Whitepaper (v1.0)](papers/synome-nucleus-whitepaper.md)** · *(Web Edition: [`synome.org/whitepaper`](https://synome.org/whitepaper))*
+> - **[Open-Sourcing the Synome Nucleus (Founding Announcement)](papers/founding-press-release.md)** · *(Web Dispatch: [`synome.org/library/blog/open-sourcing-the-syntrophic-nucleus`](https://synome.org/library/blog/open-sourcing-the-syntrophic-nucleus))*
 > - **[Six Ring-2 Domain Organs (`domains/`)](domains/README.md)** *(`development`, `legal`, `finance`, `mycelium`, `intelligence`, `societies` — zero mock code)*
-> - **[Genetic Expression Toolkit (`expression/`)](expression/README.md)** *(72 expressible regenerative trait loci, 11 ecotypes incl. Hope Sanctuaries, 189 country-agnostic alleles, 8 active `TRT-CAND-*` frontier spores — web workbench at [`syntrophic.ai/library/toolkit`](https://syntrophic.ai/library/toolkit))*
+> - **[Genetic Expression Toolkit (`expression/`)](expression/README.md)** *(72 expressible regenerative trait loci, 11 ecotypes incl. Hope Sanctuaries, 189 country-agnostic alleles, 8 active `TRT-CAND-*` frontier spores — web workbench at [`synome.org/library/toolkit`](https://synome.org/library/toolkit))*
 > - **[Ring-3 Frontier Spores (`living/experiments/`)](living/experiments/EXP-DEV-001-seed-calculator-parcel-kit.md)** *(bonded edge trials, starting with `EXP-DEV-001` Seed Calculator V1)*
-> - **Web Companion (`syntrophic.ai`):** [Mediabook](https://syntrophic.ai/mediabook/architecture-of-the-pull) · [Research Library](https://syntrophic.ai/library) · [Genetic Toolkit](https://syntrophic.ai/library/toolkit) · [Reciprocal Machine Intelligence R&D](https://syntrophic.ai/intelligence) · [Collaborate](https://syntrophic.ai/collaborate)
+> - **Web Companion (`synome.org`):** [Mediabook](https://synome.org/mediabook/architecture-of-the-pull) · [Research Library](https://synome.org/library) · [Genetic Toolkit](https://synome.org/library/toolkit) · [Reciprocal Machine Intelligence R&D](https://synome.org/intelligence) · [Collaborate](https://synome.org/collaborate)
 
 ---
 
@@ -48,7 +48,7 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 | [`VOCABULARY.md`](VOCABULARY.md) | `2-constitutional` | Stable Concept ID definitions (`SYN-001`..`SYN-028`) and scoped namespace law. |
 | [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) | `3-ecosystem` | Single machine-readable registry of active pillars, consolidated domains, genetic toolkit, and archival lineage. |
 | [`profiles/`](profiles/README.md) | `3-ecosystem` | Thin intersection pointer briefs linking Core Concept IDs to `domains/*` and `Syntrophic-AI`. |
-| [`papers/`](papers/README.md) | `3-ecosystem` | Public-facing flagship syntheses ([Nucleus Whitepaper](papers/syntrophic-nucleus-whitepaper.md) and [Founding Announcement](papers/founding-press-release.md)). |
+| [`papers/`](papers/README.md) | `3-ecosystem` | Public-facing flagship syntheses ([Nucleus Whitepaper](papers/synome-nucleus-whitepaper.md) and [Founding Announcement](papers/founding-press-release.md)). |
 | [`living/decisions/`](living/decisions/0009-full-spectrum-genetic-pool-and-cosmolocal-hope-sanctuaries.md) | `3-ecosystem` | Numbered constitutional Architecture Decision Records (`0001`–`0009`). |
 | [`living/reality-signals/`](living/reality-signals/TEMPLATE.md) | `4-living-signal` | **Algedonic field channel:** structured signal records (`RS-001`..`RS-004`). |
 | [`living/audits/`](living/audits/2027-06-20-disturbance-audit-0001.md) | `3-ecosystem` | **Scheduled 6-month Disturbance Audits** (`DA-0001` scheduled for `2027-06-20`). |
@@ -61,8 +61,8 @@ Files `01` through `05` form the **Core Load** — capped strictly under **7,500
 
 ## Engineering Status & Stewardship
 
-- **Three-Ring Monograph & Genetic Expression Toolkit (`syntrophic`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `27/27` negative-mutation checks).
-- **Public Research Lab Web (`syntrophic.ai`):** `Observed-Operation` (236-concept Library, 72 expressible Practice Domains & `/library/toolkit`, 22-chapter Digital Mediabook, `/collaborate`).
-- **Reciprocal Machine Intelligence Runtime R&D (`syntrophic.ai/intelligence`):** `In Development` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`living/decisions/0004`](living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md).
+- **Three-Ring Monograph & Genetic Expression Toolkit (`synome`):** `Specified` (`CC BY-SA 4.0`, verified via `./checks/check.sh` and `27/27` negative-mutation checks).
+- **Public Research Lab Web (`synome.org`):** `Observed-Operation` (236-concept Library, 72 expressible Practice Domains & `/library/toolkit`, 22-chapter Digital Mediabook, `/collaborate`).
+- **Reciprocal Machine Intelligence Runtime R&D (`synome.org/intelligence`):** `In Development` — see [`ECOSYSTEM.yaml`](ECOSYSTEM.yaml) and [`living/decisions/0004`](living/decisions/0004-reciprocal-ai-in-development-and-polymorphic-mechanisms.md).
 - **Verification:** Run `./checks/check.sh` from the repository root and `node ./checks/test-gates.mjs` (`27/27` single-defect negative-mutation checks).
 - **License:** Prose, formal specifications, and templates in this repository are published under [CC BY-SA 4.0](LICENSE).

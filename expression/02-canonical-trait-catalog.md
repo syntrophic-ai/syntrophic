@@ -10,10 +10,10 @@ provenance:
 
 # 02 — Canonical Trait Catalog (72 Expressible Societal Loci)
 
-Read the [`00 — Preface: Human Development & Cosmolocal Hope Sanctuaries`](00-human-development-and-hope-sanctuaries-preface.md) first. Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Conserved Genome**, `SYN-001`..`SYN-028`) stays locked active across every Syntrophic society; these **72 loci (`TRT-*`)** carry **189 country-agnostic alleles** across **11 bioregional ecotypes** (including `cold-alpine`, `island-archipelago`, `suburban-sprawl-retrofit`, and `harsh-frontier-sanctuary`), paired with **8 frontier Candidate Spores** under [`proposals/`](proposals/README.md).
+Read the [`00 — Preface: Human Development & Cosmolocal Hope Sanctuaries`](00-human-development-and-hope-sanctuaries-preface.md) first. Every entry below mirrors [`TRAITS.yaml`](TRAITS.yaml) one-to-one. Ring 1 (**Conserved Genome**, `SYN-001`..`SYN-028`) stays locked active across every Synome society; these **72 loci (`TRT-*`)** carry **189 country-agnostic alleles** across **11 bioregional ecotypes** (including `cold-alpine`, `island-archipelago`, `suburban-sprawl-retrofit`, and `harsh-frontier-sanctuary`), paired with **8 frontier Candidate Spores** under [`proposals/`](proposals/README.md).
 
-- **Interactive Visual Workbench:** [`syntrophic.ai/library/toolkit`](https://syntrophic.ai/library/toolkit)
-- **Empirical Library Dossiers:** `https://syntrophic.ai/library/zones/<library_slug>` *(URL paths preserved; labeled **Practice Domains** in prose)*
+- **Interactive Visual Workbench:** [`synome.org/library/toolkit`](https://synome.org/library/toolkit)
+- **Empirical Library Dossiers:** `https://synome.org/library/zones/<library_slug>` *(URL paths preserved; labeled **Practice Domains** in prose)*
 
 ## Governance & Coordination (12 Loci)
 

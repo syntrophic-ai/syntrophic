@@ -12,7 +12,7 @@ provenance:
 This Ring-2 Formal Domain Organ formalizes the **"Societies"** corner of `Societies × Technology × Business × Ecology` (`SYN-012`, `SYN-016`, `SYN-017`, `SYN-018`, `SYN-019`, [`RS-004`](../../living/reality-signals/RS-004-human-development-and-convivial-pedagogy.md)).
 
 - **One Irreducible Commitment:** Specify verifiable primitives for Scale-0 school-first capability formation, multi-generational/craft complementarity, bonding temporary pop-up cities / societal residencies to permanent host-town institutions, Ostrom-style graduated conflict repair below `SYN-016`, and clear adjudication of *"materially affected"* standing and non-ecological living-floor breaches.
-- **Public Research Surface:** [`syntrophic.ai/human-development`](https://syntrophic.ai/human-development) and [`syntrophic.ai/residencies`](https://syntrophic.ai/residencies).
+- **Public Research Surface:** [`synome.org/human-development`](https://synome.org/human-development) and [`synome.org/residencies`](https://synome.org/residencies).
 
 | Specification | Core Primitives |
 |---|---|

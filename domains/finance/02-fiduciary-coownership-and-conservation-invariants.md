@@ -1,6 +1,6 @@
 <!--
 provenance:
-  source: consolidated from syntrophic-finance specs/02, RS-001 & exit-run conservation audit (living/decisions/0002, 0003)
+  source: consolidated from synome-finance specs/02, RS-001 & exit-run conservation audit (living/decisions/0002, 0003)
   claim-status: proposal
   operational-status: specified
   pace-layer: 3-ecosystem

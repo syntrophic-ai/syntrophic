@@ -17,9 +17,9 @@ provenance:
 
 ## 1. Principle-Over-Template Adaptation (`SYN-004`, `SYN-007`, `SYN-008`)
 
-Syntrophic development adapts shared physical invariants (`SYN-001`..`SYN-028`) to the existing climate, hydrology, and infrastructure of each place:
+Synome development adapts shared physical invariants (`SYN-001`..`SYN-028`) to the existing climate, hydrology, and infrastructure of each place:
 
-| Adaptation Context | Baseline Material Reality | Primary Syntrophic Model | Reference Plate |
+| Adaptation Context | Baseline Material Reality | Primary Synome Model | Reference Plate |
 |---|---|---|---|
 | **Greenfield Succession** | Open rural, coastal, or degraded pastoral acreage without entrenched asphalt grids | Contour hydrology (`Stage A`), multi-strata syntropic agroforestry corridors, and low-footprint cluster dwellings (`Stage B–C`) | `VIS-001` |
 | **Brownfield 3-Lane Street Reclamation** | Ordinary municipal streets (`1 parking lane + 2 transit lanes ≈ 9.5–10.5 m` asphalt, `~12.5–13 m` facade-to-facade) in arid towns | Exploratory 3-tier downward section converting excess asphalt into shaded third spaces, below-grade stormwater retention basins / covered subterranean rainwater cistern vaults, slow-speed passenger-car slalom geometry, and a **`>= 3.5 m` mountable emergency-vehicle clearway** | `VIS-002`, `VIS-002B`, `VIS-003` |
@@ -51,4 +51,4 @@ This exploratory retrofit examines how an ordinary `~12.5–13 m` right-of-way *
 
 ## 5. Canonical Visual Documentation Metadata (`VIS-NNN`)
 
-Visual plates in the Syntrophic ecosystem are cataloged with reproducible metadata: `plateId`, `adaptationMode` (`greenfield-succession | brownfield-reclamation | watershed-restoration | institutional-precedent | system-sensing`), `bioregion` & `materialReality`, `coupledMechanisms` & `conceptIds` (`SYN-*`, `RS-*`), and `canonicalBrief` (documentary optical/material prompt rules avoiding cartoon or fantasy artifacts).
+Visual plates in the Synome ecosystem are cataloged with reproducible metadata: `plateId`, `adaptationMode` (`greenfield-succession | brownfield-reclamation | watershed-restoration | institutional-precedent | system-sensing`), `bioregion` & `materialReality`, `coupledMechanisms` & `conceptIds` (`SYN-*`, `RS-*`), and `canonicalBrief` (documentary optical/material prompt rules avoiding cartoon or fantasy artifacts).

@@ -10,4 +10,4 @@ node "$ROOT_DIR/checks/expression-gate.mjs" "$ROOT_DIR"
 node "$ROOT_DIR/checks/living-gate.mjs" "$ROOT_DIR"
 node "$ROOT_DIR/checks/ecosystem-parity.mjs" "$ROOT_DIR"
 
-echo "ALL SYNTROPHIC CENTRAL REPO GATES GREEN."
+echo "ALL SYNOME CENTRAL REPO GATES GREEN."
